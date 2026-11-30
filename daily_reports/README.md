@@ -2,6 +2,48 @@
 
 最近三天日报（最新在前）：
 
+# [20261126](./202611/20261126.md)
+## 📌 今日概况
+
+今日共检索候选论文 19 篇；关键词+LLM 智能匹配遥感交叉论文 11 篇；最终纳入日报 11 篇。
+
+今日研究呈现多模态融合与基础模型并进态势。卫星观测因果校正、传感器无关基础模型、几何感知表征学习等方向受到关注；超高分遥感VQA与推理分割强调高效区域选择与token压缩；灾害理解、云去除等任务注重多模态语义对齐与证据可信度分析。整体趋势显示，遥感AI正从单一任务模型向可迁移、可解释的统一框架演进。
+
+## ✨ 今日亮点
+
+- 因果校正与传感器无关基础模型成为预报与表征学习新焦点
+- 超高分遥感VQA与推理分割强调免训练区域选择与token压缩
+- 多模态融合从语义对齐延伸至证据可信度与几何感知
+
+## 🗂 今日文章列表
+
+| 标题 | 作者 | 单位 | 一句话概括 | Issue |
+|---|---|---|---|---|
+| [20261126] AIFS--TCSAT: Causal Forecast Corrections from Intermittent Satellite Observations | Nath Pritthijit | Department of Applied Mathematics and Theoretical Physics, University of Cambridge | 提出AIFS-TCSAT，利用间歇卫星观测对热带气旋预报进行因果校正，提升强度预报能力。 | [#1809](https://github.com/thinson/RS-PaperClaw/issues/1809) |
+| [20261126] MiSTR: Adaptively Mixing Spatiotemporal Resolution for Satellite Image Time Series | Tim G. Zhou, Fuller Anthony, Ma Avery, Pleiss Geoff, Shelhamer Evan | University of British Columbia；Vector Institute | MiSTR通过自适应混合时空分辨率，实现卫星图像时间序列的高效Transformer计算。 | [#1810](https://github.com/thinson/RS-PaperClaw/issues/1810) |
+| [20261126] FocusEarth: Where to Look and What to Preserve for Ultra-High-Resolution Remote Sensing VQA | Sun Wanghao, Liu Nanqing, Sun Yu, Hu Zhanxuan, Ming Qi, Li Heng-Chao | School of Information Science and Technology, Yunnan Normal University, Kunming, China (；College of Computer Science, Beijing University of Technology, Beijing, China (；School of Information Science and Technology, Southwest Jiaotong University, Chengdu, China ( | FocusEarth以免训练框架为超高分遥感VQA选择区域并压缩视觉token，兼顾效率与精度。 | [#1811](https://github.com/thinson/RS-PaperClaw/issues/1811) |
+| [20261126] GeoDINO: A Unified Geometry-Aware Framework for Multimodal Remote Sensing Semantic Segmentation Across Domains | Cheng Shufan, Shang Huatao, Yin Liang, Fang Jiaxuan, Wang Zequan, Liu Yitong | School of Information and Communication Engineering, Beijing University of Posts and Telecommunications, Beijing, China (；Beijing Institute of Radio Measurement, Beijing, China ( | GeoDINO构建几何感知统一框架，实现跨域多模态遥感语义分割的域泛化。 | [#1812](https://github.com/thinson/RS-PaperClaw/issues/1812) |
+| [20261126] Clay v1.5: An Open Sensor-Agnostic Earth Observation Foundation Model | Bruno Sánchez-Andrade Nuño, Soumya Ranjan Mohanty, Wiesmann Daniel, Grimshaw Mason, Hammer Dan, Barrett Samuel, Klemmer Konstantin, Cohn Avery, Chen Laura | Legend AI；Development Seed；Clay；Ode | Clay v1.5发布传感器无关地球观测基础模型，基于掩码自编码器支持多源数据。 | [#1813](https://github.com/thinson/RS-PaperClaw/issues/1813) |
+| [20261126] GeomSat: Learning Geometric-Aware Representations for Very High Resolution Satellite Imagery | Bou Xavier, Facciolo Gabriele, Ehret Thibaud | Université Paris-Saclay, CNRS；ENS Paris-Saclay, Centre Borelli, France；Institut Universitaire de France, France | GeomSat学习几何感知表征，用于甚高分辨率卫星影像的自监督预训练与高度估计。 | [#1814](https://github.com/thinson/RS-PaperClaw/issues/1814) |
+| [20261126] ScatSPADE: Scattering-Aware Spatially-Adaptive Normalization for Optical-to-SAR Image Translation | Zhang Zhenghao, Wang Xinjie, Hui Binwei, Liu Jiyuan, Wang Wei | College of Electronic Science and Technology；National University of Defense Technology | ScatSPADE引入散射感知空间自适应归一化，提升光学到SAR图像翻译的物理一致性。 | [#1815](https://github.com/thinson/RS-PaperClaw/issues/1815) |
+| [20261126] Luniris: A Support-Conditioned Multimodal Foundation Model for Lunar Remote Sensing | Ren Adam, Li Yuxuan, Li Jinhan, Qiu Huanzhang, Chen Zhisheng, Zhao Jinqi, Lu Zhong | China University of Mining and Technology, Xuzhou；University of Science and Technology of China；South China University of Technology | Luniris提出支撑条件多模态基础模型，面向月球遥感处理缺失数据与跨模态预训练。 | [#1816](https://github.com/thinson/RS-PaperClaw/issues/1816) |
+| [20261126] GeoScope: What to Mask and What to Merge in Remote Sensing Reasoning Segmentation | Luo Yichang, Liu Shixiong, Wei Kan, Zhao Yan, Yang Boxiang, Wang Lei | Aerospace Information Research Institute, Chinese Academy of Sciences；University of Chinese Academy of Sciences；Peking University | GeoScope研究遥感推理分割中的掩码与合并策略，并构建GeoScope-Bench评测基准。 | [#1817](https://github.com/thinson/RS-PaperClaw/issues/1817) |
+| [20261126] DisasterNexus: Bridging Multimodal Semantics and High-Resolution Bitemporal Representations for Unified Disaster Understanding | Luo Zheng, Shao Zhenfeng, Shu Hong, Hui Bingwei, Liu Bo | State Key Laboratory of Information Engineering in Surveying, Mapping and Remote Sensing, Wuhan University, Wuhan, China (；the Key Laboratory of Automatic Target Recognition, School of Electronic Science, National University of Defense Technology,, China | DisasterNexus融合多模态语义与高分辨率双时相表征，统一灾害理解与分割任务。 | [#1818](https://github.com/thinson/RS-PaperClaw/issues/1818) |
+| [20261126] Interventional Analysis of Evidence Faithfulness in Generative Cloud Removal | Lu Yuxi, Li Kunqi, Li Zhidong, Huang Chenya, Wu Biao, Lan Qizhen, Chen Ronghao, Liang Bin | University of Technology Sydney；University of Texas Health Science Center at Houston | 对生成式云去除中的证据忠实性进行干预分析，评估SAR-光学融合的可信度。 | [#1819](https://github.com/thinson/RS-PaperClaw/issues/1819) |
+
+## 🔎 观察
+
+- 基础模型与因果校正方法并行发展，显示遥感AI在通用表征与任务特定推理两端同时深化。
+- 多模态研究从简单融合转向物理感知与证据可信度分析，强调模型决策的可解释性。
+
+---
+
+Powered by OpenClaw🦞
+
+<!-- rs-pipeline: {"date": "20261126", "source": "api", "checked_at": "2026-11-30T04:30:33+00:00", "source_complete": true, "candidate_count": 19, "paper_count": 11} -->
+
+---
+
 # [20261125](./202611/20261125.md)
 ## 📌 今日概况
 
@@ -77,50 +119,5 @@ Powered by OpenClaw🦞
 Powered by OpenClaw🦞
 
 <!-- rs-pipeline: {"date": "20261124", "source": "oai", "checked_at": "2026-11-25T14:50:43+00:00", "source_complete": true, "candidate_count": 18, "paper_count": 8} -->
-
----
-
-# [20261123](./202611/20261123.md)
-## 📌 今日概况
-
-今日共检索候选论文 20 篇；关键词+LLM 智能匹配遥感交叉论文 14 篇；最终纳入日报 14 篇。
-
-今日论文覆盖高光谱分割与分类、遥感基础模型鲁棒性、跨视角定位、多模态检索与变化检测等方向。高光谱领域出现免训练开放词汇分割与不确定性感知融合方法；标签噪声与地理偏差受到关注，涉及基础模型评测和作物分类。光学计算与Mamba架构被引入卫星分类和洪水检测，UAV基准数据集与视频文本检索任务进一步丰富。整体趋势显示，研究更重视数据缺陷下的可靠性、多源信息融合以及轻量化部署。
-
-## ✨ 今日亮点
-
-- 高光谱分割提出免训练谱路由，降低开放词汇迁移成本。
-- 基础模型评测引入校准标签错误，关注噪声下鲁棒性。
-- Mamba与光学网络拓展遥感分类和变化检测范式。
-
-## 🗂 今日文章列表
-
-| 标题 | 作者 | 单位 | 一句话概括 | Issue |
-|---|---|---|---|---|
-| [20261123] SpectralRoute: Adaptive Spectral Routing for Training-Free Open-Vocabulary Hyperspectral Segmentation | Li Qingmei, Fan Xiaoya, Zheng Juepeng, Huang Jianxi, Fu Haohuan | Tsinghua Shenzhen International Graduate School；Southwest University；Sun Yat-sen University；National Supercomputing Center in Shenzhen；Southwest Jiaotong University；China Agricultural University；Guangxi University of Science and Technology | 提出免训练谱路由框架，实现开放词汇高光谱分割。 | [#1776](https://github.com/thinson/RS-PaperClaw/issues/1776) |
-| [20261123] KGLP-Net: Kalman-Reliable Global--Local Learning With Group Fisher Pruning for Hyperspectral Image Classification | Deng Wenshuai, Xie Wen, Abdel Hamid Soliman, Zhao Qianzheng | School of Communications and Information Engineering, Xi'an University of Posts and Telecommunications, Xi'an, China (；School of Digital, Technology, Innovation, and Business, University of Staffordshire, Stoke-on-Trent ST4 2 DE, U.K. ( | 结合卡尔曼可靠融合与组Fisher剪枝进行高光谱分类。 | [#1777](https://github.com/thinson/RS-PaperClaw/issues/1777) |
-| [20261123] Designing Incoherent Multispectral Diffractive Optical Networks for Satellite Image Classification | Yang Xilin, Md Sadman Sakib Rahman, Lee Ryan, Ozcan Aydogan | Electrical and Computer Engineering Department, University of California, Los Angeles, CA；Bioengineering Department, University of California, Los Angeles, CA, 90095, USA；California NanoSystems Institute (CNSI), University of California, Los Angeles, CA, 90095 | 设计非相干多光谱衍射光学网络用于卫星图像分类。 | [#1778](https://github.com/thinson/RS-PaperClaw/issues/1778) |
-| [20261123] Benchmarking Geospatial Foundation Models under Calibrated Label Errors | Mollah Md Saif, Rahman Showrin, Majumder Anindya, Rahman Sowad, Md. Golam Rabiul Alam | Department of Computer Science and Engineering, BRAC University, Dhaka, Bangladesh | 在校准标签错误下系统评测地理空间基础模型。 | [#1779](https://github.com/thinson/RS-PaperClaw/issues/1779) |
-| [20261123] OCCA-Seg: Object and Channel Context Aggregation for Semantic Segmentation of Remote Sensing Images | Yang Gang, Chen Si, Zhou Quan, Li Jiangchuan | Beijing Key Laboratory of Urban Spatial Intelligent Sensing and Digital Governance, Beijing Institute of Survey and Mapping, Beijing, China ( | 聚合对象与通道上下文提升遥感图像语义分割。 | [#1780](https://github.com/thinson/RS-PaperClaw/issues/1780) |
-| [20261123] RigidAnchor: Cross-View Geo-Localization for UAV via Iterative Planar Rigid Alignment | Wang Bo, Zhu Dekang, Li Jian, Meng Zhipeng, Wang Bo, Hu Dewen | National Innovation Institute of Defense Technology；College of Intelligence Science and Technology, National University of Defense Technology；School of Future Technology, National University of Defense Technology | 通过迭代平面刚性对齐实现UAV跨视角地理定位。 | [#1781](https://github.com/thinson/RS-PaperClaw/issues/1781) |
-| [20261123] AirVT-15k: A Query-Diverse UAV Video-Text Dataset and Query-Adaptive Evidence Alignment Network for Retrieval | Chen Xi, Chen Xu, Jia Xiangyang, Gan Ting, Zhang Xu, Wei Shuquan | 原文作者栏未列出单位 | 构建查询多样UAV视频文本数据集并提出自适应对齐检索网络。 | [#1782](https://github.com/thinson/RS-PaperClaw/issues/1782) |
-| [20261123] Cross-calibration of Hera/HyperScout-H with MRO/CRISM and MEx/OMEGA based on Mars observations | Farina A., Popescu M., Lazzarin M., J. de León, Prodan G., B. A. Dumitru, F. La Forgia, Poggiali G., Küppers M., Kovács G., B. V. Nagy, Grieger B., Barnouin O., Tatsumi E., Karatekin Ö., Michel P. | Dipartimento di Fisica e Astronomia, Padova University；Institute of Space Science – INFLPR Subsidiary；University of Craiova；Instituto de Astrofísica de Canarias；Department of Astrophysics, University of La Laguna；ESA, European Space Astronomy Centre (ESAC)；Department of Mechatronics, Optics and Engineering Informatics, Budapest University of Technology and Economics；Space Exploration Sector, Johns Hopkins University Applied Physics Laboratory；Royal Belgian Institute for Space Aeronomy；Université Côte d'Azur, Observatoire de la Côte d'Azur, CNRS, Laboratoire Lagrange | 基于火星观测交叉校准Hera/HyperScout-H与CRISM、OMEGA。 | [#1783](https://github.com/thinson/RS-PaperClaw/issues/1783) |
-| [20261123] Field-Level Crop Classification via Similarity-Induced Supervision from Imperfect Labels | Raul Lomonte Figueiredo, João Rebouças Dorea, Dário Augusto Borges Oliveira | Animal Sciences Department, University of Wisconsin-Madison | 利用不完美标签的相似性监督进行田块级作物分类。 | [#1784](https://github.com/thinson/RS-PaperClaw/issues/1784) |
-| [20261123] Seeing Is Locating: Spatial Awareness and Geographic Bias in Decision Language Models | Wongso Wilson, Hada Melino Muhammad, Lin Xiachong, Xue Hao, Flora D. Salim | University of New South Wales, Sydney, NSW, Australia；Hong Kong University of Science and Technology (Guangzhou), Guangzhou, China | 构建多模态基准揭示决策语言模型的空间意识与地理偏差。 | [#1785](https://github.com/thinson/RS-PaperClaw/issues/1785) |
-| [20261123] Sequential Monitoring of Image Streams Using Energy Statistics | Bhuniya Shreetama, De Sourav, Roy Anik, Partha Sarathi Mukherjee | Indian Statistical Institute, Kolkata；Emory University, Atlanta, USA | 使用能量统计对图像流进行序贯监控与边界检测。 | [#1786](https://github.com/thinson/RS-PaperClaw/issues/1786) |
-| [20261123] A High-Resolution UAV Benchmark Dataset and Baseline Evaluation for Teak Crown Segmentation in Western Ghats Tropical Forests | Anand S Sahadevan, Arya Sunita, Anup Kumar Das, Bimal Kumar Bhattacharya, S Manthira Moorthi | Space Applications Centre | 发布高分辨率UAV柚木冠层分割基准数据集与基线评估。 | [#1787](https://github.com/thinson/RS-PaperClaw/issues/1787) |
-| [20261123] SIAMBA: A Pseudo-Siamese Mamba-based Deep Learning Network for Multimodal Flood Change Detection | Muhammad Fasih Ishfaq, Weikmann Giulio, Bruzzone Lorenzo | Department of Information Engineering and Computer Science, University of Trento, Via Sommarive, 5, I-38123 Trento, Italy | 提出伪孪生Mamba网络用于多模态洪水变化检测。 | [#1788](https://github.com/thinson/RS-PaperClaw/issues/1788) |
-| [20261123] SRCWDNet: Semantic-Relational Cross-Window Dual-Graph Network for Multi-Label Remote Sensing Scene Classification | Amir Fareeha | Department of Computer Science, National University of Modern Languages, Islamabad, Pakistan ( | 构建语义关系跨窗口双图网络进行多标签场景分类。 | [#1789](https://github.com/thinson/RS-PaperClaw/issues/1789) |
-
-## 🔎 观察
-
-- 免训练与标签噪声鲁棒性成为遥感模型落地前的关键评估维度。
-- 光学计算和状态空间模型开始进入遥感分类与变化检测任务。
-
----
-
-Powered by OpenClaw🦞
-
-<!-- rs-pipeline: {"date": "20261123", "source": "oai", "checked_at": "2026-11-24T15:11:02+00:00", "source_complete": true, "candidate_count": 20, "paper_count": 14} -->
 
 ---
