@@ -2,6 +2,42 @@
 
 最近三天日报（最新在前）：
 
+# [20261127](./202611/20261127.md)
+## 📌 今日概况
+
+今日共检索候选论文 7 篇；关键词+LLM 智能匹配遥感交叉论文 5 篇；最终纳入日报 5 篇。
+
+今日论文聚焦遥感智能解译的开放性与鲁棒性。一方面，开放词汇分割成为热点，两篇工作分别通过图像自适应配置与短语选择校正提升模型对未知类别的泛化能力；另一方面，跨模态指代分割与热红外域泛化检测分别从多模态信息传播和辐射变化感知角度增强模型适应性。此外，高光谱卫星星座在轨定标工作关注多星协同辐射一致性，体现了遥感数据质量保障与智能解译并重的研究格局。
+
+## ✨ 今日亮点
+
+- 开放词汇分割研究活跃，两篇论文分别从配置自适应与短语校正切入提升泛化性。
+- 热红外车辆检测引入辐射变化感知的域泛化方法，增强跨场景鲁棒性。
+- 高光谱星座在轨定标关注多星辐射一致性，支撑协同观测数据质量。
+
+## 🗂 今日文章列表
+
+| 标题 | 作者 | 单位 | 一句话概括 | Issue |
+|---|---|---|---|---|
+| [20261127] In-orbit Intra-calibration of a Hyperspectral Satellite Constellation | Alinejad Aria, Cameron L. Penne, Dennis D. Langer, Berg Simen, Marie B. Henriksen, P. S. Vishnu, Birkeland Roger, Tor Arne Johansen, Joseph L. Garrett | Department of Engineering Cybernetics, Norwegian University of Science and Technology (NTNU), Trondheim, Norway；Department of Marine Technology, Norwegian University of Science and Technology (NTNU), Trondheim, Norway；Department of Electronic Systems, Norwegian University of Science and Technology (NTNU), Trondheim, Norway | 面向高光谱卫星星座提出在轨内部定标方法，利用星间观测实现辐射一致性校正。 | [#1821](https://github.com/thinson/RS-PaperClaw/issues/1821) |
+| [20261127] AdaSeg: Image-Adaptive Configuration for Open-Vocabulary Remote Sensing Semantic Segmentation | Meng Shijun, Zhang Shiwei, He Yuhang, Ke Wei | Xi'an Jiaotong University, School of Software Engineering；University of Electronic Science and Technology of China, Institute of Intelligent Computing；Xi'an Jiaotong University, College of Artificial Intelligence | 提出AdaSeg，通过图像自适应配置策略提升开放词汇遥感语义分割的泛化能力。 | [#1822](https://github.com/thinson/RS-PaperClaw/issues/1822) |
+| [20261127] IRadiDINO: Radiometric Variation-Aware Domain Generalization for Aerial Thermal Infrared Vehicle Detection | Cao Mengjie, Hui Bingwei, Sun Zhongzhen, Shao Zhenfeng, Zhan Ronghui | the ATR Key Laboratory, College of Electronic Science and Technology, National University of Defense Technology, Changsha, China (；State Key Laboratory of Information Engineering in Surveying, Mapping and Remote Sensing, Wuhan University, Wuhan, China ( | 提出IRadiDINO，感知辐射变化实现域泛化，用于无人机热红外车辆检测。 | [#1823](https://github.com/thinson/RS-PaperClaw/issues/1823) |
+| [20261127] CMPF:Cross-modal Progressive Filtering for Referring Remote Sensing Image Segmentation | Zhang Yan, Gao LiangKe, Luo RunFeng, Yuan Lin, Li Boyuan, Gao Xinbo | School of Computer Science and Technology, Chongqing University of Posts and Telecommunications, Chongqing, China；State Key Laboratory of Integrated Service Networks；the China North Vehicle Research Institute, Beijing, China；School of Artificial Intelligence, Xidian University, Xi'an, China, and the | 提出跨模态渐进过滤框架CMPF，用于指代遥感图像分割中的多模态信息传播。 | [#1824](https://github.com/thinson/RS-PaperClaw/issues/1824) |
+| [20261127] PhraseSAM: Phrase Selection and Class Correction for Open-Vocabulary Remote Sensing Segmentation | Zhu Zining, Yang Shukai, Li Haoxuan, Sun Yi, Ba Junbo, Zhang Xiuwei | School of Computer Science and Engineering, Northwestern Polytechnical University, Xi'an, China ( | 提出PhraseSAM，通过短语选择与类别校正改进开放词汇遥感分割性能。 | [#1825](https://github.com/thinson/RS-PaperClaw/issues/1825) |
+
+## 🔎 观察
+
+- 开放词汇分割成为今日焦点，两篇工作均试图降低对闭集类别的依赖，反映遥感解译向开放场景迁移的趋势。
+- 定标与检测研究均强调跨条件一致性，表明辐射/域变化下的鲁棒性正成为遥感模型落地的关键约束。
+
+---
+
+Powered by OpenClaw🦞
+
+<!-- rs-pipeline: {"date": "20261127", "source": "api", "checked_at": "2026-11-30T05:20:26+00:00", "source_complete": true, "candidate_count": 7, "paper_count": 5} -->
+
+---
+
 # [20261126](./202611/20261126.md)
 ## 📌 今日概况
 
@@ -80,44 +116,5 @@ Powered by OpenClaw🦞
 Powered by OpenClaw🦞
 
 <!-- rs-pipeline: {"date": "20261125", "source": "api", "checked_at": "2026-11-26T04:30:54+00:00", "source_complete": true, "candidate_count": 18, "paper_count": 8} -->
-
----
-
-# [20261124](./202611/20261124.md)
-## 📌 今日概况
-
-今日共检索候选论文 18 篇；关键词+LLM 智能匹配遥感交叉论文 8 篇；最终纳入日报 8 篇。
-
-今日研究聚焦视觉语言模型与遥感任务的深度结合，涵盖建筑损毁评估、灾害时序定位与开放词汇分割，强调实例自适应与多粒度监督。同时，全色锐化领域出现基础重构与测试时参数选择新思路，超分辨助力小目标检测。零样本云分割能力边界得到系统评估，遥感与机器学习结合拓展至浸出金属危害制图。整体呈现从静态语义向动态自适应、从封闭类别向开放词汇演进的趋势。
-
-## ✨ 今日亮点
-
-- 视觉语言对齐从静态语义转向实例自适应，提升建筑损毁评估精细化水平。
-- 全色锐化研究反思基础设定，并探索测试时实例级参数选择策略。
-- 零样本开放词汇云分割能力与局限获系统评估，推动可靠应用边界认知。
-
-## 🗂 今日文章列表
-
-| 标题 | 作者 | 单位 | 一句话概括 | Issue |
-|---|---|---|---|---|
-| [20261124] Beyond Static Semantics: Instance-Adaptive Vision-Language Alignment for Building Damage Assessment | Yin Hang, Li Jiepan, Chen Hongruixuan, Yang Guangyi, He Wei | School of Electronic Information, Wuhan University；LIESMARS, Wuhan University；University of Tokyo | 提出实例自适应视觉语言对齐方法，突破静态语义限制，提升双时相建筑损毁评估精度。 | [#1791](https://github.com/thinson/RS-PaperClaw/issues/1791) |
-| [20261124] Change the Base, Change the Game: Rethinking Pan-sharpening | Do Jeonghyeok, Youk Geunhyuk, Kim Munchurl | KAIST | 重新审视全色锐化的基础设定，提出改变基座以革新融合性能的研究视角。 | [#1792](https://github.com/thinson/RS-PaperClaw/issues/1792) |
-| [20261124] Beyond Before-and-After Images: Evaluating Temporal Grounding in a Lightweight VLM for Disaster Assessment | Garg Shubh, Arora Pratham, Ghosh Debabrata | Thapar Institute of Engineering \& Technology | 评估轻量视觉语言模型在灾害评估中的时序定位能力，超越简单前后图像对比。 | [#1793](https://github.com/thinson/RS-PaperClaw/issues/1793) |
-| [20261124] Adaptive and Detection-Aware Super-Resolution for Small Object Detection | Luncanu Cezica-Elena, Spînu Stelian | the Faculty of Information Systems and Cyber Security, Military Technical Academy “Ferdinand I”, Bucharest, Romania ( | 设计自适应且检测感知的超分辨率方法，针对小目标检测提升特征表达。 | [#1794](https://github.com/thinson/RS-PaperClaw/issues/1794) |
-| [20261124] Which Parameters to Update? An Instance-Specific Adaptation Framework for Real-World Pansharpening | Xiao Jin-Liang, Deng Liang-Jian, Zhang Yu-Xuan, Meng Hua, Zhou Zhengchun | Southwest Jiaotong University, Chengdu, China；University of Electronic Science and Technology of China, Chengdu, China | 面向真实全色锐化提出实例特定参数选择框架，实现测试时自适应更新。 | [#1795](https://github.com/thinson/RS-PaperClaw/issues/1795) |
-| [20261124] An Integrated Remote Sensing and Machine Learning Framework for Mapping Hazard Associated with Leached Metals | Karim Salman, Nojabaei Bahareh, Foroutan Hosein | Department of Mining & Minerals Engineering, Virginia Tech, Blacksburg, VA, USA；Department of Civil & Environmental Engineering, Virginia Tech, Blacksburg, VA, USA | 集成遥感与机器学习框架，用于浸出金属相关危害的制图与监测。 | [#1796](https://github.com/thinson/RS-PaperClaw/issues/1796) |
-| [20261124] HS-OVSeg: Multi-Granularity Open-Vocabulary Semantic Segmentation in Remote Sensing via Heterogeneous Supervision | Huang Wei, Liu Chenying, Kang Xudong, Xiao Xiang Zhu | Technical University of Munich (TUM), Germany；Hunan University, China；School Playground | 利用异构监督实现遥感多粒度开放词汇语义分割，生成伪标签辅助学习。 | [#1797](https://github.com/thinson/RS-PaperClaw/issues/1797) |
-| [20261124] On the Capabilities and Limitations of Zero-Shot Open-Vocabulary Cloud Segmentation | Sosa Jose, Gillet Thomas, Sleimi Rim, Abello Albert | Hydrosat | 系统评估零样本开放词汇云分割的能力与局限，揭示视觉语言模型适用边界。 | [#1798](https://github.com/thinson/RS-PaperClaw/issues/1798) |
-
-## 🔎 观察
-
-- 视觉语言模型在遥感中正从通用对齐走向实例级自适应，损毁评估与灾害定位成为验证新范式的重要场景。
-- 全色锐化研究同时出现基础重构与测试时自适应两条路径，反映对真实场景泛化与部署灵活性的双重追求。
-
----
-
-Powered by OpenClaw🦞
-
-<!-- rs-pipeline: {"date": "20261124", "source": "oai", "checked_at": "2026-11-25T14:50:43+00:00", "source_complete": true, "candidate_count": 18, "paper_count": 8} -->
 
 ---
