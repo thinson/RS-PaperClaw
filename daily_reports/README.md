@@ -2,6 +2,50 @@
 
 最近三天日报（最新在前）：
 
+# [20261130](./202611/20261130.md)
+## 📌 今日概况
+
+今日共检索候选论文 18 篇；关键词+LLM 智能匹配遥感交叉论文 13 篇；最终纳入日报 13 篇。
+
+今日研究呈现三条主线：合成数据与物理仿真加速遥感模型训练，涵盖多光谱地雷检测、场景级SAR模拟与知识驱动合成世界；视觉语言模型向多光谱、高光谱及零样本多检索扩展，强调跨模态对齐与真实光谱理解；基础模型与自监督学习持续深化，涉及线性时间SAR预训练、语义数据筛选与长时序地球观测动态建模。此外，跨视图定位与弱对齐RGBT检测关注空间归纳偏置与区域证据匹配。
+
+## ✨ 今日亮点
+
+- 合成数据与物理仿真成为遥感密集预测与SAR训练数据的重要补充路径。
+- 多光谱/高光谱视觉语言模型向真实光谱理解与零样本多检索任务延伸。
+- SAR基础模型探索线性时间编码器与信息稀疏图像预训练策略。
+
+## 🗂 今日文章列表
+
+| 标题 | 作者 | 单位 | 一句话概括 | Issue |
+|---|---|---|---|---|
+| [20261130] Synthetic-to-Real Imagery Substitution and Augmentation for Multispectral Landmine Detection | Li Evan, Mandakolathur Bhargav, Ruia Aryan, Raghavan Kabir, James E. Gallagher, Edward J. Oughton | Department of Geography and Geoinformation Science, George Mason University, Fairfax, VA | 研究合成到真实影像替换与增强策略，用于多光谱地雷检测，基于无人机平台验证。 | [#1835](https://github.com/thinson/RS-PaperClaw/issues/1835) |
+| [20261130] HyperUAV: Local Hypergraph Correspondence for Weakly Aligned RGBT Object Detection in UAV Imagery | Liang Ben, Han Meng, Liu Yuan, Bai Junqi, Wei Hongguang, Sui Xiubao, Chen Qian | Nanjing University of Science and Technology；The 28th Research Institute of China Electronics Technology Group Corporation | 提出局部超图对应方法，处理无人机RGBT检测中弱对齐模态的跨模态特征匹配。 | [#1836](https://github.com/thinson/RS-PaperClaw/issues/1836) |
+| [20261130] Pretraining Linear-Time Foundation Models on Information-Thin SAR Images | Wang Ke, Liu Jiale, Chen Lei, Wang Nanzhe, Ai Xiaofeng, Zhao Feng, Pan Xiaoyi | National University of Defense Technology；University of Edinburgh；Heriot-Watt University | 在信息稀疏SAR图像上预训练线性时间基础模型，采用Mamba-3编码器与掩码建模。 | [#1837](https://github.com/thinson/RS-PaperClaw/issues/1837) |
+| [20261130] Match Before You Merge: Region Evidence as a Spatial Inductive Bias for Cross-View Localization | Liu Jialang, Tong Tianfang, Zhou Le, Wei Yingmei, Guo Yanming | National Key Laboratory for Big Data and Decision；National University of Defense Technology (NUDT), Hunan, China；Changsha University of Science and Technology (CSUST), Hunan, China；Shanghai Jiao Tong University, Shanghai, China | 提出先匹配后合并策略，以区域证据作为空间归纳偏置用于跨视图卫星-无人机定位。 | [#1838](https://github.com/thinson/RS-PaperClaw/issues/1838) |
+| [20261130] HyperGPT: Toward Hyperspectral Image Understanding via Multimodal Large Language Models | Xu Mingzhen, Wu Chunyao, Yang Liqing, Si Dongchen, Wang Di, Guo Haonan, Du Bo | Wuhan University；Zhongguancun Academy | 构建HyperGPT多模态大语言模型，通过光谱-空间建模实现高光谱图像理解与视觉问答。 | [#1839](https://github.com/thinson/RS-PaperClaw/issues/1839) |
+| [20261130] TellusLoom: Weaving Knowledge into Synthetic Worlds for Dense Prediction in Remote Sensing | Song Jian, Chen Hongruixuan, Dai Pengyu, Chen Yuzeng, Ou Yafei, Xuan Weihao, Yang Jiaqi, Zhang Yiming, Xia Junshi, Yokoya Naoto | University of Tokyo；University of Wisconsin--Madison；University of Texas at Austin | TellusLoom将领域知识与世界规则融入合成世界生成，服务遥感密集预测任务。 | [#1840](https://github.com/thinson/RS-PaperClaw/issues/1840) |
+| [20261130] SynSAR: A Scene-Scale Physics-Based SAR Simulator and Dataset for Remote Sensing | Song Jian, Chen Hongruixuan, Zheng Hao, Dai Pengyu, Ou Yafei, Chen Yuzeng, Yang Songxiao, Wang Junjue, Xia Junshi, Natsuaki Ryo, Yokoya Naoto | RIKEN 2 The University of Tokyo 3 Institute of Science Tokyo；SynSAR at a glance. A procedural 3 D world (left) is rendered into a physics-based SAR image over the outlined region (center; VV | 发布SynSAR场景级物理SAR模拟器与数据集，支持深度学习训练数据生成。 | [#1841](https://github.com/thinson/RS-PaperClaw/issues/1841) |
+| [20261130] Towards True Multispectral Vision-Language Models for Earth Observation | Wolf Filip, Rolih Blaž, Luka Čehovin Zajc | University of Ljubljana, Faculty of Computer and Information Science, Slovenia | 面向地球观测构建真正多光谱视觉语言模型，实现零样本分类与语义分割。 | [#1842](https://github.com/thinson/RS-PaperClaw/issues/1842) |
+| [20261130] SPMR: Bridging Set Prediction and Multi-Positive Recognition for Fine-Grained Object Detection in Remote Sensing Images | Li Wentao, Zhao Danpei, Yuan Bo, Li Tian, Shi Zhenwei | the Tianmushan Laboratory, Beihang University, Hangzhou, China. ( | SPMR融合集合预测与多正样本识别，提升遥感图像细粒度目标检测性能。 | [#1843](https://github.com/thinson/RS-PaperClaw/issues/1843) |
+| [20261130] Remote Sensing Vision-Language Models for Zero-Shot Multi-Retrieval | Hachnochi Roy, Jaber Bolous, Silverman Vered, Gigi Yotam, Leifman George, Shekel Tomer, Beryozkin Genady | Google Research | 面向零样本多检索任务，构建遥感视觉语言模型并采用对比学习对齐多模态表征。 | [#1844](https://github.com/thinson/RS-PaperClaw/issues/1844) |
+| [20261130] EO-JEPA: Learning Long-Horizon Dynamics of Earth Observation | Diaa Addeen abuhani, Mohamed Atef Abouelhadid, Muhammad Akhtar Munir, Debary Hiyam, Fahad Shahbaz Khan, Khan Salman | Mohamed bin Zayed University of Artificial Intelligence；Massachusetts Institute of Technology；Link\"oping University；Australian National University | EO-JEPA学习地球观测长时序动态，以动作条件潜世界模型进行地表预测。 | [#1845](https://github.com/thinson/RS-PaperClaw/issues/1845) |
+| [20261130] Less Is More: Semantic Curation of Earth Observation Data for Self-Supervised Learning | Astruc Guillaume, Gonthier Nicolas, Mallet Clément, Landrieu Loic | LIGM, Ecole Nationale des Ponts et Chaussées, IP Paris, Univ Gustave Eiffel, CNRS；LASTIG, Univ Gustave Eiffel, IGN, ENSG | 提出语义筛选策略为自监督学习精选地球观测数据，主张少而精优于盲目扩量。 | [#1846](https://github.com/thinson/RS-PaperClaw/issues/1846) |
+| [20261130] Quantum-Inspired Multispectral Range Finding | Autumn Rose Landwehr, Thilini Bamunu Arachchige, Bashaiah Elaganuru, Allgaier Markus | Department of Physics and Astrophysics, University of North Dakota, Grand Forks, North Dakota, USA | 探索量子启发多光谱测距方法，结合高光谱成像与多光谱LiDAR进行色散辅助光谱测距。 | [#1847](https://github.com/thinson/RS-PaperClaw/issues/1847) |
+
+## 🔎 观察
+
+- 合成数据研究从图像替换增强走向物理仿真与知识驱动世界生成，但真实感与域差距评估仍是关键瓶颈。
+- 视觉语言模型在遥感领域加速向多光谱/高光谱原生支持演进，零样本多检索与细粒度理解成为新竞争点。
+
+---
+
+Powered by OpenClaw🦞
+
+<!-- rs-pipeline: {"date": "20261130", "source": "oai", "checked_at": "2026-12-01T23:01:11+00:00", "source_complete": true, "candidate_count": 18, "paper_count": 13} -->
+
+---
+
 # [20261129](./202611/20261129.md)
 ## 📌 今日概况
 
@@ -67,41 +111,5 @@ Powered by OpenClaw🦞
 Powered by OpenClaw🦞
 
 <!-- rs-pipeline: {"date": "20261128", "source": "api", "checked_at": "2026-12-01T04:30:58+00:00", "source_complete": true, "candidate_count": 13, "paper_count": 4} -->
-
----
-
-# [20261127](./202611/20261127.md)
-## 📌 今日概况
-
-今日共检索候选论文 7 篇；关键词+LLM 智能匹配遥感交叉论文 5 篇；最终纳入日报 5 篇。
-
-今日论文聚焦遥感智能解译的开放性与鲁棒性。一方面，开放词汇分割成为热点，两篇工作分别通过图像自适应配置与短语选择校正提升模型对未知类别的泛化能力；另一方面，跨模态指代分割与热红外域泛化检测分别从多模态信息传播和辐射变化感知角度增强模型适应性。此外，高光谱卫星星座在轨定标工作关注多星协同辐射一致性，体现了遥感数据质量保障与智能解译并重的研究格局。
-
-## ✨ 今日亮点
-
-- 开放词汇分割研究活跃，两篇论文分别从配置自适应与短语校正切入提升泛化性。
-- 热红外车辆检测引入辐射变化感知的域泛化方法，增强跨场景鲁棒性。
-- 高光谱星座在轨定标关注多星辐射一致性，支撑协同观测数据质量。
-
-## 🗂 今日文章列表
-
-| 标题 | 作者 | 单位 | 一句话概括 | Issue |
-|---|---|---|---|---|
-| [20261127] In-orbit Intra-calibration of a Hyperspectral Satellite Constellation | Alinejad Aria, Cameron L. Penne, Dennis D. Langer, Berg Simen, Marie B. Henriksen, P. S. Vishnu, Birkeland Roger, Tor Arne Johansen, Joseph L. Garrett | Department of Engineering Cybernetics, Norwegian University of Science and Technology (NTNU), Trondheim, Norway；Department of Marine Technology, Norwegian University of Science and Technology (NTNU), Trondheim, Norway；Department of Electronic Systems, Norwegian University of Science and Technology (NTNU), Trondheim, Norway | 面向高光谱卫星星座提出在轨内部定标方法，利用星间观测实现辐射一致性校正。 | [#1821](https://github.com/thinson/RS-PaperClaw/issues/1821) |
-| [20261127] AdaSeg: Image-Adaptive Configuration for Open-Vocabulary Remote Sensing Semantic Segmentation | Meng Shijun, Zhang Shiwei, He Yuhang, Ke Wei | Xi'an Jiaotong University, School of Software Engineering；University of Electronic Science and Technology of China, Institute of Intelligent Computing；Xi'an Jiaotong University, College of Artificial Intelligence | 提出AdaSeg，通过图像自适应配置策略提升开放词汇遥感语义分割的泛化能力。 | [#1822](https://github.com/thinson/RS-PaperClaw/issues/1822) |
-| [20261127] IRadiDINO: Radiometric Variation-Aware Domain Generalization for Aerial Thermal Infrared Vehicle Detection | Cao Mengjie, Hui Bingwei, Sun Zhongzhen, Shao Zhenfeng, Zhan Ronghui | the ATR Key Laboratory, College of Electronic Science and Technology, National University of Defense Technology, Changsha, China (；State Key Laboratory of Information Engineering in Surveying, Mapping and Remote Sensing, Wuhan University, Wuhan, China ( | 提出IRadiDINO，感知辐射变化实现域泛化，用于无人机热红外车辆检测。 | [#1823](https://github.com/thinson/RS-PaperClaw/issues/1823) |
-| [20261127] CMPF:Cross-modal Progressive Filtering for Referring Remote Sensing Image Segmentation | Zhang Yan, Gao LiangKe, Luo RunFeng, Yuan Lin, Li Boyuan, Gao Xinbo | School of Computer Science and Technology, Chongqing University of Posts and Telecommunications, Chongqing, China；State Key Laboratory of Integrated Service Networks；the China North Vehicle Research Institute, Beijing, China；School of Artificial Intelligence, Xidian University, Xi'an, China, and the | 提出跨模态渐进过滤框架CMPF，用于指代遥感图像分割中的多模态信息传播。 | [#1824](https://github.com/thinson/RS-PaperClaw/issues/1824) |
-| [20261127] PhraseSAM: Phrase Selection and Class Correction for Open-Vocabulary Remote Sensing Segmentation | Zhu Zining, Yang Shukai, Li Haoxuan, Sun Yi, Ba Junbo, Zhang Xiuwei | School of Computer Science and Engineering, Northwestern Polytechnical University, Xi'an, China ( | 提出PhraseSAM，通过短语选择与类别校正改进开放词汇遥感分割性能。 | [#1825](https://github.com/thinson/RS-PaperClaw/issues/1825) |
-
-## 🔎 观察
-
-- 开放词汇分割成为今日焦点，两篇工作均试图降低对闭集类别的依赖，反映遥感解译向开放场景迁移的趋势。
-- 定标与检测研究均强调跨条件一致性，表明辐射/域变化下的鲁棒性正成为遥感模型落地的关键约束。
-
----
-
-Powered by OpenClaw🦞
-
-<!-- rs-pipeline: {"date": "20261127", "source": "api", "checked_at": "2026-11-30T05:20:26+00:00", "source_complete": true, "candidate_count": 7, "paper_count": 5} -->
 
 ---
