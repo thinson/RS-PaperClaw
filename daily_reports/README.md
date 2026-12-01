@@ -2,6 +2,41 @@
 
 最近三天日报（最新在前）：
 
+# [20261128](./202611/20261128.md)
+## 📌 今日概况
+
+今日共检索候选论文 13 篇；关键词+LLM 智能匹配遥感交叉论文 4 篇；最终纳入日报 4 篇。
+
+今日研究聚焦遥感视觉模型的多场景适配与生成式方法。跨区域建筑属性评估对比通用与专用视觉模型，强调标签时间校验；SAR到光学图像翻译提出分阶段像素空间扩散，摆脱VAE依赖；开放词汇变化检测探索多模态大模型反馈实现免训练校正；地球观测领域则尝试冻结特征与高斯令牌空间的无梯度核预测。整体趋势显示，研究正从单一模型性能转向跨域泛化、生成质量与免训练适配的平衡。
+
+## ✨ 今日亮点
+
+- 跨区域评估揭示通用与专用视觉模型在建筑属性提取上的差异。
+- SAR到光学翻译采用分阶段像素空间扩散，降低生成步骤依赖。
+- 多模态大模型反馈驱动免训练开放词汇变化检测校正。
+
+## 🗂 今日文章列表
+
+| 标题 | 作者 | 单位 | 一句话概括 | Issue |
+|---|---|---|---|---|
+| [20261128] Generalist vs. Specialist Vision Models for Building Attributes: A Cross-Region Evaluation with Time-Checked Labels | Seyedeh Mobina Noorani, Karla Saldana Ochoa | College of Design, Construction and Planning, University of Florida, Gainesville, FL 32611, USA；Department of Electrical and Computer Engineering, University of Florida, Gainesville, FL 32611, USA | 跨区域评估通用与专用视觉模型提取建筑属性，并引入时间校验标签。 | [#1827](https://github.com/thinson/RS-PaperClaw/issues/1827) |
+| [20261128] SPACE-SET: Staged Pixel-Space Adaptation of Conditioning and EO Generation for Low-Step SAR-to-EO Translation | Lee Hyunseo, Do Jeonghyeok, Kim Munchurl | KAIST | 提出分阶段像素空间扩散框架，实现低步数SAR到光学图像翻译。 | [#1828](https://github.com/thinson/RS-PaperClaw/issues/1828) |
+| [20261128] Look Back Before You Change: Exploring Multimodal LLM Feedback for Training-free Open-Vocabulary Change Detection | Guo Qirui, Wang Libo, Su Yuanchao, Ma Xianping, Zhang Xiaokang | Nanjing University of Information Science and Technology；University of Macau；Xi'an University of Science and Technology；Southwest Jiaotong University；Wuhan University | 利用多模态大模型反馈进行免训练开放词汇变化检测与校正。 | [#1829](https://github.com/thinson/RS-PaperClaw/issues/1829) |
+| [20261128] From Frozen Features to Gaussian Token Spaces: Gradient-Free Kernel Prediction for Earth Observation | Dominik J. Mühlematter, Janz Philip, Xia Xue, Schindler Konrad, Aasen Helge, Mehmet Ozgur Turkoglu | Institution1；Institution1 address；Institution2；First line of institution2 address | 基于冻结特征与高斯令牌空间的无梯度核预测用于地球观测。 | [#1830](https://github.com/thinson/RS-PaperClaw/issues/1830) |
+
+## 🔎 观察
+
+- 免训练与无梯度方法增多，反映对计算效率与部署灵活性的关注上升。
+- 生成式翻译与变化检测均强调反馈或分阶段策略，以提升结果可靠性。
+
+---
+
+Powered by OpenClaw🦞
+
+<!-- rs-pipeline: {"date": "20261128", "source": "api", "checked_at": "2026-12-01T04:30:58+00:00", "source_complete": true, "candidate_count": 13, "paper_count": 4} -->
+
+---
+
 # [20261127](./202611/20261127.md)
 ## 📌 今日概况
 
@@ -77,44 +112,5 @@ Powered by OpenClaw🦞
 Powered by OpenClaw🦞
 
 <!-- rs-pipeline: {"date": "20261126", "source": "api", "checked_at": "2026-11-30T04:30:33+00:00", "source_complete": true, "candidate_count": 19, "paper_count": 11} -->
-
----
-
-# [20261125](./202611/20261125.md)
-## 📌 今日概况
-
-今日共检索候选论文 18 篇；关键词+LLM 智能匹配遥感交叉论文 8 篇；最终纳入日报 8 篇。
-
-今日研究围绕遥感基础模型与域适应展开，涵盖SAR海事感知、多模态大模型蒸馏、农业制图可解释性及地理空间模型评估工具。同时，SAR图像配准与去斑可解释性、建筑损毁跨事件迁移、大场景正射影像生成等方向亦有推进，整体呈现从模型能力构建向评估、解释与鲁棒应用延伸的趋势。
-
-## ✨ 今日亮点
-
-- SAR与基础模型结合用于海事感知，探索潜空间表征的域内应用。
-- 提出地理空间基础模型评估工具，推动模型比较的标准化与可复现。
-- 关注SAR斑噪的神经元级可解释性，为模型鲁棒性分析提供新视角。
-
-## 🗂 今日文章列表
-
-| 标题 | 作者 | 单位 | 一句话概括 | Issue |
-|---|---|---|---|---|
-| [20261125] Enhancing Maritime Domain Awareness using Latent Space Representations | Vinge Rikard, Miguel A. Belenguer-Plomer, Wittmann Isabelle, Dumitru Octavian, Lazzarini Michele, Albani Sergio, Conrad M Albrecht | Earth Observation Center, German Aerospace Center (DLR), Germany；European Union Satellite Centre (SatCen)；Department of Physics, Oxford University, United Kingdom | 利用潜空间表征增强海事态势感知，结合Sentinel-1 SAR与TerraMind模型探索应用。 | [#1800](https://github.com/thinson/RS-PaperClaw/issues/1800) |
-| [20261125] Seeing the Right Context: Grounded On-Policy Distillation for Remote Sensing | Luo Yichang, Zhu Hourun, Liu Shixiong, Wei Kan, Liang Shi, Zhang Yidan, Wang Lei | Aerospace Information Research Institute, Chinese Academy of Sciences；University of Chinese Academy of Sciences；Beijing Institute of Technology；Huazhong University of Science and Technology | 提出 grounded on-policy 蒸馏方法，提升遥感多模态大模型的空间上下文理解能力。 | [#1801](https://github.com/thinson/RS-PaperClaw/issues/1801) |
-| [20261125] Assessing the Physical Interpretability of AlphaEarth Foundation Embeddings Through Multi-Sensor Satellite Time-Series Benchmarking for Agricultural Mapping | El Houcine El Moussaoui, Chouaib El Hachimi, Khabba Saïd, Belaqziz Salwa, Bouchra Ait Hssaine, Lahrouni Abderrahman, Er-Raki Salah, Chehbouni Abdelghani | LMFE, Department of Physics, Faculty of Sciences Semlalia, Cadi Ayyad University, Marrakesh, Morocco；JC STEM Lab of Earth Observations, Department of Land Surveying and Geospatial Science, The Hong Kong；Polytechnic University, Hung Hom, Kowloon, Hong Kong；Research Centre for Artificial Intelligence in Geomatics, The Hong Kong Polytechnic University, Hung Hom；Center for Remote Sensing Applications, Mohammed VI Polytechnic University, Benguerir, Morocco；LabSIV Laboratory, Faculty of Science, Department of Computer Science, Ibn Zohr University, Agadir, Morocco；Laboratory of Excellence in Agrobiotechnology and Bioengineering, Center of Agrobiotechnology and；Bioengineering, Faculty of Sciences and Techniques, Cadi Ayyad University, Marrakesh, Morocco | 通过多传感器时序基准评估AlphaEarth基础嵌入的物理可解释性，面向农业制图。 | [#1802](https://github.com/thinson/RS-PaperClaw/issues/1802) |
-| [20261125] geo-eval-harness: An Evaluation Harness for Geospatial Foundation Models | Lehmann Nils, Robinson Caleb, Corley Isaac, Marcus Jennifer, Becker-Reshef Inbal, Juan M. Lavista Ferres, Kerner Hannah | Microsoft AI for Good Research Lab；Arizona State University | 发布geo-eval-harness评估工具，支持地理空间基础模型的标准化分割性能比较。 | [#1803](https://github.com/thinson/RS-PaperClaw/issues/1803) |
-| [20261125] Tortho-Gaussian++: Suppressing Geometric Drift and Floaters for Robust Gravity-Aligned TDOM Generation in Large-Scale Aerial Scenes | Wang Xiang, Wang Xin, Zhan Zongqian | aSchool of Geodesy and Geomatics, Wuhan University, Wuhan, 430079, Hubei, China；LAB-whu/Tortho-Gaussian-PlusPlus/ | 改进Tortho-Gaussian++，抑制几何漂移与浮点伪影，实现大场景重力对齐TDOM生成。 | [#1804](https://github.com/thinson/RS-PaperClaw/issues/1804) |
-| [20261125] Bridging Transferability and Discriminability via Positive-Unlabeled Domain Adaptation for Building Damage Mapping Across Disaster Events | Wang Qirui, Zhao Hengwei, Yang Xiaoshu, Li Jingtao, Li Bo, Popescu Sorin, Feagin Rusty, Jiao Wenzhe | Department of Ecology and Conservation Biology, Texas A\&M University；Department of Computer Science, Rice University；Department of Computer Science and Technology, University of Cambridge；Department of Civil \& Environmental Engineering, Texas A\&M University | 基于正-无标签域适应方法，跨灾害事件实现建筑损毁制图的迁移性与判别性平衡。 | [#1805](https://github.com/thinson/RS-PaperClaw/issues/1805) |
-| [20261125] MOVR-SAR: A Multi-resolution SAR Registration Dataset under Orbit-crossing and View-variant Imaging Differences | Pu Yuchi, Qi Bosong, Shi Pengcheng, Li Jiayuan | School of Remote Sensing and Information Engineering, Wuhan University；Hubei Luojia Laboratory | 构建MOVR-SAR多分辨率SAR配准数据集，覆盖轨道交叉与视角变化成像差异。 | [#1806](https://github.com/thinson/RS-PaperClaw/issues/1806) |
-| [20261125] Interpreting Speckle Effects Through Neuron Interventions | Shubham K. Singh, Krishna Hare | Tufts University; 2 University of Texas at Austin | 通过神经元干预解释SAR模型中的斑噪效应，揭示噪声对网络表征的影响机制。 | [#1807](https://github.com/thinson/RS-PaperClaw/issues/1807) |
-
-## 🔎 观察
-
-- 基础模型评估与可解释性成为今日焦点，反映社区从追求性能转向关注模型可信度与物理一致性。
-- SAR相关研究覆盖感知、配准与去斑解释，显示SAR数据处理链条正被系统性地重新审视与增强。
-
----
-
-Powered by OpenClaw🦞
-
-<!-- rs-pipeline: {"date": "20261125", "source": "api", "checked_at": "2026-11-26T04:30:54+00:00", "source_complete": true, "candidate_count": 18, "paper_count": 8} -->
 
 ---
