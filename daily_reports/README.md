@@ -2,6 +2,54 @@
 
 最近三天日报（最新在前）：
 
+# [20261203](./202612/20261203.md)
+## 📌 今日概况
+
+今日共检索候选论文 18 篇；关键词+LLM 智能匹配遥感交叉论文 9 篇；最终纳入日报 8 篇。
+
+今日研究呈现多模态大模型与物理模型深度融合的趋势。高分辨率遥感MLLM通过视觉token剪枝提升效率，红外辐射传输与热高光谱反演引入注意力与敏感性引导的神经代理。同时，生成式方法（路网引导图像生成）与鲁棒视觉定位（语言-目标对应维护）受到关注，农业热超分和零样本高光谱压缩则拓展了应用边界。整体上，物理约束与数据驱动结合、任务导向的轻量化设计成为主流。
+
+## ✨ 今日亮点
+
+- RSPrune以移除敏感性引导视觉token剪枝，提升超高分辨率遥感MLLM效率。
+- IRRADIA用注意力神经代理替代红外辐射传输模型，服务高光谱数据同化。
+- StableVG通过目标索引记忆与专家混合，维持遥感视觉定位的语言-目标对应。
+
+## 🗂 今日文章列表
+
+| 标题 | 作者 | 单位 | 一句话概括 | Issue |
+|---|---|---|---|---|
+| [20261203] RSPrune: Removal-Sensitivity-Guided Visual Token Pruning for Ultra-High-Resolution Remote Sensing MLLMs | Zhao Sihang, Jiang Chengjie, Li Jing, Zhou Yunqi, Yan Jiafeng, Li Jonathan | East China Normal University；Tsinghua University；Zhejiang University；Central University of Finance and Economics；University of Waterloo | 提出RSPrune，基于移除敏感性引导视觉token剪枝，降低超高分辨率遥感MLLM计算开销。 | [#1872](https://github.com/thinson/RS-PaperClaw/issues/1872) |
+| [20261203] IRRADIA: an Attention-based Neural emulation of Infrared Radiative Transfer Model for hyperspectral sensors | Raciti Simone, Martinazzo Michele, Giovanni De Cillis, Ortolani Alberto, Sgattoni Cristina, Stefano Della Fera, Maestri Tiziano, Masiello Guido, Carrassi Alberto | Department of Physics ``Augusto Righi'', University of Bologna, Viale Carlo Berti Pichat 6/2；National Research Council of Italy, Institute of BioEconomy, Via Madonna del Piano 10；National Research Council of Italy, Applied Physics Institute ``Nello Carrara'', Via Madonna del Piano 10；Department of Engineering, University of Basilicata, Via dell'Ateneo Lucano 10；Department of Meteorology, University of Reading, Brian Hoskins Building, Whiteknights, Reading RG6 | 构建IRRADIA，以注意力神经网络代理红外辐射传输模型，支持高光谱传感器数据同化。 | [#1873](https://github.com/thinson/RS-PaperClaw/issues/1873) |
+| [20261203] Graph2Road: Remote Sensing Image Generation in Overpass Scenes Guided by Road Graphs | Yin Pan, Cai Haotong, Yang Shuai, Tang Datao, Shou Yuntao, Wang Hao, Li Kaiyu, Zhao Cong, Cao Xiangyong | Xi'an Jiaotong University | 提出Graph2Road，利用路网图空间编码器引导生成立交场景遥感图像。 | [#1874](https://github.com/thinson/RS-PaperClaw/issues/1874) |
+| [20261203] SensiTeX: Sensitivity-Guided Recovery of Temperature, Emissivity, and Texture from Thermal Hyperspectral Images | Lin Jiale, Chen Jiashuo, Song Bingxuan, Yuan Xin, Bao Fanglin | School of Engineering, Westlake University；School of Science, Westlake University | 提出SensiTeX，基于敏感性引导与物理渲染模型，从热高光谱图像恢复温度、发射率和纹理。 | [#1875](https://github.com/thinson/RS-PaperClaw/issues/1875) |
+| [20261203] StableVG: Maintaining Language-Target Correspondence for Robust Remote Sensing Visual Grounding | Wan Yu, Zhang Zaiyan, Li Jie, Lin Liupeng, Shi Shaowei, Xiao Yi, Yu Rui, Zhang Yao, Yuan Qiangqiang | SGG, Wuhan University；Hubei Luojia Laboratory；SRES, Wuhan University；LIESMARS, Wuhan University；CSAI, Zhengzhou University | 提出StableVG，通过目标索引记忆与专家混合，保持遥感视觉定位中语言与目标的对应关系。 | [#1876](https://github.com/thinson/RS-PaperClaw/issues/1876) |
+| [20261203] AgriTATSR: Agricultural Task-Aware Thermal Super-Resolution for Crop Water Stress Assessment | Phan Nguyen Phu, Minh Tran Quang, Sang Nguyen Quang, Dang Bui Dinh | Hanoi - Amsterdam High School for the Gifted, Hanoi, Vietnam；Department of Computer Science, National Yang Ming Chiao Tung University, Hsinchu, Taiwan；VNU University of Engineering and Technology, Hanoi, Vietnam | 提出AgriTATSR，面向农业任务的热红外超分辨率框架，结合RGB引导评估作物水分胁迫。 | [#1877](https://github.com/thinson/RS-PaperClaw/issues/1877) |
+| [20261203] ObliqueLoc: Continuous Oblique-View UAV Geo-Localization Using a Georeferenced 2D Map | Liu Yu, Zhang Xiaoran, Li Kejie, Xiao Huaxin | College of Systems Engineering, National University of Defense Technology, Changsha, China ( | 提出ObliqueLoc，利用地理参考2D地图与单目序列，实现连续斜视无人机地理定位。 | [#1878](https://github.com/thinson/RS-PaperClaw/issues/1878) |
+| [20261203] ZSHSI: Zero-Shot Hyperspectral Compression via Spectral Dimensionality Reduction | Zhao Mengyu, Xie Yongyu, Zafari Ali, Jalali Shirin | Rutgers University；Georgia Institute of Technology | 提出ZSHSI，通过光谱降维与神经编码实现零样本高光谱图像压缩。 | [#1879](https://github.com/thinson/RS-PaperClaw/issues/1879) |
+
+## ⚠️ 未纳入日报的匹配论文
+
+以下论文通过关键词/LLM 筛选，但在处理过程中失败未纳入日报。点击 arXiv 链接可查看原文。
+
+| 标题 | arXiv | 失败原因 |
+|------|-------|----------|
+| Diagnosing Classification Uncertainty of Hyperspectral Land-Cover Maps with Conformal Prediction and Spectral Unmixing | [2612.06068v1](https://arxiv.org/abs/2612.06068v1) | 质检未通过: 单位为空或无效 |
+
+
+## 🔎 观察
+
+- 视觉token剪枝与神经代理成为降低大模型和高光谱计算成本的主流思路，强调任务感知的轻量化。
+- 物理模型与学习先验的结合更紧密，热反演、辐射传输和超分任务均引入敏感性或渲染约束。
+
+---
+
+Powered by OpenClaw🦞
+
+<!-- rs-pipeline: {"date": "20261203", "source": "api", "checked_at": "2026-12-04T04:30:42+00:00", "source_complete": true, "candidate_count": 18, "paper_count": 8, "partial": true, "skipped_arxiv_ids": ["2612.06068v1"]} -->
+
+---
+
 # [20261202](./202612/20261202.md)
 ## 📌 今日概况
 
@@ -91,49 +139,5 @@ Powered by OpenClaw🦞
 Powered by OpenClaw🦞
 
 <!-- rs-pipeline: {"date": "20261201", "source": "oai", "checked_at": "2026-12-03T04:11:10+00:00", "source_complete": true, "candidate_count": 26, "paper_count": 14} -->
-
----
-
-# [20261130](./202611/20261130.md)
-## 📌 今日概况
-
-今日共检索候选论文 18 篇；关键词+LLM 智能匹配遥感交叉论文 13 篇；最终纳入日报 13 篇。
-
-今日研究呈现三条主线：合成数据与物理仿真加速遥感模型训练，涵盖多光谱地雷检测、场景级SAR模拟与知识驱动合成世界；视觉语言模型向多光谱、高光谱及零样本多检索扩展，强调跨模态对齐与真实光谱理解；基础模型与自监督学习持续深化，涉及线性时间SAR预训练、语义数据筛选与长时序地球观测动态建模。此外，跨视图定位与弱对齐RGBT检测关注空间归纳偏置与区域证据匹配。
-
-## ✨ 今日亮点
-
-- 合成数据与物理仿真成为遥感密集预测与SAR训练数据的重要补充路径。
-- 多光谱/高光谱视觉语言模型向真实光谱理解与零样本多检索任务延伸。
-- SAR基础模型探索线性时间编码器与信息稀疏图像预训练策略。
-
-## 🗂 今日文章列表
-
-| 标题 | 作者 | 单位 | 一句话概括 | Issue |
-|---|---|---|---|---|
-| [20261130] Synthetic-to-Real Imagery Substitution and Augmentation for Multispectral Landmine Detection | Li Evan, Mandakolathur Bhargav, Ruia Aryan, Raghavan Kabir, James E. Gallagher, Edward J. Oughton | Department of Geography and Geoinformation Science, George Mason University, Fairfax, VA | 研究合成到真实影像替换与增强策略，用于多光谱地雷检测，基于无人机平台验证。 | [#1835](https://github.com/thinson/RS-PaperClaw/issues/1835) |
-| [20261130] HyperUAV: Local Hypergraph Correspondence for Weakly Aligned RGBT Object Detection in UAV Imagery | Liang Ben, Han Meng, Liu Yuan, Bai Junqi, Wei Hongguang, Sui Xiubao, Chen Qian | Nanjing University of Science and Technology；The 28th Research Institute of China Electronics Technology Group Corporation | 提出局部超图对应方法，处理无人机RGBT检测中弱对齐模态的跨模态特征匹配。 | [#1836](https://github.com/thinson/RS-PaperClaw/issues/1836) |
-| [20261130] Pretraining Linear-Time Foundation Models on Information-Thin SAR Images | Wang Ke, Liu Jiale, Chen Lei, Wang Nanzhe, Ai Xiaofeng, Zhao Feng, Pan Xiaoyi | National University of Defense Technology；University of Edinburgh；Heriot-Watt University | 在信息稀疏SAR图像上预训练线性时间基础模型，采用Mamba-3编码器与掩码建模。 | [#1837](https://github.com/thinson/RS-PaperClaw/issues/1837) |
-| [20261130] Match Before You Merge: Region Evidence as a Spatial Inductive Bias for Cross-View Localization | Liu Jialang, Tong Tianfang, Zhou Le, Wei Yingmei, Guo Yanming | National Key Laboratory for Big Data and Decision；National University of Defense Technology (NUDT), Hunan, China；Changsha University of Science and Technology (CSUST), Hunan, China；Shanghai Jiao Tong University, Shanghai, China | 提出先匹配后合并策略，以区域证据作为空间归纳偏置用于跨视图卫星-无人机定位。 | [#1838](https://github.com/thinson/RS-PaperClaw/issues/1838) |
-| [20261130] HyperGPT: Toward Hyperspectral Image Understanding via Multimodal Large Language Models | Xu Mingzhen, Wu Chunyao, Yang Liqing, Si Dongchen, Wang Di, Guo Haonan, Du Bo | Wuhan University；Zhongguancun Academy | 构建HyperGPT多模态大语言模型，通过光谱-空间建模实现高光谱图像理解与视觉问答。 | [#1839](https://github.com/thinson/RS-PaperClaw/issues/1839) |
-| [20261130] TellusLoom: Weaving Knowledge into Synthetic Worlds for Dense Prediction in Remote Sensing | Song Jian, Chen Hongruixuan, Dai Pengyu, Chen Yuzeng, Ou Yafei, Xuan Weihao, Yang Jiaqi, Zhang Yiming, Xia Junshi, Yokoya Naoto | University of Tokyo；University of Wisconsin--Madison；University of Texas at Austin | TellusLoom将领域知识与世界规则融入合成世界生成，服务遥感密集预测任务。 | [#1840](https://github.com/thinson/RS-PaperClaw/issues/1840) |
-| [20261130] SynSAR: A Scene-Scale Physics-Based SAR Simulator and Dataset for Remote Sensing | Song Jian, Chen Hongruixuan, Zheng Hao, Dai Pengyu, Ou Yafei, Chen Yuzeng, Yang Songxiao, Wang Junjue, Xia Junshi, Natsuaki Ryo, Yokoya Naoto | RIKEN 2 The University of Tokyo 3 Institute of Science Tokyo；SynSAR at a glance. A procedural 3 D world (left) is rendered into a physics-based SAR image over the outlined region (center; VV | 发布SynSAR场景级物理SAR模拟器与数据集，支持深度学习训练数据生成。 | [#1841](https://github.com/thinson/RS-PaperClaw/issues/1841) |
-| [20261130] Towards True Multispectral Vision-Language Models for Earth Observation | Wolf Filip, Rolih Blaž, Luka Čehovin Zajc | University of Ljubljana, Faculty of Computer and Information Science, Slovenia | 面向地球观测构建真正多光谱视觉语言模型，实现零样本分类与语义分割。 | [#1842](https://github.com/thinson/RS-PaperClaw/issues/1842) |
-| [20261130] SPMR: Bridging Set Prediction and Multi-Positive Recognition for Fine-Grained Object Detection in Remote Sensing Images | Li Wentao, Zhao Danpei, Yuan Bo, Li Tian, Shi Zhenwei | the Tianmushan Laboratory, Beihang University, Hangzhou, China. ( | SPMR融合集合预测与多正样本识别，提升遥感图像细粒度目标检测性能。 | [#1843](https://github.com/thinson/RS-PaperClaw/issues/1843) |
-| [20261130] Remote Sensing Vision-Language Models for Zero-Shot Multi-Retrieval | Hachnochi Roy, Jaber Bolous, Silverman Vered, Gigi Yotam, Leifman George, Shekel Tomer, Beryozkin Genady | Google Research | 面向零样本多检索任务，构建遥感视觉语言模型并采用对比学习对齐多模态表征。 | [#1844](https://github.com/thinson/RS-PaperClaw/issues/1844) |
-| [20261130] EO-JEPA: Learning Long-Horizon Dynamics of Earth Observation | Diaa Addeen abuhani, Mohamed Atef Abouelhadid, Muhammad Akhtar Munir, Debary Hiyam, Fahad Shahbaz Khan, Khan Salman | Mohamed bin Zayed University of Artificial Intelligence；Massachusetts Institute of Technology；Link\"oping University；Australian National University | EO-JEPA学习地球观测长时序动态，以动作条件潜世界模型进行地表预测。 | [#1845](https://github.com/thinson/RS-PaperClaw/issues/1845) |
-| [20261130] Less Is More: Semantic Curation of Earth Observation Data for Self-Supervised Learning | Astruc Guillaume, Gonthier Nicolas, Mallet Clément, Landrieu Loic | LIGM, Ecole Nationale des Ponts et Chaussées, IP Paris, Univ Gustave Eiffel, CNRS；LASTIG, Univ Gustave Eiffel, IGN, ENSG | 提出语义筛选策略为自监督学习精选地球观测数据，主张少而精优于盲目扩量。 | [#1846](https://github.com/thinson/RS-PaperClaw/issues/1846) |
-| [20261130] Quantum-Inspired Multispectral Range Finding | Autumn Rose Landwehr, Thilini Bamunu Arachchige, Bashaiah Elaganuru, Allgaier Markus | Department of Physics and Astrophysics, University of North Dakota, Grand Forks, North Dakota, USA | 探索量子启发多光谱测距方法，结合高光谱成像与多光谱LiDAR进行色散辅助光谱测距。 | [#1847](https://github.com/thinson/RS-PaperClaw/issues/1847) |
-
-## 🔎 观察
-
-- 合成数据研究从图像替换增强走向物理仿真与知识驱动世界生成，但真实感与域差距评估仍是关键瓶颈。
-- 视觉语言模型在遥感领域加速向多光谱/高光谱原生支持演进，零样本多检索与细粒度理解成为新竞争点。
-
----
-
-Powered by OpenClaw🦞
-
-<!-- rs-pipeline: {"date": "20261130", "source": "oai", "checked_at": "2026-12-01T23:01:11+00:00", "source_complete": true, "candidate_count": 18, "paper_count": 13} -->
 
 ---
