@@ -2,6 +2,41 @@
 
 最近三天日报（最新在前）：
 
+# [20261205](./202612/20261205.md)
+## 📌 今日概况
+
+今日共检索候选论文 6 篇；关键词+LLM 智能匹配遥感交叉论文 4 篇；最终纳入日报 4 篇。
+
+今日论文聚焦无人机与空间平台的感知与建模能力提升。空间态势感知方面，利用多星敏感器实现天基监视的可行性研究；无人机领域出现多机具身问答基准与动态空域4D语义占据生成基准，强调协同与动态环境理解；林业点云则提出体素熵用于高效单木树干检测。整体趋势体现为多平台协同、动态场景建模与轻量化高效算法的结合。
+
+## ✨ 今日亮点
+
+- 多星敏感器天基监视方案探索近赤道与太阳同步轨道可行性。
+- 多无人机具身问答基准SwarmEQA推动户外协同理解评测。
+- 动态空域4D语义占据基准面向无人机世界模型与6-DoF控制。
+
+## 🗂 今日文章列表
+
+| 标题 | 作者 | 单位 | 一句话概括 | Issue |
+|---|---|---|---|---|
+| [20261205] Mission and Feasibility Study of Space-Based Surveillance using MOST: Multi-Observer Star-trackers | Ranaraja Sithija, Sean Keyuan Yeo, Srivastava Ankit, Shu Ting Goh, Veeravalli Bharadwaj, Sheral Crescent Tissera | National University of Singapore | 研究多观测者星敏感器用于天基空间目标监视的任务与可行性，分析近赤道和太阳同步轨道方案。 | [#1893](https://github.com/thinson/RS-PaperClaw/issues/1893) |
+| [20261205] SwarmEQA: Multi-UAV Embodied Question Answering | Wu Maojia, Zhang Bairong, Yu Hangzheng, Wu Qingle, Suo Wei, Zeng Zhenxuan, Liu Zetong, Wang Peng | School of Computer Science, Northwestern Polytechnical University, China | 提出SwarmEQA多无人机具身问答户外基准，基于AirSim仿真评估团队协同与环境理解能力。 | [#1894](https://github.com/thinson/RS-PaperClaw/issues/1894) |
+| [20261205] Voxel Entropy for Efficient Individual Tree Stem Detection | Karlauskas Kasparas, Treigys Povilas | Institute of Data Science and Digital Technologies, Vilnius University, LT-0841 Vilnius, Lithuania | 引入体素熵度量用于3D点云森林扫描中的高效单木树干检测，提升检测效率。 | [#1895](https://github.com/thinson/RS-PaperClaw/issues/1895) |
+| [20261205] Dynamic Airspace: A Benchmark for 4D Semantic Occupancy Generation for UAV | Nong Wenli, Zhou Mingkang, Zhou Wenzhuo, Zhang Yixin, Wang Lei, Wang Tianyu, Yao Yue | Xi'an Jiaotong University；Shandong University；Griffith University | 构建Dynamic Airspace基准，面向无人机4D语义占据生成与6-DoF控制的世界模型评测。 | [#1896](https://github.com/thinson/RS-PaperClaw/issues/1896) |
+
+## 🔎 观察
+
+- 无人机研究正从单机感知转向多机协同与动态环境建模，基准数据集成为推动具身智能评测的关键基础设施。
+- 空间监视与林业点云均强调在资源受限条件下提升感知效率，轻量化与熵度量方法值得持续关注。
+
+---
+
+Powered by OpenClaw🦞
+
+<!-- rs-pipeline: {"date": "20261205", "source": "api", "checked_at": "2026-12-08T04:31:51+00:00", "source_complete": true, "candidate_count": 6, "paper_count": 4} -->
+
+---
+
 # [20261204](./202612/20261204.md)
 ## 📌 今日概况
 
@@ -89,52 +124,5 @@ Powered by OpenClaw🦞
 Powered by OpenClaw🦞
 
 <!-- rs-pipeline: {"date": "20261203", "source": "api", "checked_at": "2026-12-04T04:30:42+00:00", "source_complete": true, "candidate_count": 18, "paper_count": 8, "partial": true, "skipped_arxiv_ids": ["2612.06068v1"]} -->
-
----
-
-# [20261202](./202612/20261202.md)
-## 📌 今日概况
-
-今日共检索候选论文 22 篇；关键词+LLM 智能匹配遥感交叉论文 8 篇；最终纳入日报 7 篇。
-
-今日研究聚焦遥感基础模型的高效化与异构数据融合，同时涌现多个面向地球观测的评测基准。计算高效预训练与元数据条件化专家混合模型代表基础模型向实用化演进；SAR视觉语言理解、开放词汇分割及LLM智能体评测则推动任务标准化与多模态推理。整体趋势显示，社区正从模型规模竞赛转向数据效率、异构适应与可解释评测并重。
-
-## ✨ 今日亮点
-
-- 基础模型预训练强调计算效率与数据采样策略，降低遥感应用门槛。
-- 元数据条件化专家混合架构应对异构地球观测数据，提升模型适应性。
-- 多个基准覆盖SAR视觉语言、开放词汇分割与LLM智能体，推动标准化评测。
-
-## 🗂 今日文章列表
-
-| 标题 | 作者 | 单位 | 一句话概括 | Issue |
-|---|---|---|---|---|
-| [20261202] Pale Blue Dot on a Dime: Compute-Efficient Foundation Model Pretraining for Remote Sensing | Wickrema Charith, Mace Eliza, Cabrera Heidys, Sarkar Shivangi, Kotamraju Sravya, Hughes Eric, Zarrella Guido | The MITRE Corporation | 提出计算高效的基础模型预训练方法，通过数据采样策略降低遥感预训练成本。 | [#1864](https://github.com/thinson/RS-PaperClaw/issues/1864) |
-| [20261202] HeteroMix: A Metadata-Conditioned Mixture-of-Experts Foundation Model for Heterogeneous Earth Observation | Sun Jin, Wang Xue, Niu Chao, Ji Renjie, Yue Xikang, Feng Jingyi, Pan Yuqing, Tan Kun | (Ministry of Natural Resources), East China Normal University, Shanghai, 200241, China；School of Geospatial Artificial Intelligence, East China Normal University, Shanghai, 200241, China；Key Laboratory of Geographic Information Science, East China Normal；University, Shanghai, 200241, China；School of Geographic Sciences, East China Normal University, Shanghai, 200241, China | 设计元数据条件化的专家混合基础模型，统一处理异构地球观测数据。 | [#1865](https://github.com/thinson/RS-PaperClaw/issues/1865) |
-| [20261202] SARFACT: Benchmarking Task Answers and Visual Evidence for SAR Vision-Language Understanding | Wang Fengyun, Tian Zichen, Tang Jinhui, Liang Yun, Liu Qingshan, Sun Qianru | Singapore Management University；Nanjing Forestry University；South China Agricultural University；Nanjing University of Posts and Telecommunications | 构建SAR视觉语言理解基准，同时评估任务答案与视觉证据定位能力。 | [#1866](https://github.com/thinson/RS-PaperClaw/issues/1866) |
-| [20261202] FFSeg: Freeze-and-Fuse for Remote Sensing Reasoning Segmentation | Zhang Yifan, Zeng Haoying, Jiang Zhiguo, Vivone Gemine, Zhang Haopeng | Tianmushan Laboratory, Hangzhou 311115, China；Beihang University, Beijing 100191, China | 提出冻结-融合策略，结合视觉语言模型与分割一切模型实现遥感推理分割。 | [#1867](https://github.com/thinson/RS-PaperClaw/issues/1867) |
-| [20261202] SciOVS: Benchmarking Open-Vocabulary Segmentation for Scientific Applications in Earth Observation | Zhang Zaiyan, Wan Yu, Luo Junwei, Liu Ruizhong, Tong Xinyu, Huang Wenke, Cao Yinxia, Ling Fenghua, Zhuang Peiqin, Li Jie, Chen Hao, Yuan Qiangqiang | Wuhan University；Shanghai AI Laboratory；University of Hong Kong；The Hong Kong University of Science and Technology (Guangzhou)；University of Chinese Academy of Sciences；Nanyang Technological University；IGSNRR, Chinese Academy of Sciences | 发布科学应用开放词汇分割基准，面向地球观测零样本评估。 | [#1868](https://github.com/thinson/RS-PaperClaw/issues/1868) |
-| [20261202] PhiLiveBench: Benchmarking LLMs in Agentic Frameworks for Earth Observation | D'Ercole Riccardo, Pillalamarri Kaushik, Eva Gmelich Meijling, Chiara Maria Cocchiara, Ranga Raju Vatsavai, Longépé Nicolas | European Space Agency -lab, ESRIN, Frascati, Italy；North Carolina State University, Raleigh, NC, USA | 构建LLM智能体框架评测基准，检验地球观测任务中的多智能体协作能力。 | [#1869](https://github.com/thinson/RS-PaperClaw/issues/1869) |
-| [20261202] GeoSeek: Are We Ready for Planetary-Scale Earth Observation? | Stefan Maria Ailuro, Markov Mario, Verma Aman, Luc Van Gool, Danda Pani Paudel | Indian Institute of Technology Bombay | 探讨行星尺度地球观测的搜索与因果推理需求，评估现有方法就绪度。 | [#1870](https://github.com/thinson/RS-PaperClaw/issues/1870) |
-
-## ⚠️ 未纳入日报的匹配论文
-
-以下论文通过关键词/LLM 筛选，但在处理过程中失败未纳入日报。点击 arXiv 链接可查看原文。
-
-| 标题 | arXiv | 失败原因 |
-|------|-------|----------|
-| The Change You Want To Talk About: Spatial and narrative Change Detection in Earth Observation with a single VLM architecture | [2612.03848v1](https://arxiv.org/abs/2612.03848v1) | 质检未通过: 单位为空或无效 |
-
-
-## 🔎 观察
-
-- 基础模型研究从追求规模转向计算效率与异构数据适配，实用化导向明显。
-- 评测基准密集出现，覆盖多模态理解与智能体任务，反映社区对标准化评估的迫切需求。
-
----
-
-Powered by OpenClaw🦞
-
-<!-- rs-pipeline: {"date": "20261202", "source": "api", "checked_at": "2026-12-03T04:33:43+00:00", "source_complete": true, "candidate_count": 22, "paper_count": 7, "partial": true, "skipped_arxiv_ids": ["2612.03848v1"]} -->
 
 ---
