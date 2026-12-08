@@ -2,6 +2,40 @@
 
 最近三天日报（最新在前）：
 
+# [20261206](./202612/20261206.md)
+## 📌 今日概况
+
+今日共检索候选论文 6 篇；关键词+LLM 智能匹配遥感交叉论文 3 篇；最终纳入日报 3 篇。
+
+今日三篇论文聚焦遥感视觉语言模型的实用化：一篇面向指令驱动分割，强调跨尺度一致性；两篇围绕无人机场景，分别从内容感知token剪枝与规则增强数据集、边缘部署模型族切入。整体趋势是从通用模型向资源受限平台迁移，注重推理效率、数据监督可靠性与尺度鲁棒性，数据集与部署导向明显增强。
+
+## ✨ 今日亮点
+
+- 指令驱动分割引入尺度一致性，应对多地面采样距离变化。
+- UAV场景VLM通过内容感知token剪枝提升实时推理效率。
+- 规则增强UAV视觉语言数据集与边缘可部署模型族同步提出。
+
+## 🗂 今日文章列表
+
+| 标题 | 作者 | 单位 | 一句话概括 | Issue |
+|---|---|---|---|---|
+| [20261206] GeoScaleSeg: Scale-Consistent Instruction-Driven Segmentation for Remote Sensing | Si Dongchen, Wang Di, Xu Mingzhen, Gao Erzhong, Zhang Jing, Du Bo | Wuhan University；Zhongguancun Academy；University of Science and Technology of China | 提出GeoScaleSeg，面向遥感指令驱动分割，强调跨尺度一致性并构建多GSD数据集。 | [#1898](https://github.com/thinson/RS-PaperClaw/issues/1898) |
+| [20261206] UAVLM: Efficient Real-Time VLMs for UAVs through Content-Aware Token Pruning | Minne A. Schalekamp, Alexander van der Werff, Maruf A. Dhali | Anonymous Institution；Artificial Intelligence, Bernoulli Institute, University of Groningen | 提出UAVLM，通过内容感知token剪枝，实现无人机上高效实时视觉语言模型推理。 | [#1899](https://github.com/thinson/RS-PaperClaw/issues/1899) |
+| [20261206] UAVLM: A Large-Scale Rule-Augmented UAV Vision-Language Dataset and Edge-Deployable Model Family | Elhagry Ahmed, Salwa K. Al Khatib, Swikir Abdalla | center right, one grey car the bottom left | 构建规则增强的大规模UAV视觉语言数据集，并提供面向边缘部署的模型族。 | [#1900](https://github.com/thinson/RS-PaperClaw/issues/1900) |
+
+## 🔎 观察
+
+- 两篇UAVLM工作分别从推理效率与数据监督切入，显示无人机VLM正形成效率与数据并重路线。
+- 遥感分割开始显式处理多尺度一致性，表明尺度变化仍是指令驱动分割的关键瓶颈。
+
+---
+
+Powered by OpenClaw🦞
+
+<!-- rs-pipeline: {"date": "20261206", "source": "api", "checked_at": "2026-12-08T04:42:25+00:00", "source_complete": true, "candidate_count": 6, "paper_count": 3} -->
+
+---
+
 # [20261205](./202612/20261205.md)
 ## 📌 今日概况
 
@@ -76,53 +110,5 @@ Powered by OpenClaw🦞
 Powered by OpenClaw🦞
 
 <!-- rs-pipeline: {"date": "20261204", "source": "api", "checked_at": "2026-12-07T04:31:16+00:00", "source_complete": true, "candidate_count": 15, "paper_count": 11} -->
-
----
-
-# [20261203](./202612/20261203.md)
-## 📌 今日概况
-
-今日共检索候选论文 18 篇；关键词+LLM 智能匹配遥感交叉论文 9 篇；最终纳入日报 8 篇。
-
-今日研究呈现多模态大模型与物理模型深度融合的趋势。高分辨率遥感MLLM通过视觉token剪枝提升效率，红外辐射传输与热高光谱反演引入注意力与敏感性引导的神经代理。同时，生成式方法（路网引导图像生成）与鲁棒视觉定位（语言-目标对应维护）受到关注，农业热超分和零样本高光谱压缩则拓展了应用边界。整体上，物理约束与数据驱动结合、任务导向的轻量化设计成为主流。
-
-## ✨ 今日亮点
-
-- RSPrune以移除敏感性引导视觉token剪枝，提升超高分辨率遥感MLLM效率。
-- IRRADIA用注意力神经代理替代红外辐射传输模型，服务高光谱数据同化。
-- StableVG通过目标索引记忆与专家混合，维持遥感视觉定位的语言-目标对应。
-
-## 🗂 今日文章列表
-
-| 标题 | 作者 | 单位 | 一句话概括 | Issue |
-|---|---|---|---|---|
-| [20261203] RSPrune: Removal-Sensitivity-Guided Visual Token Pruning for Ultra-High-Resolution Remote Sensing MLLMs | Zhao Sihang, Jiang Chengjie, Li Jing, Zhou Yunqi, Yan Jiafeng, Li Jonathan | East China Normal University；Tsinghua University；Zhejiang University；Central University of Finance and Economics；University of Waterloo | 提出RSPrune，基于移除敏感性引导视觉token剪枝，降低超高分辨率遥感MLLM计算开销。 | [#1872](https://github.com/thinson/RS-PaperClaw/issues/1872) |
-| [20261203] IRRADIA: an Attention-based Neural emulation of Infrared Radiative Transfer Model for hyperspectral sensors | Raciti Simone, Martinazzo Michele, Giovanni De Cillis, Ortolani Alberto, Sgattoni Cristina, Stefano Della Fera, Maestri Tiziano, Masiello Guido, Carrassi Alberto | Department of Physics ``Augusto Righi'', University of Bologna, Viale Carlo Berti Pichat 6/2；National Research Council of Italy, Institute of BioEconomy, Via Madonna del Piano 10；National Research Council of Italy, Applied Physics Institute ``Nello Carrara'', Via Madonna del Piano 10；Department of Engineering, University of Basilicata, Via dell'Ateneo Lucano 10；Department of Meteorology, University of Reading, Brian Hoskins Building, Whiteknights, Reading RG6 | 构建IRRADIA，以注意力神经网络代理红外辐射传输模型，支持高光谱传感器数据同化。 | [#1873](https://github.com/thinson/RS-PaperClaw/issues/1873) |
-| [20261203] Graph2Road: Remote Sensing Image Generation in Overpass Scenes Guided by Road Graphs | Yin Pan, Cai Haotong, Yang Shuai, Tang Datao, Shou Yuntao, Wang Hao, Li Kaiyu, Zhao Cong, Cao Xiangyong | Xi'an Jiaotong University | 提出Graph2Road，利用路网图空间编码器引导生成立交场景遥感图像。 | [#1874](https://github.com/thinson/RS-PaperClaw/issues/1874) |
-| [20261203] SensiTeX: Sensitivity-Guided Recovery of Temperature, Emissivity, and Texture from Thermal Hyperspectral Images | Lin Jiale, Chen Jiashuo, Song Bingxuan, Yuan Xin, Bao Fanglin | School of Engineering, Westlake University；School of Science, Westlake University | 提出SensiTeX，基于敏感性引导与物理渲染模型，从热高光谱图像恢复温度、发射率和纹理。 | [#1875](https://github.com/thinson/RS-PaperClaw/issues/1875) |
-| [20261203] StableVG: Maintaining Language-Target Correspondence for Robust Remote Sensing Visual Grounding | Wan Yu, Zhang Zaiyan, Li Jie, Lin Liupeng, Shi Shaowei, Xiao Yi, Yu Rui, Zhang Yao, Yuan Qiangqiang | SGG, Wuhan University；Hubei Luojia Laboratory；SRES, Wuhan University；LIESMARS, Wuhan University；CSAI, Zhengzhou University | 提出StableVG，通过目标索引记忆与专家混合，保持遥感视觉定位中语言与目标的对应关系。 | [#1876](https://github.com/thinson/RS-PaperClaw/issues/1876) |
-| [20261203] AgriTATSR: Agricultural Task-Aware Thermal Super-Resolution for Crop Water Stress Assessment | Phan Nguyen Phu, Minh Tran Quang, Sang Nguyen Quang, Dang Bui Dinh | Hanoi - Amsterdam High School for the Gifted, Hanoi, Vietnam；Department of Computer Science, National Yang Ming Chiao Tung University, Hsinchu, Taiwan；VNU University of Engineering and Technology, Hanoi, Vietnam | 提出AgriTATSR，面向农业任务的热红外超分辨率框架，结合RGB引导评估作物水分胁迫。 | [#1877](https://github.com/thinson/RS-PaperClaw/issues/1877) |
-| [20261203] ObliqueLoc: Continuous Oblique-View UAV Geo-Localization Using a Georeferenced 2D Map | Liu Yu, Zhang Xiaoran, Li Kejie, Xiao Huaxin | College of Systems Engineering, National University of Defense Technology, Changsha, China ( | 提出ObliqueLoc，利用地理参考2D地图与单目序列，实现连续斜视无人机地理定位。 | [#1878](https://github.com/thinson/RS-PaperClaw/issues/1878) |
-| [20261203] ZSHSI: Zero-Shot Hyperspectral Compression via Spectral Dimensionality Reduction | Zhao Mengyu, Xie Yongyu, Zafari Ali, Jalali Shirin | Rutgers University；Georgia Institute of Technology | 提出ZSHSI，通过光谱降维与神经编码实现零样本高光谱图像压缩。 | [#1879](https://github.com/thinson/RS-PaperClaw/issues/1879) |
-
-## ⚠️ 未纳入日报的匹配论文
-
-以下论文通过关键词/LLM 筛选，但在处理过程中失败未纳入日报。点击 arXiv 链接可查看原文。
-
-| 标题 | arXiv | 失败原因 |
-|------|-------|----------|
-| Diagnosing Classification Uncertainty of Hyperspectral Land-Cover Maps with Conformal Prediction and Spectral Unmixing | [2612.06068v1](https://arxiv.org/abs/2612.06068v1) | 质检未通过: 单位为空或无效 |
-
-
-## 🔎 观察
-
-- 视觉token剪枝与神经代理成为降低大模型和高光谱计算成本的主流思路，强调任务感知的轻量化。
-- 物理模型与学习先验的结合更紧密，热反演、辐射传输和超分任务均引入敏感性或渲染约束。
-
----
-
-Powered by OpenClaw🦞
-
-<!-- rs-pipeline: {"date": "20261203", "source": "api", "checked_at": "2026-12-04T04:30:42+00:00", "source_complete": true, "candidate_count": 18, "paper_count": 8, "partial": true, "skipped_arxiv_ids": ["2612.06068v1"]} -->
 
 ---
