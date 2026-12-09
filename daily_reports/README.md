@@ -2,6 +2,45 @@
 
 最近三天日报（最新在前）：
 
+# [20261208](./202612/20261208.md)
+## 📌 今日概况
+
+今日共检索候选论文 12 篇；关键词+LLM 智能匹配遥感交叉论文 8 篇；最终纳入日报 8 篇。
+
+今日研究呈现多模态融合与生成式方法向遥感全流程渗透的趋势。数据集构建关注单木检测与树种识别，风险估计引入位置条件概率建模。SAR到光学翻译利用专家混合路由处理异质频率映射，图像编辑范式被用于统一生成与密集预测。地理空间基础模型成为热点，涉及表示融合与地形超分。开放词汇变化定位与超高分推理中的注视机制拓展了遥感解译的灵活性。
+
+## ✨ 今日亮点
+
+- Agroforestree数据集推动单木检测与树种识别多模态研究。
+- 专家混合路由与图像编辑范式分别改进SAR翻译和密集预测。
+- 地理空间基础模型嵌入用于表示融合与高分辨率地形制图。
+
+## 🗂 今日文章列表
+
+| 标题 | 作者 | 单位 | 一句话概括 | Issue |
+|---|---|---|---|---|
+| [20261208] Agroforestree: A Multimodal Dataset for Individual Tree Detection and Species Identification | Sachdeva Siddharth, Tadeparti Sidharth, Ingelsson Hugo, Lopez Isabel, Nalawade Aaditya, Salecha Aadesh, Biradar Chandrashekhar, David B Lobell | 原文作者栏未列出单位 | 构建多模态数据集Agroforestree，支持单木检测与树种识别任务。 | [#1912](https://github.com/thinson/RS-PaperClaw/issues/1912) |
+| [20261208] Location-Conditioned Crash Risk Estimation from Satellite Imagery | Elallaf Ahmad, Sizemore Noah, Zhang Yu, Jacobs Nathan, Liang Gongbo | Texas A\&M University-San Antonio；Boise State University；Washington University in St Louis | 提出位置条件概率模型，从卫星影像估计交通事故风险分布。 | [#1913](https://github.com/thinson/RS-PaperClaw/issues/1913) |
+| [20261208] Learning Heterogeneous Spatial Frequency Mappings for SAR-to-Optical Image Translation via Mixture-of-Experts Routing | Gao He, Huang Baoxiang, Radenkovic Milena, Chen Ge | School of Computer Science and Technology, Qingdao University, China; b；Laboratory for；Center, China; c；Department of Marine Technology, Ocean University of China, Qingdao；Laboratory for Regional Oceanography and Numerical Modeling, Department of；Ocean Big Data and Prediction, Laoshan Laboratory, China; e；School of Computer Science；and Information Technology, The University of Nottingham, United Kingdom | 利用专家混合路由学习异质空间频率映射，改进SAR到光学图像翻译。 | [#1914](https://github.com/thinson/RS-PaperClaw/issues/1914) |
+| [20261208] Alters: Unifying Remote Sensing Generation and Dense Prediction via Image Editing | Zhou Ziyu, Hua Zijian, Hu Keyan, Wang Junzhe, Liu Yinhe, Zhong Yanfei | State Key Laboratory of Information Engineering in Surveying, Mapping and Remote Sensing, Wuhan University；College of Artificial Intelligence and Automation, Hohai University；School of Geosciences and Info-Physics, Central South University | 将图像编辑范式统一遥感生成与密集预测，覆盖分割和变化检测。 | [#1915](https://github.com/thinson/RS-PaperClaw/issues/1915) |
+| [20261208] PinMix: Image-Guided Coordinate-based Fusion of Geospatial Foundation Representations | Jia Yuru, Marsocci Valerio, Vergauwen Maarten, Nascetti Andrea | KTH Royal Institute of Technology；European Space Agency, -lab | 提出PinMix，以图像引导坐标网络融合地理空间基础模型表示。 | [#1916](https://github.com/thinson/RS-PaperClaw/issues/1916) |
+| [20261208] Finding Changes on Earth: Open-Vocabulary Change Localization in Earth Observation | Christopoulos Dionysis, Psomas Bill, Spanos Sotirios, Marsocci Valerio, Ntouskos Valsamis, Tolias Giorgos, Karantzalos Konstantinos | National Technical University of Athens；VRG, FEE, Czech Technical University in Prague；Mercatorum University | 面向地球观测的开放词汇变化定位，利用视觉语言模型发现变化。 | [#1917](https://github.com/thinson/RS-PaperClaw/issues/1917) |
+| [20261208] High-resolution terrain mapping from global elevation products using geospatial foundation model embeddings | Hwang Jimin, Song Hunsoo | School of Civil Engineering, Chungbuk National University | 基于地理空间基础模型嵌入与残差学习，从全球高程产品生成高分辨率地形。 | [#1918](https://github.com/thinson/RS-PaperClaw/issues/1918) |
+| [20261208] FOVIS: FOveated VISion for Ultra-High-Resolution Remote Sensing Reasoning | Zhou Yunqi, Jiang Chengjie, Zheng Haowen, Wang Xitian, Xu Shouzheng, Long Zexing, Shi Letian, Fan Xiaofeng, Yan Jiafeng, Zhao Sihang, Yuan Chun, Li Jing | Central University of Finance and Economics；Tsinghua University；Peking University；China Agricultural University；East China Normal University | FOVIS采用注视视觉与选择性计算，支持超高分辨率遥感推理。 | [#1919](https://github.com/thinson/RS-PaperClaw/issues/1919) |
+
+## 🔎 观察
+
+- 地理空间基础模型正从特征提取转向表示融合与下游密集预测的即插即用组件。
+- 生成式范式与开放词汇方法结合，降低遥感任务对标注和固定类别的依赖。
+
+---
+
+Powered by OpenClaw🦞
+
+<!-- rs-pipeline: {"date": "20261208", "source": "oai", "checked_at": "2026-12-09T18:18:54+00:00", "source_complete": true, "candidate_count": 12, "paper_count": 8} -->
+
+---
+
 # [20261207](./202612/20261207.md)
 ## 📌 今日概况
 
@@ -82,40 +121,5 @@ Powered by OpenClaw🦞
 Powered by OpenClaw🦞
 
 <!-- rs-pipeline: {"date": "20261206", "source": "api", "checked_at": "2026-12-08T04:42:25+00:00", "source_complete": true, "candidate_count": 6, "paper_count": 3} -->
-
----
-
-# [20261205](./202612/20261205.md)
-## 📌 今日概况
-
-今日共检索候选论文 6 篇；关键词+LLM 智能匹配遥感交叉论文 4 篇；最终纳入日报 4 篇。
-
-今日论文聚焦无人机与空间平台的感知与建模能力提升。空间态势感知方面，利用多星敏感器实现天基监视的可行性研究；无人机领域出现多机具身问答基准与动态空域4D语义占据生成基准，强调协同与动态环境理解；林业点云则提出体素熵用于高效单木树干检测。整体趋势体现为多平台协同、动态场景建模与轻量化高效算法的结合。
-
-## ✨ 今日亮点
-
-- 多星敏感器天基监视方案探索近赤道与太阳同步轨道可行性。
-- 多无人机具身问答基准SwarmEQA推动户外协同理解评测。
-- 动态空域4D语义占据基准面向无人机世界模型与6-DoF控制。
-
-## 🗂 今日文章列表
-
-| 标题 | 作者 | 单位 | 一句话概括 | Issue |
-|---|---|---|---|---|
-| [20261205] Mission and Feasibility Study of Space-Based Surveillance using MOST: Multi-Observer Star-trackers | Ranaraja Sithija, Sean Keyuan Yeo, Srivastava Ankit, Shu Ting Goh, Veeravalli Bharadwaj, Sheral Crescent Tissera | National University of Singapore | 研究多观测者星敏感器用于天基空间目标监视的任务与可行性，分析近赤道和太阳同步轨道方案。 | [#1893](https://github.com/thinson/RS-PaperClaw/issues/1893) |
-| [20261205] SwarmEQA: Multi-UAV Embodied Question Answering | Wu Maojia, Zhang Bairong, Yu Hangzheng, Wu Qingle, Suo Wei, Zeng Zhenxuan, Liu Zetong, Wang Peng | School of Computer Science, Northwestern Polytechnical University, China | 提出SwarmEQA多无人机具身问答户外基准，基于AirSim仿真评估团队协同与环境理解能力。 | [#1894](https://github.com/thinson/RS-PaperClaw/issues/1894) |
-| [20261205] Voxel Entropy for Efficient Individual Tree Stem Detection | Karlauskas Kasparas, Treigys Povilas | Institute of Data Science and Digital Technologies, Vilnius University, LT-0841 Vilnius, Lithuania | 引入体素熵度量用于3D点云森林扫描中的高效单木树干检测，提升检测效率。 | [#1895](https://github.com/thinson/RS-PaperClaw/issues/1895) |
-| [20261205] Dynamic Airspace: A Benchmark for 4D Semantic Occupancy Generation for UAV | Nong Wenli, Zhou Mingkang, Zhou Wenzhuo, Zhang Yixin, Wang Lei, Wang Tianyu, Yao Yue | Xi'an Jiaotong University；Shandong University；Griffith University | 构建Dynamic Airspace基准，面向无人机4D语义占据生成与6-DoF控制的世界模型评测。 | [#1896](https://github.com/thinson/RS-PaperClaw/issues/1896) |
-
-## 🔎 观察
-
-- 无人机研究正从单机感知转向多机协同与动态环境建模，基准数据集成为推动具身智能评测的关键基础设施。
-- 空间监视与林业点云均强调在资源受限条件下提升感知效率，轻量化与熵度量方法值得持续关注。
-
----
-
-Powered by OpenClaw🦞
-
-<!-- rs-pipeline: {"date": "20261205", "source": "api", "checked_at": "2026-12-08T04:31:51+00:00", "source_complete": true, "candidate_count": 6, "paper_count": 4} -->
 
 ---
