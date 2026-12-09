@@ -2,6 +2,55 @@
 
 最近三天日报（最新在前）：
 
+# [20261207](./202612/20261207.md)
+## 📌 今日概况
+
+今日共检索候选论文 17 篇；关键词+LLM 智能匹配遥感交叉论文 10 篇；最终纳入日报 9 篇。
+
+今日论文聚焦生成模型与多模态基础模型在遥感中的深度融合。生成方向涵盖布局引导图像生成、稀疏卫星观测驱动的城市级三维重建；多模态方向强调光学-SAR-文本跨模态对齐与证据到行动的灾害推理。同时，基准数据集与评估框架受到关注，包括全球SAR变化检测基准和基础模型训练评估。跨视角地理定位与时序分割则体现对结构一致性和时序建模的持续优化。
+
+## ✨ 今日亮点
+
+- 生成模型向遥感可控生成与训练免费三维重建延伸
+- 多模态大模型强化跨模态对齐与证据可审计推理
+- 基准与评估框架建设成为基础模型落地关键支撑
+
+## 🗂 今日文章列表
+
+| 标题 | 作者 | 单位 | 一句话概括 | Issue |
+|---|---|---|---|---|
+| [20261207] ReInsGen: Visual Prior-Guided Layout-to-Image Generation for Remote Sensing | Zuo Yi, Li Lingling, Zhang Xiaowen, Wang Mengjia, Liu Fang | School of Artificial Intelligence, Xidian University, Xi’an, 710071, China；Key Laboratory of Intelligent Perception and Image Understanding of Ministry of Education | 提出视觉先验引导的布局到遥感图像生成方法，利用参考实例增强可控性。 | [#1902](https://github.com/thinson/RS-PaperClaw/issues/1902) |
+| [20261207] DisasterSAGE: Evidence-to-Action Learning for Disaster Response from Remote Sensing | Yan Yuhang, Tan Xuning, Yao Junsheng, Yang Bokang, Li Qingyu | School of Science and Engineering, The Chinese University of Hong Kong (Shenzhen)；endpoint-centered supervision limits the auditability of answergeneration.Acorrectanswermaystillbeproducedfrom | 构建证据到行动的灾害响应学习框架，提升遥感视觉语言模型推理可审计性。 | [#1903](https://github.com/thinson/RS-PaperClaw/issues/1903) |
+| [20261207] SparCity: Grounding 3D Generative Priors with Sparse Satellite Observations for Training-Free City-Scale Gaussian Splatting | Wang Yixiao, Huang Xuejun, Wan Yi, Zhang Yongjun | School of Remote Sensing and Information Engineering, Wuhan University, Wuhan, China | 融合稀疏卫星观测与三维生成先验，实现免训练城市级高斯泼溅重建。 | [#1904](https://github.com/thinson/RS-PaperClaw/issues/1904) |
+| [20261207] Ground3: Large Multimodal Model for Grounded Detection across Optical, SAR, and Text Modalities | Yu Ruiqing, Pan Jiancheng, Liu Yanxing, Wang Jiuniu, Xu Wenjia | State Key Laboratory of Networking and Switching Technology, Beijing University of Posts and Telecommunications；Beijing Key Laboratory of Convergent Communications and Networking Technologies in LEO Satellite Systems；Tsinghua University；City University of Hong Kong | 提出跨光学、SAR与文本模态的大模型接地检测框架，强化跨模态对齐。 | [#1905](https://github.com/thinson/RS-PaperClaw/issues/1905) |
+| [20261207] GloSAR-CDC: A Global-Scale Benchmark for Bi-Temporal SAR Change Detection and Change Captioning | Zhang Jinqi, Zhuang Di, Wang Shengren, Zhang Lamei, Zou Bin | Department of Information Engineering, Harbin Institute of Technology, Harbin, China | 发布全球尺度双时相SAR变化检测与变化描述基准，支撑多任务评估。 | [#1906](https://github.com/thinson/RS-PaperClaw/issues/1906) |
+| [20261207] StructGeo: Beyond Element Similarity via Scene Structure Consistency for UAV-Satellite Geo-Localization | Chen Xuhao, Wei Zhiwei, Zhang Yuanben, Peng Mugen, Xu Wenjia | State Key Laboratory of Networking and Switching Technology, Beijing University of Posts and Telecommunications；Beijing Key Laboratory of Convergent Communications and Networking Technologies in LEO Satellite Systems；School of Geographic Sciences, Hunan Normal University；Aerospace Information Research Institute, Chinese Academy of Sciences | 利用场景结构一致性超越元素相似度，提升无人机-卫星跨视角地理定位。 | [#1907](https://github.com/thinson/RS-PaperClaw/issues/1907) |
+| [20261207] Automated Evaluation Framework for Training Remote Sensing Foundation Models | Sarkar Shivangi, Cabrera Heidys, Wickrema Charith, Mace Eliza, Lape Nicole, Kotamraju Sravya, Hughes Eric, Zarrella Guido | The MITRE Corporation | 构建遥感基础模型训练自动化评估框架，覆盖多下游任务评测。 | [#1908](https://github.com/thinson/RS-PaperClaw/issues/1908) |
+| [20261207] Dual-Branch Adaptation of Geospatial Foundation Models for Satellite Image Time Series | Philipps Jan, Büyüktaş Barış, Demir Begüm | the Faculty of Electrical Engineering and Computer Science, Technische Universität Berlin, Germany | 提出双分支适配方法，将地理空间基础模型用于卫星图像时间序列分割。 | [#1909](https://github.com/thinson/RS-PaperClaw/issues/1909) |
+| [20261207] Parallel Instance Decoding for Language-Guided Localization in Aerial Images | Patle Shubham, Muhammad Zaigham Zaheer, Fiaz Mustansar, Hanoona Abdul Rasheed, Fahad Shahbaz Khan, Khan Salman | Mohamed bin Zayed University of Artificial Intelligence；IBM Research | 设计并行实例解码策略，实现航空图像中语言引导的目标定位。 | [#1910](https://github.com/thinson/RS-PaperClaw/issues/1910) |
+
+## ⚠️ 未纳入日报的匹配论文
+
+以下论文通过关键词/LLM 筛选，但在处理过程中失败未纳入日报。点击 arXiv 链接可查看原文。
+
+| 标题 | arXiv | 失败原因 |
+|------|-------|----------|
+| Evaluation of a Cross-Domain SSL-Pretrained Point-Cloud Encoder on Aerial LiDAR | [2612.10974v1](https://arxiv.org/abs/2612.10974v1) | 质检未通过: 单位为空或无效 |
+
+
+## 🔎 观察
+
+- 生成与多模态基础模型正从单一任务走向可控生成与跨模态推理，遥感领域适配加速。
+- 基准与评估框架的集中出现，反映社区对基础模型可复现、可比较评测的迫切需求。
+
+---
+
+Powered by OpenClaw🦞
+
+<!-- rs-pipeline: {"date": "20261207", "source": "api", "checked_at": "2026-12-09T04:35:55+00:00", "source_complete": true, "candidate_count": 17, "paper_count": 9, "partial": true, "skipped_arxiv_ids": ["2612.10974v1"]} -->
+
+---
+
 # [20261206](./202612/20261206.md)
 ## 📌 今日概况
 
@@ -68,47 +117,5 @@ Powered by OpenClaw🦞
 Powered by OpenClaw🦞
 
 <!-- rs-pipeline: {"date": "20261205", "source": "api", "checked_at": "2026-12-08T04:31:51+00:00", "source_complete": true, "candidate_count": 6, "paper_count": 4} -->
-
----
-
-# [20261204](./202612/20261204.md)
-## 📌 今日概况
-
-今日共检索候选论文 15 篇；关键词+LLM 智能匹配遥感交叉论文 11 篇；最终纳入日报 11 篇。
-
-今日论文聚焦遥感多模态感知与基础模型应用。多光谱跟踪、光学-SAR融合检测与跨模态特征分解提升复杂场景鲁棒性；视觉语言模型向零样本地物分类、证据充分性判别与通用对地观测扩展；不确定性量化与免训练制图方法降低标注依赖；LLM智能体开始用于多卫星调度与高光谱修复规划，基准与评估体系同步推进。
-
-## ✨ 今日亮点
-
-- 多光谱与跨模态融合成为提升航空/光学-SAR感知鲁棒性的主线。
-- 视觉语言模型向零样本分类、证据充分性判别与通用对地观测延伸。
-- 免训练制图与不确定性量化方法着力降低遥感任务对标注的依赖。
-
-## 🗂 今日文章列表
-
-| 标题 | 作者 | 单位 | 一句话概括 | Issue |
-|---|---|---|---|---|
-| [20261204] Spectral-Aware Multi-Object Tracking in Harsh Aerial Perception Domains | Leandro Di Bella, Mimassi Joseph, Denis Leon, Munteanu Adrian | IMEC, Kapeldreef 75, B- Leuven, Belgium. 2 Joseph Mimassi is with the Robotics and Autonomous Systems Lab, Royal Military Academy of Belgium (RMA), Brussels, Belgium | 提出光谱感知多目标跟踪方法，面向恶劣航空感知场景提升数据关联鲁棒性。 | [#1881](https://github.com/thinson/RS-PaperClaw/issues/1881) |
-| [20261204] Evaluating AlphaEarth Foundations for Tree Genus or Species Classification: Site Effects and Label Transfer | Patrick N. Hadinata, Crennen Zachary, Rodman R. Linn, Atchley Adam, Taciroglu Ertugrul | University of California, Los Angeles；Los Alamos National Laboratory；University of California, San Diego | 评估AlphaEarth基础模型用于树种分类，分析站点效应与标签迁移影响。 | [#1882](https://github.com/thinson/RS-PaperClaw/issues/1882) |
-| [20261204] Sensing Downstream Uncertainty via Spectral-Adaptive Conformal Prediction | Luis Marchante Arjona, Bhattacharjee Protim, Jung Peter | the German Aerospace Center (DLR), Institute of Space Research, Berlin, Germany ( | 提出光谱自适应保形预测方法，量化遥感下游任务在分布偏移下的不确定性。 | [#1883](https://github.com/thinson/RS-PaperClaw/issues/1883) |
-| [20261204] Dual Encoder Vision Language Model for Transductive Zero-shot Land Usage Classification | Panda Aditya, Usha K H, Hazra Vivekananda, S Laxmi, Rakshith K N | the CSIR National Institute of Data Science and AI, India | 构建双编码器视觉语言模型，实现直推式零样本土地利用分类。 | [#1884](https://github.com/thinson/RS-PaperClaw/issues/1884) |
-| [20261204] Rethinking Drone-View Geo-Localization under Long-Term Temporal Drift | Liu Tao, Pang Youwei, Zuo Jiaming, Ren Kan, Zhao Xiaoqi | School of Electronic and Optical Engineering；Nanjing University of Science and Technology；College of Computing and Data Science；Nanyang Technological University | 重新审视长期时间漂移下的无人机视角地理定位，并构建多时相基准。 | [#1885](https://github.com/thinson/RS-PaperClaw/issues/1885) |
-| [20261204] AgentEOS-Bench: Benchmarking LLM Agents for Multi-Satellite Earth Observation Scheduling | Yan Yu, Sun Ran, Zhang Chengxi, Wang Jihe | School of Aeronautics and Astronautics, Sun Yat-sen University；School of Aeronautics and Astronautics, Shenzhen Campus of Sun Yat-sen University；School of Optical-Electrical and Computer Engineering, University of Shanghai for Science and Technology；School of Internet of Things Engineering, Jiangnan University | 提出AgentEOS-Bench，用于评测LLM智能体在多卫星对地观测调度中的表现。 | [#1886](https://github.com/thinson/RS-PaperClaw/issues/1886) |
-| [20261204] SHARP: A Self-Improving Hyperspectral Agent for Restoration and Planning | Wu Zhehui, Chen Yong, Huang He, Sheng Yu, He Wei, Yokoya Naoto | University of Tokyo；Jiangxi Normal University；Wuhan University | 提出自改进高光谱智能体SHARP，联合修复与规划并适配工具链应对复合退化。 | [#1887](https://github.com/thinson/RS-PaperClaw/issues/1887) |
-| [20261204] Where Sight Ends, Silence Begins: CLEG, an Evidence-Sufficiency Discriminator for Vision-Language Models | Hu Yuxuan, Liang Haojian, Wang Hao, Liu Xinyi, Zhou Zijun, Wang Shaohua | Aerospace Information Research Institute, Chinese Academy of Sciences (aircas.ac.cn) - CN；Wuhan University (whu.edu.cn) - CN；China University of Geoscience Beijing (cugb.edu.cn) - CN；Tsinghua University (thu.edu.cn) - CN | 提出CLEG证据充分性判别器，识别视觉语言模型在遮挡与空间推理下的证据不足。 | [#1888](https://github.com/thinson/RS-PaperClaw/issues/1888) |
-| [20261204] F$^{2}$DFNet: Frequency Feature Decomposition and Fusion Network With Differential Feature Enhancement for Optical-SAR Oriented Object Detection | Zhang Guohui, Wu Wencong, Sun Hengyi, Yan Qingsen, Zhang Xiuwei | School of Computer Science, Northwestern Polytechnical University, and Xi'an ASN Technology Group Co., Ltd., Xi'an, China ( | 提出频率特征分解与差分增强网络，用于光学-SAR跨模态旋转目标检测。 | [#1889](https://github.com/thinson/RS-PaperClaw/issues/1889) |
-| [20261204] COIN: Training-Free Remote-Sensing Mapping From a Few Labeled Regions via TabPFN In-Context Learning | Lu Sha, Liu Jixue, Liu Lin, Li Jiuyong, Smith Kaylen, Peters Stefan | Adelaide University, Adelaide, SA, Australia | 利用TabPFN上下文学习，从少量标注区域实现免训练遥感制图。 | [#1890](https://github.com/thinson/RS-PaperClaw/issues/1890) |
-| [20261204] Generalist VLMs Are (Almost) Natural Earth Observers | Avogaro Niccolo, Selk Adrian, Mi Li, Blumenstiel Benedikt, Schindler Konrad, Rigotti Mattia | IBM Research | 评估通用视觉语言模型作为自然对地观测器的能力，涉及地理空间编码与RGB重投影。 | [#1891](https://github.com/thinson/RS-PaperClaw/issues/1891) |
-
-## 🔎 观察
-
-- 多篇工作围绕跨模态与多时相信息融合展开，显示遥感感知正从单源静态向多源动态鲁棒性演进。
-- 基础模型与智能体方法密集出现，但评估基准和标签迁移问题仍是落地关键制约。
-
----
-
-Powered by OpenClaw🦞
-
-<!-- rs-pipeline: {"date": "20261204", "source": "api", "checked_at": "2026-12-07T04:31:16+00:00", "source_complete": true, "candidate_count": 15, "paper_count": 11} -->
 
 ---
