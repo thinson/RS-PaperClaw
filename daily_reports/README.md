@@ -2,6 +2,52 @@
 
 最近三天日报（最新在前）：
 
+# [20261209](./202612/20261209.md)
+## 📌 今日概况
+
+今日共检索候选论文 17 篇；关键词+LLM 智能匹配遥感交叉论文 7 篇；最终纳入日报 6 篇。
+
+今日研究趋势呈现多模态融合与几何感知的深度融合。遥感基础模型嵌入被用于根区土壤湿度反演，突破传统观测限制；无星历姿态的卫星影像地理配准与多视点图预测推动三维重建自动化；扩散模型在阴影去除与全色锐化中引入几何引导与自适应卷积，提升细节保真度；无人机路面裂缝分割则强调拓扑感知与集成学习。整体上，方法创新聚焦于减少对辅助数据的依赖、增强物理可解释性，并拓展至低空与地面应用场景。
+
+## ✨ 今日亮点
+
+- 卫星基础模型嵌入实现全球根区土壤湿度时空动态反演，减少对地面观测依赖。
+- 无星历姿态地理配准与多视点图预测方法提升卫星影像三维重建自动化水平。
+- 扩散模型结合几何引导与自适应卷积，改进阴影去除与全色锐化细节恢复。
+
+## 🗂 今日文章列表
+
+| 标题 | 作者 | 单位 | 一句话概括 | Issue |
+|---|---|---|---|---|
+| [20261209] TerraMoisture: satellite foundation-model embeddings reveal global root-zone soil moisture dynamics across space and time | Khanal Prajwal, Zeng Yijian, Beckers Joost, Cai Jiangtao, Su Zhongbo | Faculty of Geo-Information Science and Earth Observation (ITC), University of Twente | 利用卫星基础模型嵌入反演全球根区土壤湿度，揭示时空动态并降低对地面站依赖。 | [#1921](https://github.com/thinson/RS-PaperClaw/issues/1921) |
+| [20261209] GeoRefiner: Ephemeris- and Attitude-Free Georeferencing of Satellite Imagery via Deep Feature Matching and Rational Function Models | Marini Luca, Timmermans Joris, Meoni Gabriele, Guo Jian | Faculty of Aerospace Engineering, Delft University of Technology；lab, ESRIN, European Space Agency (ESA)；Faculty of Civil Engineering and Geosciences, Delft University of Technology；Implementation Office, Technology Department, ESRIN, European Space Agency (ESA) | 提出无需星历与姿态的卫星影像地理配准框架，结合深度特征匹配与有理函数模型。 | [#1922](https://github.com/thinson/RS-PaperClaw/issues/1922) |
+| [20261209] MapLift: Multi-View Pointmap Prediction from Orthorectified Satellite Imagery | Wang Jingfeng, Liu Ganchao, Yang Yichen, Bi Cheng, Zhao Yang | Northwestern Polytechnical University, China | 从正射卫星影像预测多视点图，实现建筑物高度估计与三维重建。 | [#1923](https://github.com/thinson/RS-PaperClaw/issues/1923) |
+| [20261209] GeoSurprise: Geometry-Aware Spatial Surprise Diffusion for Low-Altitude Remote Sensing Shadow Removal | Meng Yuqian, Yuan Ding, Deng Yangyan, Yang Yifan, Wan Jiaxu | Beihang University, China；Tianmushan Laboratory, China | 面向低空遥感阴影去除，提出几何感知空间惊喜扩散模型以增强结构一致性。 | [#1924](https://github.com/thinson/RS-PaperClaw/issues/1924) |
+| [20261209] Topology-Aware Ensemble Learning with Native-Resolution Refinement for UAV Pavement Crack Segmentation | Dejene Mengistu Sime | Faculty of Infor-X, Xidian University, Xi’an, China；Guangzhou Institute of Technology, Xidian University, Guangzhou, China | 针对无人机路面裂缝分割，设计拓扑感知集成学习与原生分辨率细化策略。 | [#1925](https://github.com/thinson/RS-PaperClaw/issues/1925) |
+| [20261209] DiGAConv: Diffusion-driven Guidance-modulated Adaptive Convolution for Pansharpening | Yue Chenghao, Ran Ran, Zhong Yu, Cao Zihan, Dou Hong-Xia, Deng Liang-Jian | University of Electronic Science and Technology of China, Chengdu, China；School of Sciences, Xihua University, Chengdu, China | 提出扩散驱动引导调制自适应卷积，用于全色锐化并保持结构引导。 | [#1926](https://github.com/thinson/RS-PaperClaw/issues/1926) |
+
+## ⚠️ 未纳入日报的匹配论文
+
+以下论文通过关键词/LLM 筛选，但在处理过程中失败未纳入日报。点击 arXiv 链接可查看原文。
+
+| 标题 | arXiv | 失败原因 |
+|------|-------|----------|
+| H2RBoxGeo: Weakly Supervised Rotated Box Learning for Cross-View Object Geo-Localization | [2612.15206v1](https://arxiv.org/abs/2612.15206v1) | 质检未通过: 单位为空或无效 |
+
+
+## 🔎 观察
+
+- 基础模型嵌入正从分类分割向定量反演延伸，土壤湿度等连续变量成为新验证场景。
+- 几何先验与扩散模型结合成为低层视觉任务主流，但计算效率与泛化性仍需系统评估。
+
+---
+
+Powered by OpenClaw🦞
+
+<!-- rs-pipeline: {"date": "20261209", "source": "api", "checked_at": "2026-12-10T04:32:39+00:00", "source_complete": true, "candidate_count": 17, "paper_count": 6, "partial": true, "skipped_arxiv_ids": ["2612.15206v1"]} -->
+
+---
+
 # [20261208](./202612/20261208.md)
 ## 📌 今日概况
 
@@ -87,39 +133,5 @@ Powered by OpenClaw🦞
 Powered by OpenClaw🦞
 
 <!-- rs-pipeline: {"date": "20261207", "source": "api", "checked_at": "2026-12-09T04:35:55+00:00", "source_complete": true, "candidate_count": 17, "paper_count": 9, "partial": true, "skipped_arxiv_ids": ["2612.10974v1"]} -->
-
----
-
-# [20261206](./202612/20261206.md)
-## 📌 今日概况
-
-今日共检索候选论文 6 篇；关键词+LLM 智能匹配遥感交叉论文 3 篇；最终纳入日报 3 篇。
-
-今日三篇论文聚焦遥感视觉语言模型的实用化：一篇面向指令驱动分割，强调跨尺度一致性；两篇围绕无人机场景，分别从内容感知token剪枝与规则增强数据集、边缘部署模型族切入。整体趋势是从通用模型向资源受限平台迁移，注重推理效率、数据监督可靠性与尺度鲁棒性，数据集与部署导向明显增强。
-
-## ✨ 今日亮点
-
-- 指令驱动分割引入尺度一致性，应对多地面采样距离变化。
-- UAV场景VLM通过内容感知token剪枝提升实时推理效率。
-- 规则增强UAV视觉语言数据集与边缘可部署模型族同步提出。
-
-## 🗂 今日文章列表
-
-| 标题 | 作者 | 单位 | 一句话概括 | Issue |
-|---|---|---|---|---|
-| [20261206] GeoScaleSeg: Scale-Consistent Instruction-Driven Segmentation for Remote Sensing | Si Dongchen, Wang Di, Xu Mingzhen, Gao Erzhong, Zhang Jing, Du Bo | Wuhan University；Zhongguancun Academy；University of Science and Technology of China | 提出GeoScaleSeg，面向遥感指令驱动分割，强调跨尺度一致性并构建多GSD数据集。 | [#1898](https://github.com/thinson/RS-PaperClaw/issues/1898) |
-| [20261206] UAVLM: Efficient Real-Time VLMs for UAVs through Content-Aware Token Pruning | Minne A. Schalekamp, Alexander van der Werff, Maruf A. Dhali | Anonymous Institution；Artificial Intelligence, Bernoulli Institute, University of Groningen | 提出UAVLM，通过内容感知token剪枝，实现无人机上高效实时视觉语言模型推理。 | [#1899](https://github.com/thinson/RS-PaperClaw/issues/1899) |
-| [20261206] UAVLM: A Large-Scale Rule-Augmented UAV Vision-Language Dataset and Edge-Deployable Model Family | Elhagry Ahmed, Salwa K. Al Khatib, Swikir Abdalla | center right, one grey car the bottom left | 构建规则增强的大规模UAV视觉语言数据集，并提供面向边缘部署的模型族。 | [#1900](https://github.com/thinson/RS-PaperClaw/issues/1900) |
-
-## 🔎 观察
-
-- 两篇UAVLM工作分别从推理效率与数据监督切入，显示无人机VLM正形成效率与数据并重路线。
-- 遥感分割开始显式处理多尺度一致性，表明尺度变化仍是指令驱动分割的关键瓶颈。
-
----
-
-Powered by OpenClaw🦞
-
-<!-- rs-pipeline: {"date": "20261206", "source": "api", "checked_at": "2026-12-08T04:42:25+00:00", "source_complete": true, "candidate_count": 6, "paper_count": 3} -->
 
 ---
