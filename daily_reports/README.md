@@ -2,6 +2,41 @@
 
 最近三天日报（最新在前）：
 
+# [20261210](./202612/20261210.md)
+## 📌 今日概况
+
+今日共检索候选论文 13 篇；关键词+LLM 智能匹配遥感交叉论文 4 篇；最终纳入日报 4 篇。
+
+今日研究聚焦遥感多模态理解与三维重建。一方面，针对超高分辨率VQA的视觉token分配问题，提出无需训练的注意力引导重分配方法；另一方面，变化描述任务向多任务语义标签与幻觉抑制方向拓展，强调可信度。同时，SAR三维重建引入分辨率解耦的2D高斯泼溅，提升显式表面重建能力。整体趋势显示，遥感AI正从单一任务精度优化转向效率、可信与几何一致性的协同提升。
+
+## ✨ 今日亮点
+
+- GeoFocus以注意力引导重分配视觉token，实现免训练超高分辨率遥感VQA。
+- 变化理解从描述生成扩展到语义标签多任务，并关注幻觉抑制与可信性。
+- SAR-2DGS解耦分辨率，用2D高斯泼溅实现多视角SAR显式三维表面重建。
+
+## 🗂 今日文章列表
+
+| 标题 | 作者 | 单位 | 一句话概括 | Issue |
+|---|---|---|---|---|
+| [20261210] GeoFocus: Reallocating Visual Tokens to Where MLLMs Look for Training-Free Ultra-High-Resolution Remote Sensing VQA | Chen Yuzeng, Dai Pengyu, Wang Junjue, Chen Hongruixuan, Song Jian, Xia Junshi, Yokoya Naoto | Graduate School of Frontier Sciences, The University of Tokyo, Kashiwa, 277-8561, Chiba, Japan | GeoFocus根据MLLM注意力重分配视觉token，免训练提升超高分辨率遥感VQA效率。 | [#1928](https://github.com/thinson/RS-PaperClaw/issues/1928) |
+| [20261210] From Change Captions to Semantic Tags: Multi-Task Change Understanding in Remote Sensing | Kaymak Asim, Ozelbas Enes, Ali Can Karaca | Department of Computer Engineering, Yildiz Technical University, Istanbul, Türkiye | 构建多任务变化理解框架，将变化描述与语义标签结合，并配套新数据集。 | [#1929](https://github.com/thinson/RS-PaperClaw/issues/1929) |
+| [20261210] SAR-2DGS: Resolution-Decoupled 2D Gaussian Surfel Splatting for Explicit 3D Surface Reconstruction from Multi-View SAR Images | Xu Hanhong, Lin Yuqing, Qiu Xiaolan, Li Rongyan, Chen Hong | College of Electronic and Information Engineering, Tongji University；National Key Laboratory of Microwave Imaging Technology, Aerospace Information Research Institute, Chinese Academy of Sciences | 提出分辨率解耦的2D高斯泼溅方法，从多视角SAR图像重建显式三维表面。 | [#1930](https://github.com/thinson/RS-PaperClaw/issues/1930) |
+| [20261210] Towards Trustworthy Change Captioning: A Semantic-Guided Framework for Hallucination Suppression in Remote Sensing Images | Xie Zhongxiang, Miao Shuangxi, Guan Pinzhou, Zeng Yelu, Su Wei, Huang Jianxi, Ghamisi Pedram, Jón Atli Benediktsson, Yao Jing | College of Land Science and Technology, China Agricultural University, Beijing, China (zx | 语义引导框架抑制遥感变化描述中的幻觉，提升变化描述的可信度。 | [#1931](https://github.com/thinson/RS-PaperClaw/issues/1931) |
+
+## 🔎 观察
+
+- 视觉token重分配与幻觉抑制表明，遥感多模态研究正从精度导向转向效率与可信并重。
+- SAR三维重建引入高斯泼溅并解耦分辨率，反映显式几何重建与成像特性适配的趋势。
+
+---
+
+Powered by OpenClaw🦞
+
+<!-- rs-pipeline: {"date": "20261210", "source": "api", "checked_at": "2026-12-11T04:34:35+00:00", "source_complete": true, "candidate_count": 13, "paper_count": 4} -->
+
+---
+
 # [20261209](./202612/20261209.md)
 ## 📌 今日概况
 
@@ -84,54 +119,5 @@ Powered by OpenClaw🦞
 Powered by OpenClaw🦞
 
 <!-- rs-pipeline: {"date": "20261208", "source": "oai", "checked_at": "2026-12-09T18:18:54+00:00", "source_complete": true, "candidate_count": 12, "paper_count": 8} -->
-
----
-
-# [20261207](./202612/20261207.md)
-## 📌 今日概况
-
-今日共检索候选论文 17 篇；关键词+LLM 智能匹配遥感交叉论文 10 篇；最终纳入日报 9 篇。
-
-今日论文聚焦生成模型与多模态基础模型在遥感中的深度融合。生成方向涵盖布局引导图像生成、稀疏卫星观测驱动的城市级三维重建；多模态方向强调光学-SAR-文本跨模态对齐与证据到行动的灾害推理。同时，基准数据集与评估框架受到关注，包括全球SAR变化检测基准和基础模型训练评估。跨视角地理定位与时序分割则体现对结构一致性和时序建模的持续优化。
-
-## ✨ 今日亮点
-
-- 生成模型向遥感可控生成与训练免费三维重建延伸
-- 多模态大模型强化跨模态对齐与证据可审计推理
-- 基准与评估框架建设成为基础模型落地关键支撑
-
-## 🗂 今日文章列表
-
-| 标题 | 作者 | 单位 | 一句话概括 | Issue |
-|---|---|---|---|---|
-| [20261207] ReInsGen: Visual Prior-Guided Layout-to-Image Generation for Remote Sensing | Zuo Yi, Li Lingling, Zhang Xiaowen, Wang Mengjia, Liu Fang | School of Artificial Intelligence, Xidian University, Xi’an, 710071, China；Key Laboratory of Intelligent Perception and Image Understanding of Ministry of Education | 提出视觉先验引导的布局到遥感图像生成方法，利用参考实例增强可控性。 | [#1902](https://github.com/thinson/RS-PaperClaw/issues/1902) |
-| [20261207] DisasterSAGE: Evidence-to-Action Learning for Disaster Response from Remote Sensing | Yan Yuhang, Tan Xuning, Yao Junsheng, Yang Bokang, Li Qingyu | School of Science and Engineering, The Chinese University of Hong Kong (Shenzhen)；endpoint-centered supervision limits the auditability of answergeneration.Acorrectanswermaystillbeproducedfrom | 构建证据到行动的灾害响应学习框架，提升遥感视觉语言模型推理可审计性。 | [#1903](https://github.com/thinson/RS-PaperClaw/issues/1903) |
-| [20261207] SparCity: Grounding 3D Generative Priors with Sparse Satellite Observations for Training-Free City-Scale Gaussian Splatting | Wang Yixiao, Huang Xuejun, Wan Yi, Zhang Yongjun | School of Remote Sensing and Information Engineering, Wuhan University, Wuhan, China | 融合稀疏卫星观测与三维生成先验，实现免训练城市级高斯泼溅重建。 | [#1904](https://github.com/thinson/RS-PaperClaw/issues/1904) |
-| [20261207] Ground3: Large Multimodal Model for Grounded Detection across Optical, SAR, and Text Modalities | Yu Ruiqing, Pan Jiancheng, Liu Yanxing, Wang Jiuniu, Xu Wenjia | State Key Laboratory of Networking and Switching Technology, Beijing University of Posts and Telecommunications；Beijing Key Laboratory of Convergent Communications and Networking Technologies in LEO Satellite Systems；Tsinghua University；City University of Hong Kong | 提出跨光学、SAR与文本模态的大模型接地检测框架，强化跨模态对齐。 | [#1905](https://github.com/thinson/RS-PaperClaw/issues/1905) |
-| [20261207] GloSAR-CDC: A Global-Scale Benchmark for Bi-Temporal SAR Change Detection and Change Captioning | Zhang Jinqi, Zhuang Di, Wang Shengren, Zhang Lamei, Zou Bin | Department of Information Engineering, Harbin Institute of Technology, Harbin, China | 发布全球尺度双时相SAR变化检测与变化描述基准，支撑多任务评估。 | [#1906](https://github.com/thinson/RS-PaperClaw/issues/1906) |
-| [20261207] StructGeo: Beyond Element Similarity via Scene Structure Consistency for UAV-Satellite Geo-Localization | Chen Xuhao, Wei Zhiwei, Zhang Yuanben, Peng Mugen, Xu Wenjia | State Key Laboratory of Networking and Switching Technology, Beijing University of Posts and Telecommunications；Beijing Key Laboratory of Convergent Communications and Networking Technologies in LEO Satellite Systems；School of Geographic Sciences, Hunan Normal University；Aerospace Information Research Institute, Chinese Academy of Sciences | 利用场景结构一致性超越元素相似度，提升无人机-卫星跨视角地理定位。 | [#1907](https://github.com/thinson/RS-PaperClaw/issues/1907) |
-| [20261207] Automated Evaluation Framework for Training Remote Sensing Foundation Models | Sarkar Shivangi, Cabrera Heidys, Wickrema Charith, Mace Eliza, Lape Nicole, Kotamraju Sravya, Hughes Eric, Zarrella Guido | The MITRE Corporation | 构建遥感基础模型训练自动化评估框架，覆盖多下游任务评测。 | [#1908](https://github.com/thinson/RS-PaperClaw/issues/1908) |
-| [20261207] Dual-Branch Adaptation of Geospatial Foundation Models for Satellite Image Time Series | Philipps Jan, Büyüktaş Barış, Demir Begüm | the Faculty of Electrical Engineering and Computer Science, Technische Universität Berlin, Germany | 提出双分支适配方法，将地理空间基础模型用于卫星图像时间序列分割。 | [#1909](https://github.com/thinson/RS-PaperClaw/issues/1909) |
-| [20261207] Parallel Instance Decoding for Language-Guided Localization in Aerial Images | Patle Shubham, Muhammad Zaigham Zaheer, Fiaz Mustansar, Hanoona Abdul Rasheed, Fahad Shahbaz Khan, Khan Salman | Mohamed bin Zayed University of Artificial Intelligence；IBM Research | 设计并行实例解码策略，实现航空图像中语言引导的目标定位。 | [#1910](https://github.com/thinson/RS-PaperClaw/issues/1910) |
-
-## ⚠️ 未纳入日报的匹配论文
-
-以下论文通过关键词/LLM 筛选，但在处理过程中失败未纳入日报。点击 arXiv 链接可查看原文。
-
-| 标题 | arXiv | 失败原因 |
-|------|-------|----------|
-| Evaluation of a Cross-Domain SSL-Pretrained Point-Cloud Encoder on Aerial LiDAR | [2612.10974v1](https://arxiv.org/abs/2612.10974v1) | 质检未通过: 单位为空或无效 |
-
-
-## 🔎 观察
-
-- 生成与多模态基础模型正从单一任务走向可控生成与跨模态推理，遥感领域适配加速。
-- 基准与评估框架的集中出现，反映社区对基础模型可复现、可比较评测的迫切需求。
-
----
-
-Powered by OpenClaw🦞
-
-<!-- rs-pipeline: {"date": "20261207", "source": "api", "checked_at": "2026-12-09T04:35:55+00:00", "source_complete": true, "candidate_count": 17, "paper_count": 9, "partial": true, "skipped_arxiv_ids": ["2612.10974v1"]} -->
 
 ---
