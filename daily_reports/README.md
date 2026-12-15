@@ -2,6 +2,50 @@
 
 最近三天日报（最新在前）：
 
+# [20261213](./202612/20261213.md)
+## 📌 今日概况
+
+今日共检索候选论文 10 篇；关键词+LLM 智能匹配遥感交叉论文 5 篇；最终纳入日报 4 篇。
+
+今日研究呈现三条主线：一是变化分析从检测向语义理解演进，强调多源时序信息的语义解释；二是生成式基础模型向遥感领域渗透，TerraWorld探索稀疏观测到连续表达的生成范式，GeoBanana以统一生成学习支撑感知任务；三是面向卫星图像传输的系统优化，通过任务感知的瓦片准入与容量自适应控制提升交付效率。整体看，遥感AI正从单一任务模型走向基础模型与系统协同，生成式方法成为连接感知与理解的桥梁。
+
+## ✨ 今日亮点
+
+- 变化分析由检测转向理解，强调多源时序语义解释
+- 生成式基础模型进入遥感，覆盖稀疏到连续观测与统一感知
+- 卫星图像交付引入任务感知瓦片准入，优化网络内传输
+
+## 🗂 今日文章列表
+
+| 标题 | 作者 | 单位 | 一句话概括 | Issue |
+|---|---|---|---|---|
+| [20261213] The Evolution of Multisource Remote Sensing Change Analysis: From Change Detection to Change Understanding | Zheng Yongjie, Liu Hao, Liu Sicong, Bruzzone Lorenzo | Department of Information Engineering and Computer Science, University of Trento, Trento, Italy (；College of Surveying and Geoinformatics, Tongji University, Shanghai, China ( | 综述多源遥感变化分析从变化检测到变化理解的演进路径与语义解释方向。 | [#1940](https://github.com/thinson/RS-PaperClaw/issues/1940) |
+| [20261213] TerraWorld: A Conditional Generative Foundation Model for Sparse-to-Continuous Earth Observation | Hou Yingyan, Dong Xianchi, Tan Fangjie, Lin Boqian, Zhu Jinzhao, Lu Wanxuan, Ren Chao, Wang Yixiao, Yu Hongfeng, Wang Peijin, Sun Xian | 原文作者栏未列出单位 | 提出条件生成基础模型TerraWorld，实现稀疏观测到连续地球观测表达。 | [#1941](https://github.com/thinson/RS-PaperClaw/issues/1941) |
+| [20261213] In-Network Task-Aware Tile Admission for Satellite Image Delivery | Qin Guangcheng, Ren Zhiyuan, Li Yuehan, Cheng Wenchi | National Key Laboratory of Multi-domain Data Collaborative Processing and Control, Yard No. 13, Dacheng Road, Fengtai District, Beijing, China；School of Telecommunications Engineering, Xidian University, Xi'an 710071, China | 设计网络内任务感知瓦片准入机制，结合二值神经网络与容量自适应控制。 | [#1942](https://github.com/thinson/RS-PaperClaw/issues/1942) |
+| [20261213] GeoBanana: Unified Generative Learning for Remote Sensing Perception | Ou Ruizhe, Li Yong, Li Jiapeng, Zhang Fan | Peking University * | 提出GeoBanana统一生成学习框架，以指令-响应对语料支撑遥感感知任务。 | [#1943](https://github.com/thinson/RS-PaperClaw/issues/1943) |
+
+## ⚠️ 未纳入日报的匹配论文
+
+以下论文通过关键词/LLM 筛选，但在处理过程中失败未纳入日报。点击 arXiv 链接可查看原文。
+
+| 标题 | arXiv | 失败原因 |
+|------|-------|----------|
+| ATRNet-SOS: A new dataset around the world in 1,800 pairs of high-resolution, large-size, near-synchronous, semantic-enriched optical-SAR images | [2612.20400v1](https://arxiv.org/abs/2612.20400v1) | 质检未通过: 单位为空或无效 |
+
+
+## 🔎 观察
+
+- 生成式基础模型正从通用视觉迁移至遥感，稀疏到连续与统一感知成为两条并行路线。
+- 变化分析综述与系统级传输优化并现，显示遥感AI研究同时向语义深度与工程效率延伸。
+
+---
+
+Powered by OpenClaw🦞
+
+<!-- rs-pipeline: {"date": "20261213", "source": "api", "checked_at": "2026-12-15T04:44:30+00:00", "source_complete": true, "candidate_count": 10, "paper_count": 4, "partial": true, "skipped_arxiv_ids": ["2612.20400v1"]} -->
+
+---
+
 # [20261212](./202612/20261212.md)
 ## 📌 今日概况
 
@@ -66,40 +110,5 @@ Powered by OpenClaw🦞
 Powered by OpenClaw🦞
 
 <!-- rs-pipeline: {"date": "20261211", "source": "api", "checked_at": "2026-12-14T04:30:43+00:00", "source_complete": true, "candidate_count": 5, "paper_count": 2} -->
-
----
-
-# [20261210](./202612/20261210.md)
-## 📌 今日概况
-
-今日共检索候选论文 13 篇；关键词+LLM 智能匹配遥感交叉论文 4 篇；最终纳入日报 4 篇。
-
-今日研究聚焦遥感多模态理解与三维重建。一方面，针对超高分辨率VQA的视觉token分配问题，提出无需训练的注意力引导重分配方法；另一方面，变化描述任务向多任务语义标签与幻觉抑制方向拓展，强调可信度。同时，SAR三维重建引入分辨率解耦的2D高斯泼溅，提升显式表面重建能力。整体趋势显示，遥感AI正从单一任务精度优化转向效率、可信与几何一致性的协同提升。
-
-## ✨ 今日亮点
-
-- GeoFocus以注意力引导重分配视觉token，实现免训练超高分辨率遥感VQA。
-- 变化理解从描述生成扩展到语义标签多任务，并关注幻觉抑制与可信性。
-- SAR-2DGS解耦分辨率，用2D高斯泼溅实现多视角SAR显式三维表面重建。
-
-## 🗂 今日文章列表
-
-| 标题 | 作者 | 单位 | 一句话概括 | Issue |
-|---|---|---|---|---|
-| [20261210] GeoFocus: Reallocating Visual Tokens to Where MLLMs Look for Training-Free Ultra-High-Resolution Remote Sensing VQA | Chen Yuzeng, Dai Pengyu, Wang Junjue, Chen Hongruixuan, Song Jian, Xia Junshi, Yokoya Naoto | Graduate School of Frontier Sciences, The University of Tokyo, Kashiwa, 277-8561, Chiba, Japan | GeoFocus根据MLLM注意力重分配视觉token，免训练提升超高分辨率遥感VQA效率。 | [#1928](https://github.com/thinson/RS-PaperClaw/issues/1928) |
-| [20261210] From Change Captions to Semantic Tags: Multi-Task Change Understanding in Remote Sensing | Kaymak Asim, Ozelbas Enes, Ali Can Karaca | Department of Computer Engineering, Yildiz Technical University, Istanbul, Türkiye | 构建多任务变化理解框架，将变化描述与语义标签结合，并配套新数据集。 | [#1929](https://github.com/thinson/RS-PaperClaw/issues/1929) |
-| [20261210] SAR-2DGS: Resolution-Decoupled 2D Gaussian Surfel Splatting for Explicit 3D Surface Reconstruction from Multi-View SAR Images | Xu Hanhong, Lin Yuqing, Qiu Xiaolan, Li Rongyan, Chen Hong | College of Electronic and Information Engineering, Tongji University；National Key Laboratory of Microwave Imaging Technology, Aerospace Information Research Institute, Chinese Academy of Sciences | 提出分辨率解耦的2D高斯泼溅方法，从多视角SAR图像重建显式三维表面。 | [#1930](https://github.com/thinson/RS-PaperClaw/issues/1930) |
-| [20261210] Towards Trustworthy Change Captioning: A Semantic-Guided Framework for Hallucination Suppression in Remote Sensing Images | Xie Zhongxiang, Miao Shuangxi, Guan Pinzhou, Zeng Yelu, Su Wei, Huang Jianxi, Ghamisi Pedram, Jón Atli Benediktsson, Yao Jing | College of Land Science and Technology, China Agricultural University, Beijing, China (zx | 语义引导框架抑制遥感变化描述中的幻觉，提升变化描述的可信度。 | [#1931](https://github.com/thinson/RS-PaperClaw/issues/1931) |
-
-## 🔎 观察
-
-- 视觉token重分配与幻觉抑制表明，遥感多模态研究正从精度导向转向效率与可信并重。
-- SAR三维重建引入高斯泼溅并解耦分辨率，反映显式几何重建与成像特性适配的趋势。
-
----
-
-Powered by OpenClaw🦞
-
-<!-- rs-pipeline: {"date": "20261210", "source": "api", "checked_at": "2026-12-11T04:34:35+00:00", "source_complete": true, "candidate_count": 13, "paper_count": 4} -->
 
 ---
