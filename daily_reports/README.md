@@ -2,6 +2,40 @@
 
 最近三天日报（最新在前）：
 
+# [20261212](./202612/20261212.md)
+## 📌 今日概况
+
+今日共检索候选论文 8 篇；关键词+LLM 智能匹配遥感交叉论文 3 篇；最终纳入日报 3 篇。
+
+今日三篇论文聚焦遥感智能感知的不同层次：RingMo-World提出面向动态遥感的世界建模框架，统一感知、理解、预测与生成；第二篇探索免训练零样本高光谱分类，借助视觉语言模型与光谱原型实现跨模态引导；第三篇将自监督学习与Mamba架构结合，用于高光谱图像的光谱-空间分类。整体呈现从通用世界模型到细分任务高效适配的趋势，强调免训练、自监督与多模态融合。
+
+## ✨ 今日亮点
+
+- RingMo-World构建动态遥感世界建模框架，覆盖感知到生成全链路
+- 免训练零样本高光谱分类借助CLIP注意力调制与光谱原型引导
+- SIGMA以自监督各向同性高斯正则Mamba实现光谱-空间自适应门控融合
+
+## 🗂 今日文章列表
+
+| 标题 | 作者 | 单位 | 一句话概括 | Issue |
+|---|---|---|---|---|
+| [20261212] RingMo-World: A World Modeling Framework for Dynamic Remote Sensing Perception, Understanding, Prediction, and Generation | Hou Yingyan, Jiang Yi, Lu Wanxuan, Xu Liangyu, Zhang Yilong, Ren Chao, Yu Hongfeng, Wang Yixiao, Sun Xian | 原文作者栏未列出单位 | 提出RingMo-World世界建模框架，面向动态遥感实现感知、理解、预测与生成一体化。 | [#1936](https://github.com/thinson/RS-PaperClaw/issues/1936) |
+| [20261212] Associate, Match, and Propagate: Full-Spectrum Guidance for Training-free Zero-Shot Hyperspectral Classification | Wang Zhiyu, Liu Wang, Duan Puhong, Sun Bin, Kang Xudong, Li Shutao | School of Artificial Intelligence and Robotics, Hunan University, China | 提出免训练零样本高光谱分类方法，通过关联、匹配与传播实现全光谱引导。 | [#1937](https://github.com/thinson/RS-PaperClaw/issues/1937) |
+| [20261212] SIGMA: Self-supervised Isotropic-Gaussian-regularized Mamba Architecture for Spectral-Spatial Hyperspectral Image Classification with Adaptive Gated Fusion | Sen Parthiv, Hussain Sadia, Banerjee Biplab | Biplab Banerjee；Indian Institute of Technology Bombay, Mumbai, India；and Pavia University benchmarks. SIGMA attains the best；points of the best baseline on Salinas and Pavia University, both | 提出SIGMA架构，结合自监督各向同性高斯正则与Mamba实现高光谱分类自适应门控融合。 | [#1938](https://github.com/thinson/RS-PaperClaw/issues/1938) |
+
+## 🔎 观察
+
+- 世界建模概念正从自然图像扩展至遥感，强调动态时空建模与生成能力的统一。
+- 高光谱分类呈现两条路径：免训练视觉语言模型适配与自监督Mamba架构创新。
+
+---
+
+Powered by OpenClaw🦞
+
+<!-- rs-pipeline: {"date": "20261212", "source": "api", "checked_at": "2026-12-15T04:32:02+00:00", "source_complete": true, "candidate_count": 8, "paper_count": 3} -->
+
+---
+
 # [20261211](./202612/20261211.md)
 ## 📌 今日概况
 
@@ -67,51 +101,5 @@ Powered by OpenClaw🦞
 Powered by OpenClaw🦞
 
 <!-- rs-pipeline: {"date": "20261210", "source": "api", "checked_at": "2026-12-11T04:34:35+00:00", "source_complete": true, "candidate_count": 13, "paper_count": 4} -->
-
----
-
-# [20261209](./202612/20261209.md)
-## 📌 今日概况
-
-今日共检索候选论文 17 篇；关键词+LLM 智能匹配遥感交叉论文 7 篇；最终纳入日报 6 篇。
-
-今日研究趋势呈现多模态融合与几何感知的深度融合。遥感基础模型嵌入被用于根区土壤湿度反演，突破传统观测限制；无星历姿态的卫星影像地理配准与多视点图预测推动三维重建自动化；扩散模型在阴影去除与全色锐化中引入几何引导与自适应卷积，提升细节保真度；无人机路面裂缝分割则强调拓扑感知与集成学习。整体上，方法创新聚焦于减少对辅助数据的依赖、增强物理可解释性，并拓展至低空与地面应用场景。
-
-## ✨ 今日亮点
-
-- 卫星基础模型嵌入实现全球根区土壤湿度时空动态反演，减少对地面观测依赖。
-- 无星历姿态地理配准与多视点图预测方法提升卫星影像三维重建自动化水平。
-- 扩散模型结合几何引导与自适应卷积，改进阴影去除与全色锐化细节恢复。
-
-## 🗂 今日文章列表
-
-| 标题 | 作者 | 单位 | 一句话概括 | Issue |
-|---|---|---|---|---|
-| [20261209] TerraMoisture: satellite foundation-model embeddings reveal global root-zone soil moisture dynamics across space and time | Khanal Prajwal, Zeng Yijian, Beckers Joost, Cai Jiangtao, Su Zhongbo | Faculty of Geo-Information Science and Earth Observation (ITC), University of Twente | 利用卫星基础模型嵌入反演全球根区土壤湿度，揭示时空动态并降低对地面站依赖。 | [#1921](https://github.com/thinson/RS-PaperClaw/issues/1921) |
-| [20261209] GeoRefiner: Ephemeris- and Attitude-Free Georeferencing of Satellite Imagery via Deep Feature Matching and Rational Function Models | Marini Luca, Timmermans Joris, Meoni Gabriele, Guo Jian | Faculty of Aerospace Engineering, Delft University of Technology；lab, ESRIN, European Space Agency (ESA)；Faculty of Civil Engineering and Geosciences, Delft University of Technology；Implementation Office, Technology Department, ESRIN, European Space Agency (ESA) | 提出无需星历与姿态的卫星影像地理配准框架，结合深度特征匹配与有理函数模型。 | [#1922](https://github.com/thinson/RS-PaperClaw/issues/1922) |
-| [20261209] MapLift: Multi-View Pointmap Prediction from Orthorectified Satellite Imagery | Wang Jingfeng, Liu Ganchao, Yang Yichen, Bi Cheng, Zhao Yang | Northwestern Polytechnical University, China | 从正射卫星影像预测多视点图，实现建筑物高度估计与三维重建。 | [#1923](https://github.com/thinson/RS-PaperClaw/issues/1923) |
-| [20261209] GeoSurprise: Geometry-Aware Spatial Surprise Diffusion for Low-Altitude Remote Sensing Shadow Removal | Meng Yuqian, Yuan Ding, Deng Yangyan, Yang Yifan, Wan Jiaxu | Beihang University, China；Tianmushan Laboratory, China | 面向低空遥感阴影去除，提出几何感知空间惊喜扩散模型以增强结构一致性。 | [#1924](https://github.com/thinson/RS-PaperClaw/issues/1924) |
-| [20261209] Topology-Aware Ensemble Learning with Native-Resolution Refinement for UAV Pavement Crack Segmentation | Dejene Mengistu Sime | Faculty of Infor-X, Xidian University, Xi’an, China；Guangzhou Institute of Technology, Xidian University, Guangzhou, China | 针对无人机路面裂缝分割，设计拓扑感知集成学习与原生分辨率细化策略。 | [#1925](https://github.com/thinson/RS-PaperClaw/issues/1925) |
-| [20261209] DiGAConv: Diffusion-driven Guidance-modulated Adaptive Convolution for Pansharpening | Yue Chenghao, Ran Ran, Zhong Yu, Cao Zihan, Dou Hong-Xia, Deng Liang-Jian | University of Electronic Science and Technology of China, Chengdu, China；School of Sciences, Xihua University, Chengdu, China | 提出扩散驱动引导调制自适应卷积，用于全色锐化并保持结构引导。 | [#1926](https://github.com/thinson/RS-PaperClaw/issues/1926) |
-
-## ⚠️ 未纳入日报的匹配论文
-
-以下论文通过关键词/LLM 筛选，但在处理过程中失败未纳入日报。点击 arXiv 链接可查看原文。
-
-| 标题 | arXiv | 失败原因 |
-|------|-------|----------|
-| H2RBoxGeo: Weakly Supervised Rotated Box Learning for Cross-View Object Geo-Localization | [2612.15206v1](https://arxiv.org/abs/2612.15206v1) | 质检未通过: 单位为空或无效 |
-
-
-## 🔎 观察
-
-- 基础模型嵌入正从分类分割向定量反演延伸，土壤湿度等连续变量成为新验证场景。
-- 几何先验与扩散模型结合成为低层视觉任务主流，但计算效率与泛化性仍需系统评估。
-
----
-
-Powered by OpenClaw🦞
-
-<!-- rs-pipeline: {"date": "20261209", "source": "api", "checked_at": "2026-12-10T04:32:39+00:00", "source_complete": true, "candidate_count": 17, "paper_count": 6, "partial": true, "skipped_arxiv_ids": ["2612.15206v1"]} -->
 
 ---
