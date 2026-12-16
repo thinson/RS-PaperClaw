@@ -2,6 +2,46 @@
 
 最近三天日报（最新在前）：
 
+# [20261214](./202612/20261214.md)
+## 📌 今日概况
+
+今日共检索候选论文 16 篇；关键词+LLM 智能匹配遥感交叉论文 9 篇；最终纳入日报 9 篇。
+
+今日研究呈现多模态融合与任务专用化趋势：高光谱与LiDAR联合分类引入最优传输流匹配，DSM超分强调退化感知与跨尺度交互；野火监测覆盖卫星时空融合与无人机蜂窝网络部署；生成模型关注形状与阴影一致性；星上地理配准与地球观测智能体基准推动数据减量与长程任务评测。
+
+## ✨ 今日亮点
+
+- 高光谱-LiDAR分类引入类结构最优传输流匹配，提升多模态联合判别。
+- 野火监测从卫星时空融合延伸至无人机蜂窝网络业务化部署与评估。
+- 地球观测智能体基准EarthArena聚焦真实长程科学任务评测。
+
+## 🗂 今日文章列表
+
+| 标题 | 作者 | 单位 | 一句话概括 | Issue |
+|---|---|---|---|---|
+| [20261214] Class-Structured Optimal Transport Flow Matching for Joint Classification of Hyperspectral and LiDAR Data | Yuechen Zhao, Quan Zhang, Weilong Zhu, Yongquan Feng, Dongzi Wang, Yuanxi Peng | College of Computer Science and Technology, National University of Defense Technology, Changsha 410073, China；Key Laboratory, Engineering University of PAP, Xi’an 710086, China | 提出类结构最优传输流匹配框架，用于高光谱与LiDAR数据联合分类，强化多模态特征对齐。 | [#1945](https://github.com/thinson/RS-PaperClaw/issues/1945) |
+| [20261214] PyroSTEF: Spatiotemporal Fusion of Multispectral Satellite Observations and Environmental Context for Wildfire Progression Forecasting | Md Abdullah Al Mazid, Adjouadi Malek, Rishe Naphtali | Sciences, Florida International University, Miami, FL 33199, USA；Center for Advanced Technology and Education, Department of Electrical and Computer Engineering；College of Engineering and Computing, Florida International University, Miami, FL 33174, USA | PyroSTEF融合多光谱卫星观测与环境上下文，结合燃烧面积历史预测野火蔓延。 | [#1946](https://github.com/thinson/RS-PaperClaw/issues/1946) |
+| [20261214] Multi-Resolution Satellite Data Processing for Contextually Relevant Land Use-Land Cover Mapping | Kumar Raman, Aatif Nisar Dar, Seth Aaditeshwar | Indian Institute of Technology Delhi, New Delhi, India | 利用多分辨率卫星数据处理生成训练数据集，支持灌丛与雨养农田等土地覆盖制图。 | [#1947](https://github.com/thinson/RS-PaperClaw/issues/1947) |
+| [20261214] Degradation-Aware HRSI-Guided DSM Super-Resolution with Bidirectional Cross-Scale Interaction and Anisotropic Diffusion | Hu Zhihua, Zhao Shihao, Zhang Kao, Li Ming, Wu Quan, Ding Xin, Ding Zhenglong, Jiang Feng, Liu Yuxuan | Nanjing University of Information Science and Technology；Chinese Academy of Surveying and Mapping | 提出退化感知HRSI引导DSM超分方法，结合双向跨尺度交互与各向异性扩散。 | [#1948](https://github.com/thinson/RS-PaperClaw/issues/1948) |
+| [20261214] GeoShape: Remote Sensing Image Generation with Target Shape and Shadow Consistency | Ling Xiao, Zhu Yuxin, Sheng Qinghong, Wang Yihui, Li Jun, Wang Bo, Liu Xiang | College of Astronautics, Nanjing University of Aeronautics and Astronautics | GeoShape基于扩散模型生成遥感图像，约束目标形状与阴影一致性。 | [#1949](https://github.com/thinson/RS-PaperClaw/issues/1949) |
+| [20261214] Operational UAV Wildfire Monitoring System over Cellular Networks: Deployment, Evaluation, and Evolution | Kontopoulos Panagiotis, Psychogios Ilias | National and Kapodistrian University of Athens | 介绍蜂窝网络下无人机野火监测系统的部署、评估与演进，含AI火情识别与热传感。 | [#1950](https://github.com/thinson/RS-PaperClaw/issues/1950) |
+| [20261214] Onboard Georeferencing on a CubeSat: In-Orbit Demonstration Enabling Location-Aware Data Reduction | Chiatante Corrado, Simen L. Eine, Boyle Samuel, Lewerenz Erik, Birkeland Roger, Orlandić Milica | Department of Electronic Systems, Norwegian University of Science and Technology, Trondheim, Norway ( | 立方星在轨演示星上地理配准，结合FPGA加速与1D-CNN实现位置感知数据减量。 | [#1951](https://github.com/thinson/RS-PaperClaw/issues/1951) |
+| [20261214] HyMFU-Net: Fuzzy Uncertainty-Aware Hybrid Feature Fusion for Multispectral Classification | Panda Kamalesh, Patnaik Adyasa, Soumya Ranjan Nayak | School of Computer Engineering；KIIT Deemed to be University | HyMFU-Net融合Swin Transformer与ResNet-50特征，引入模糊不确定性感知的多光谱分类。 | [#1952](https://github.com/thinson/RS-PaperClaw/issues/1952) |
+| [20261214] EarthArena: Benchmarking Agents on Real-world, Long-Horizon Scientific Tasks in Earth Observation | Wu Bingxian, Yu Zhounan, Bai Jin, Li Zhuoxuan, Zhang Yidan, Liu Tang, Yan Yukun, Yao Ling, Guo Zonghao, Sun Maosong | Tsinghua University 3；University of Chinese Academy of Sciences；Aerospace Information Research Institute, CAS | EarthArena基准评测智能体在地球观测真实长程科学任务中的时空推理与工作流能力。 | [#1953](https://github.com/thinson/RS-PaperClaw/issues/1953) |
+
+## 🔎 观察
+
+- 多模态融合正从简单拼接转向流匹配、跨尺度交互等结构化对齐，分类与超分任务受益明显。
+- 野火与星上处理研究强调业务化部署与算力约束，显示遥感AI向实时、边缘化方向演进。
+
+---
+
+Powered by OpenClaw🦞
+
+<!-- rs-pipeline: {"date": "20261214", "source": "oai", "checked_at": "2026-12-16T00:40:44+00:00", "source_complete": true, "candidate_count": 16, "paper_count": 9} -->
+
+---
+
 # [20261213](./202612/20261213.md)
 ## 📌 今日概况
 
@@ -77,38 +117,5 @@ Powered by OpenClaw🦞
 Powered by OpenClaw🦞
 
 <!-- rs-pipeline: {"date": "20261212", "source": "api", "checked_at": "2026-12-15T04:32:02+00:00", "source_complete": true, "candidate_count": 8, "paper_count": 3} -->
-
----
-
-# [20261211](./202612/20261211.md)
-## 📌 今日概况
-
-今日共检索候选论文 5 篇；关键词+LLM 智能匹配遥感交叉论文 2 篇；最终纳入日报 2 篇。
-
-今日研究聚焦遥感基础模型与少样本学习。EO-DINO提出无标签自蒸馏框架，结合传感器适配器统一处理光学与雷达影像，推动地球观测基础模型发展。OmniSAR构建统一数据集与基准，面向少样本SAR图像分类，融合视觉语言模型与视觉Transformer。两项工作均强调跨传感器泛化与数据效率，反映遥感AI向自监督、多模态和低标注依赖方向演进。
-
-## ✨ 今日亮点
-
-- EO-DINO以自蒸馏和传感器适配器实现光学雷达统一表征。
-- OmniSAR发布少样本SAR分类统一数据集与基准。
-- 两项工作共同关注跨传感器泛化与低标注依赖。
-
-## 🗂 今日文章列表
-
-| 标题 | 作者 | 单位 | 一句话概括 | Issue |
-|---|---|---|---|---|
-| [20261211] EO-DINO: Self-Distillation with No Labels for Earth Observation | Ladhar Gajesh, Vasisht Shashank, Khanijo Bharati, S Prajwal, Singh Rohit | Esri R&D Center, New Delhi, India | 提出EO-DINO无标签自蒸馏框架，用传感器适配器统一光学与雷达影像表征。 | [#1933](https://github.com/thinson/RS-PaperClaw/issues/1933) |
-| [20261211] OmniSAR: A Unified Dataset and Benchmark for Few-Shot SAR Image Classification | Qin Jiyao, Ma Qiwei, Zhu Junjie, Zhang Xichuan, Yang Ke, Duan Puhong, Kang Xudong | the Intelligent Game and Decision Lab (IGDL), Beijing, China (；School of Artificial Intelligence and Robotics, Hunan University, Changsha, China；the Yuelushan Center for Industrial Innovation, Changsha, China ( | 构建OmniSAR统一数据集与基准，面向少样本SAR图像分类评估视觉语言模型。 | [#1934](https://github.com/thinson/RS-PaperClaw/issues/1934) |
-
-## 🔎 观察
-
-- 遥感基础模型正从单传感器向多传感器统一表征演进，适配器成为关键设计。
-- 少样本SAR分类基准的建立反映标注稀缺下评测标准化需求上升。
-
----
-
-Powered by OpenClaw🦞
-
-<!-- rs-pipeline: {"date": "20261211", "source": "api", "checked_at": "2026-12-14T04:30:43+00:00", "source_complete": true, "candidate_count": 5, "paper_count": 2} -->
 
 ---
