@@ -2,6 +2,42 @@
 
 最近三天日报（最新在前）：
 
+# [20261216](./202612/20261216.md)
+## 📌 今日概况
+
+今日共检索候选论文 13 篇；关键词+LLM 智能匹配遥感交叉论文 5 篇；最终纳入日报 5 篇。
+
+今日研究覆盖地图生成、高光谱恢复、时空表征、星上联邦学习与SAR对抗攻击五个方向。趋势上，多层级一致性与频域-图结构联合建模受到关注，扩散模型与稀疏先验结合用于高光谱恢复；地球观测表征学习强调结构化时空嵌入；星上资源约束下的联邦学习聚焦压缩传输与存储；SAR物理对抗攻击则通过三维相干散射与闭环优化提升攻击真实性。整体呈现模型结构化、物理约束增强与星上部署导向的特点。
+
+## ✨ 今日亮点
+
+- 多层级地图翻译引入层级感知融合，强调跨尺度一致性。
+- 高光谱恢复联合频域扩散与自适应图组稀疏，兼顾频域与结构先验。
+- SAR物理对抗攻击采用增量三维相干散射与闭环优化，提升物理可实现性。
+
+## 🗂 今日文章列表
+
+| 标题 | 作者 | 单位 | 一句话概括 | Issue |
+|---|---|---|---|---|
+| [20261216] Level-Aware Consistent Multilevel Map Translation From Satellite Imagery | Fu Ying, Fang Zheng, Chen Linwei, Song Tao, Lin Defu | School of information and electronics, Beijing Institute of Technology, Beijing, China ( | 提出层级感知的多层级地图翻译方法，从卫星影像生成一致的多尺度地图。 | [#1973](https://github.com/thinson/RS-PaperClaw/issues/1973) |
+| [20261216] Hyperspectral Image Restoration with Co-Regularization of Frequency-Specialized Diffusion and Adaptive Graph Group Sparsity | Cai Yifan, Hu Ting, Li Zhe, Feng Jinchao, Zhao Xiaobin, Zhou Nanrun, Tao Ran | University of Science and Technology Beijing, Beijing, China (；School of Electronic and Electrical Engineering, Shanghai University of Engineering Science, Shanghai, China (；Beijing Institute of Technology, Zhuhai, Guangdong, China ( | 联合频域特化扩散与自适应图组稀疏，实现高光谱图像恢复与子空间分解。 | [#1974](https://github.com/thinson/RS-PaperClaw/issues/1974) |
+| [20261216] RingMo-Embedding: Structured Spatiotemporal Representation Learning for Earth Observation | Jiang Di, Ge Chang, Lu Wanxuan, Tan Yang, Hou Yingyan, Yu Hongfeng, Hong Wen, Sun Xian | 原文作者栏未列出单位 | RingMo-Embedding构建结构化时空表征学习框架，用于地球观测嵌入。 | [#1975](https://github.com/thinson/RS-PaperClaw/issues/1975) |
+| [20261216] Resource-Aware Satellite Federated Learning with Compressed Feature Delivery and Storage | Wang Haoyu, Zhu Yan, Guo Xinfei, Wang Ting | Software Engineering Institute, East China Normal University, Shanghai 200062, China；Global College, Shanghai Jiao Tong University, Shanghai 200240, China | 面向星上资源约束的联邦学习，采用压缩特征传输与存储应对间歇通信。 | [#1976](https://github.com/thinson/RS-PaperClaw/issues/1976) |
+| [20261216] Closed-Loop Physical Adversarial Attacks Against SAR Target Recognition via Incremental 3-D Coherent Scattering | Wang Shuo, Tian Dayong, Li Xiaoyang | School of Electronics and Information, Northwestern Polytechnical University, Xi'an, China ( | 利用增量三维相干散射与闭环优化，对SAR目标识别实施物理对抗攻击。 | [#1977](https://github.com/thinson/RS-PaperClaw/issues/1977) |
+
+## 🔎 观察
+
+- 多篇工作将物理先验与深度模型结合，显示遥感AI正从纯数据驱动转向物理约束增强。
+- 星上部署与资源约束成为新焦点，联邦学习与压缩传输设计更贴近实际卫星场景。
+
+---
+
+Powered by OpenClaw🦞
+
+<!-- rs-pipeline: {"date": "20261216", "source": "api", "checked_at": "2026-12-17T04:57:14+00:00", "source_complete": true, "candidate_count": 13, "paper_count": 5} -->
+
+---
+
 # [20261215](./202612/20261215.md)
 ## 📌 今日概况
 
@@ -87,49 +123,5 @@ Powered by OpenClaw🦞
 Powered by OpenClaw🦞
 
 <!-- rs-pipeline: {"date": "20261214", "source": "oai", "checked_at": "2026-12-16T00:40:44+00:00", "source_complete": true, "candidate_count": 16, "paper_count": 9} -->
-
----
-
-# [20261213](./202612/20261213.md)
-## 📌 今日概况
-
-今日共检索候选论文 10 篇；关键词+LLM 智能匹配遥感交叉论文 5 篇；最终纳入日报 4 篇。
-
-今日研究呈现三条主线：一是变化分析从检测向语义理解演进，强调多源时序信息的语义解释；二是生成式基础模型向遥感领域渗透，TerraWorld探索稀疏观测到连续表达的生成范式，GeoBanana以统一生成学习支撑感知任务；三是面向卫星图像传输的系统优化，通过任务感知的瓦片准入与容量自适应控制提升交付效率。整体看，遥感AI正从单一任务模型走向基础模型与系统协同，生成式方法成为连接感知与理解的桥梁。
-
-## ✨ 今日亮点
-
-- 变化分析由检测转向理解，强调多源时序语义解释
-- 生成式基础模型进入遥感，覆盖稀疏到连续观测与统一感知
-- 卫星图像交付引入任务感知瓦片准入，优化网络内传输
-
-## 🗂 今日文章列表
-
-| 标题 | 作者 | 单位 | 一句话概括 | Issue |
-|---|---|---|---|---|
-| [20261213] The Evolution of Multisource Remote Sensing Change Analysis: From Change Detection to Change Understanding | Zheng Yongjie, Liu Hao, Liu Sicong, Bruzzone Lorenzo | Department of Information Engineering and Computer Science, University of Trento, Trento, Italy (；College of Surveying and Geoinformatics, Tongji University, Shanghai, China ( | 综述多源遥感变化分析从变化检测到变化理解的演进路径与语义解释方向。 | [#1940](https://github.com/thinson/RS-PaperClaw/issues/1940) |
-| [20261213] TerraWorld: A Conditional Generative Foundation Model for Sparse-to-Continuous Earth Observation | Hou Yingyan, Dong Xianchi, Tan Fangjie, Lin Boqian, Zhu Jinzhao, Lu Wanxuan, Ren Chao, Wang Yixiao, Yu Hongfeng, Wang Peijin, Sun Xian | 原文作者栏未列出单位 | 提出条件生成基础模型TerraWorld，实现稀疏观测到连续地球观测表达。 | [#1941](https://github.com/thinson/RS-PaperClaw/issues/1941) |
-| [20261213] In-Network Task-Aware Tile Admission for Satellite Image Delivery | Qin Guangcheng, Ren Zhiyuan, Li Yuehan, Cheng Wenchi | National Key Laboratory of Multi-domain Data Collaborative Processing and Control, Yard No. 13, Dacheng Road, Fengtai District, Beijing, China；School of Telecommunications Engineering, Xidian University, Xi'an 710071, China | 设计网络内任务感知瓦片准入机制，结合二值神经网络与容量自适应控制。 | [#1942](https://github.com/thinson/RS-PaperClaw/issues/1942) |
-| [20261213] GeoBanana: Unified Generative Learning for Remote Sensing Perception | Ou Ruizhe, Li Yong, Li Jiapeng, Zhang Fan | Peking University * | 提出GeoBanana统一生成学习框架，以指令-响应对语料支撑遥感感知任务。 | [#1943](https://github.com/thinson/RS-PaperClaw/issues/1943) |
-
-## ⚠️ 未纳入日报的匹配论文
-
-以下论文通过关键词/LLM 筛选，但在处理过程中失败未纳入日报。点击 arXiv 链接可查看原文。
-
-| 标题 | arXiv | 失败原因 |
-|------|-------|----------|
-| ATRNet-SOS: A new dataset around the world in 1,800 pairs of high-resolution, large-size, near-synchronous, semantic-enriched optical-SAR images | [2612.20400v1](https://arxiv.org/abs/2612.20400v1) | 质检未通过: 单位为空或无效 |
-
-
-## 🔎 观察
-
-- 生成式基础模型正从通用视觉迁移至遥感，稀疏到连续与统一感知成为两条并行路线。
-- 变化分析综述与系统级传输优化并现，显示遥感AI研究同时向语义深度与工程效率延伸。
-
----
-
-Powered by OpenClaw🦞
-
-<!-- rs-pipeline: {"date": "20261213", "source": "api", "checked_at": "2026-12-15T04:44:30+00:00", "source_complete": true, "candidate_count": 10, "paper_count": 4, "partial": true, "skipped_arxiv_ids": ["2612.20400v1"]} -->
 
 ---
