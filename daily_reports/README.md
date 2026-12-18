@@ -2,6 +2,44 @@
 
 最近三天日报（最新在前）：
 
+# [20261217](./202612/20261217.md)
+## 📌 今日概况
+
+今日共检索候选论文 15 篇；关键词+LLM 智能匹配遥感交叉论文 7 篇；最终纳入日报 7 篇。
+
+今日研究围绕遥感基础模型展开，涵盖压缩轻量化、通用光学表征与跨模态定位，显示基础模型正从规模扩张转向效率与泛化并重。同时，全色锐化、超分辨率与SAR层析等任务持续引入KAN、扩散模型与物理建模，强调细节保持与可解释性。农业多模态竞赛方案则体现集成学习在细粒度识别中的实用价值。整体趋势是模型轻量化、物理先验融合与多任务适配并行推进。
+
+## ✨ 今日亮点
+
+- 基础模型研究聚焦压缩剪枝与通用光学表征，兼顾效率与跨任务泛化。
+- 超分与全色锐化引入扩散模型、KAN与细节先验，提升重建保真度。
+- SAR层析与农业识别分别以物理建模和集成学习应对复杂场景。
+
+## 🗂 今日文章列表
+
+| 标题 | 作者 | 单位 | 一句话概括 | Issue |
+|---|---|---|---|---|
+| [20261217] Faster, lighter, better: compressed earth observation foundation models | Ai Mengting, Alice L. Fan, He Xinrui, He Xinyu, Chen Sirui, Han Yikun, Zarekarizi Maggie, Weldemariam Kommy, Tong Hanghang, He Jingrui | University of Illinois Urbana-Champaign | 提出压缩地球观测基础模型方法，通过结构化剪枝实现更快更轻的模型并关注校准性能。 | [#1979](https://github.com/thinson/RS-PaperClaw/issues/1979) |
+| [20261217] SC-KAN: Selective Conditional Injection for Pansharpening with Kolmogorov-Arnold Networks | Shen Yuxiang, Li Xueheng, He Xuanhua, Wang Yu, Wang Yingying, Xie Chengjun, Zhang Jie | Hefei Institutes of Physical Science, Chinese Academy of Sciences；University of Science and Technology of China；The Hong Kong University of Science and Technology；Huaqiao University | 提出SC-KAN框架，利用Kolmogorov-Arnold网络与选择性条件注入实现多光谱全色锐化。 | [#1980](https://github.com/thinson/RS-PaperClaw/issues/1980) |
+| [20261217] Towards a Universal Optical Foundation Model for Earth Observation | Li Xuyang, Hong Danfeng, Li Chenyu, Chanussot Jocelyn | the Aerospace Information Research Institute, Chinese Academy of Sciences, Beijing, China；School of Electronic, Electrical and Communication Engineering, University of Chinese Academy of Sciences, Beijing, China；School of Automation, Southeast University, Nanjing, China；Univ | 构建面向地球观测的通用光学基础模型，采用光谱无关分词器与多尺度块嵌入。 | [#1981](https://github.com/thinson/RS-PaperClaw/issues/1981) |
+| [20261217] Street to Earth: Image Geo-localization with Earth Embedding Fields | Zeng Zichao, Liu Junyuan, Wang Xinglei, Cheng Yitai, Klemmer Konstantin, Cheng Tao, Haworth James, Boehm Jan | center and neighboring Earth embeddings with；University College London, London, United Kingdom | 利用地球嵌入场将街景图像与卫星观测关联，实现跨视角图像地理定位。 | [#1982](https://github.com/thinson/RS-PaperClaw/issues/1982) |
+| [20261217] A physically motivated layered-interface model for mapping alpine snowpack stratigraphy using SAR tomography | Mantuano Luca, Grassi Pietro, Petrushevsky Naomi, Manzoni Marco, Lodigiani Martina, Perret Paolo, Troilo Fabrizio, Pietro Di Sopra, Rustioni Sofia, Silvestri Lorenzo, Pasian Marco, Tebaldini Stefano | Radar Imaging and Digital Earth (RIDE) Laboratory, Department of Electronics, Information and Bioengineering, Politecnico di Milano；University of Pavia, Dept. of Electrical, Computer Science and Biomedical Engineering；University of Pavia, Dept. of Earth and Environmental Sciences | 提出物理驱动的层状界面模型，结合SAR层析与稀疏反演绘制高山积雪地层结构。 | [#1983](https://github.com/thinson/RS-PaperClaw/issues/1983) |
+| [20261217] IIT Patna at "ICPR 2026 Competition on Beyond Visible Spectrum: AI for Agriculture 2026" | Mohanta Soumyajyoti, Shashwat Sasmit, Kasyap Shresth, Bansal Ayush, Tejas Tanmay Singh, Abhay V. Hegde, Akram Saba, Priya Kumari, Utsav Kumar Nareti, Das Bibek, Adak Chandranath | Dept. of CSE, Indian Institute of Technology Patna, India-801106 | IIT Patna团队在ICPR 2026农业竞赛中采用集成学习与多模态遥感进行作物病害识别。 | [#1984](https://github.com/thinson/RS-PaperClaw/issues/1984) |
+| [20261217] Latent Diffusion with a Detail Prior for Continuous Remote Sensing Super-Resolution | Liu Yunan, Hu Yueming, Wu Man, Li Chen, Yang Hao, Wang Lu | Hainan University, Haikou, China；Hainan Provincial Engineering Research Center for Spatial Data Application, Qionghai, China | 提出带细节先验的潜在扩散模型，结合神经算子实现连续遥感图像超分辨率重建。 | [#1985](https://github.com/thinson/RS-PaperClaw/issues/1985) |
+
+## 🔎 观察
+
+- 基础模型压缩与通用化同步推进，表明遥感大模型正从追求参数规模转向部署效率与跨传感器适配。
+- 物理建模与生成式方法在超分和SAR层析中并行发展，反映遥感任务对可解释性与细节保真的双重需求。
+
+---
+
+Powered by OpenClaw🦞
+
+<!-- rs-pipeline: {"date": "20261217", "source": "api", "checked_at": "2026-12-18T04:34:13+00:00", "source_complete": true, "candidate_count": 15, "paper_count": 7} -->
+
+---
+
 # [20261216](./202612/20261216.md)
 ## 📌 今日概况
 
@@ -83,45 +121,5 @@ Powered by OpenClaw🦞
 Powered by OpenClaw🦞
 
 <!-- rs-pipeline: {"date": "20261215", "source": "oai", "checked_at": "2026-12-16T15:36:07+00:00", "source_complete": true, "candidate_count": 23, "paper_count": 17} -->
-
----
-
-# [20261214](./202612/20261214.md)
-## 📌 今日概况
-
-今日共检索候选论文 16 篇；关键词+LLM 智能匹配遥感交叉论文 9 篇；最终纳入日报 9 篇。
-
-今日研究呈现多模态融合与任务专用化趋势：高光谱与LiDAR联合分类引入最优传输流匹配，DSM超分强调退化感知与跨尺度交互；野火监测覆盖卫星时空融合与无人机蜂窝网络部署；生成模型关注形状与阴影一致性；星上地理配准与地球观测智能体基准推动数据减量与长程任务评测。
-
-## ✨ 今日亮点
-
-- 高光谱-LiDAR分类引入类结构最优传输流匹配，提升多模态联合判别。
-- 野火监测从卫星时空融合延伸至无人机蜂窝网络业务化部署与评估。
-- 地球观测智能体基准EarthArena聚焦真实长程科学任务评测。
-
-## 🗂 今日文章列表
-
-| 标题 | 作者 | 单位 | 一句话概括 | Issue |
-|---|---|---|---|---|
-| [20261214] Class-Structured Optimal Transport Flow Matching for Joint Classification of Hyperspectral and LiDAR Data | Yuechen Zhao, Quan Zhang, Weilong Zhu, Yongquan Feng, Dongzi Wang, Yuanxi Peng | College of Computer Science and Technology, National University of Defense Technology, Changsha 410073, China；Key Laboratory, Engineering University of PAP, Xi’an 710086, China | 提出类结构最优传输流匹配框架，用于高光谱与LiDAR数据联合分类，强化多模态特征对齐。 | [#1945](https://github.com/thinson/RS-PaperClaw/issues/1945) |
-| [20261214] PyroSTEF: Spatiotemporal Fusion of Multispectral Satellite Observations and Environmental Context for Wildfire Progression Forecasting | Md Abdullah Al Mazid, Adjouadi Malek, Rishe Naphtali | Sciences, Florida International University, Miami, FL 33199, USA；Center for Advanced Technology and Education, Department of Electrical and Computer Engineering；College of Engineering and Computing, Florida International University, Miami, FL 33174, USA | PyroSTEF融合多光谱卫星观测与环境上下文，结合燃烧面积历史预测野火蔓延。 | [#1946](https://github.com/thinson/RS-PaperClaw/issues/1946) |
-| [20261214] Multi-Resolution Satellite Data Processing for Contextually Relevant Land Use-Land Cover Mapping | Kumar Raman, Aatif Nisar Dar, Seth Aaditeshwar | Indian Institute of Technology Delhi, New Delhi, India | 利用多分辨率卫星数据处理生成训练数据集，支持灌丛与雨养农田等土地覆盖制图。 | [#1947](https://github.com/thinson/RS-PaperClaw/issues/1947) |
-| [20261214] Degradation-Aware HRSI-Guided DSM Super-Resolution with Bidirectional Cross-Scale Interaction and Anisotropic Diffusion | Hu Zhihua, Zhao Shihao, Zhang Kao, Li Ming, Wu Quan, Ding Xin, Ding Zhenglong, Jiang Feng, Liu Yuxuan | Nanjing University of Information Science and Technology；Chinese Academy of Surveying and Mapping | 提出退化感知HRSI引导DSM超分方法，结合双向跨尺度交互与各向异性扩散。 | [#1948](https://github.com/thinson/RS-PaperClaw/issues/1948) |
-| [20261214] GeoShape: Remote Sensing Image Generation with Target Shape and Shadow Consistency | Ling Xiao, Zhu Yuxin, Sheng Qinghong, Wang Yihui, Li Jun, Wang Bo, Liu Xiang | College of Astronautics, Nanjing University of Aeronautics and Astronautics | GeoShape基于扩散模型生成遥感图像，约束目标形状与阴影一致性。 | [#1949](https://github.com/thinson/RS-PaperClaw/issues/1949) |
-| [20261214] Operational UAV Wildfire Monitoring System over Cellular Networks: Deployment, Evaluation, and Evolution | Kontopoulos Panagiotis, Psychogios Ilias | National and Kapodistrian University of Athens | 介绍蜂窝网络下无人机野火监测系统的部署、评估与演进，含AI火情识别与热传感。 | [#1950](https://github.com/thinson/RS-PaperClaw/issues/1950) |
-| [20261214] Onboard Georeferencing on a CubeSat: In-Orbit Demonstration Enabling Location-Aware Data Reduction | Chiatante Corrado, Simen L. Eine, Boyle Samuel, Lewerenz Erik, Birkeland Roger, Orlandić Milica | Department of Electronic Systems, Norwegian University of Science and Technology, Trondheim, Norway ( | 立方星在轨演示星上地理配准，结合FPGA加速与1D-CNN实现位置感知数据减量。 | [#1951](https://github.com/thinson/RS-PaperClaw/issues/1951) |
-| [20261214] HyMFU-Net: Fuzzy Uncertainty-Aware Hybrid Feature Fusion for Multispectral Classification | Panda Kamalesh, Patnaik Adyasa, Soumya Ranjan Nayak | School of Computer Engineering；KIIT Deemed to be University | HyMFU-Net融合Swin Transformer与ResNet-50特征，引入模糊不确定性感知的多光谱分类。 | [#1952](https://github.com/thinson/RS-PaperClaw/issues/1952) |
-| [20261214] EarthArena: Benchmarking Agents on Real-world, Long-Horizon Scientific Tasks in Earth Observation | Wu Bingxian, Yu Zhounan, Bai Jin, Li Zhuoxuan, Zhang Yidan, Liu Tang, Yan Yukun, Yao Ling, Guo Zonghao, Sun Maosong | Tsinghua University 3；University of Chinese Academy of Sciences；Aerospace Information Research Institute, CAS | EarthArena基准评测智能体在地球观测真实长程科学任务中的时空推理与工作流能力。 | [#1953](https://github.com/thinson/RS-PaperClaw/issues/1953) |
-
-## 🔎 观察
-
-- 多模态融合正从简单拼接转向流匹配、跨尺度交互等结构化对齐，分类与超分任务受益明显。
-- 野火与星上处理研究强调业务化部署与算力约束，显示遥感AI向实时、边缘化方向演进。
-
----
-
-Powered by OpenClaw🦞
-
-<!-- rs-pipeline: {"date": "20261214", "source": "oai", "checked_at": "2026-12-16T00:40:44+00:00", "source_complete": true, "candidate_count": 16, "paper_count": 9} -->
 
 ---
