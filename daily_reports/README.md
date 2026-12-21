@@ -2,6 +2,39 @@
 
 最近三天日报（最新在前）：
 
+# [20261218](./202612/20261218.md)
+## 📌 今日概况
+
+今日共检索候选论文 7 篇；关键词+LLM 智能匹配遥感交叉论文 2 篇；最终纳入日报 2 篇。
+
+今日研究聚焦于跨模态感知与遥感时序监测两个方向。一方面，AnyVIA提出通用可见光-红外适配器，面向无人机感知场景，强调编码器无关的跨光谱建模，试图降低多模态融合的部署门槛。另一方面，ODADi利用Sentinel-1与Sentinel-2数据，将森林扰动检测从离线分析推进至在线检测与归因，兼顾时效性与可解释性。整体来看，研究趋势体现为：轻量化适配器设计以兼容多种视觉基础模型，以及多源卫星时序数据驱动的动态监测与事件归因。
+
+## ✨ 今日亮点
+
+- AnyVIA提出编码器无关的可见光-红外适配器，面向无人机跨光谱感知。
+- ODADi基于Sentinel-1/2实现在线森林扰动检测与归因，提升监测时效。
+- 两项工作分别代表多模态适配与多源时序监测的实用化方向。
+
+## 🗂 今日文章列表
+
+| 标题 | 作者 | 单位 | 一句话概括 | Issue |
+|---|---|---|---|---|
+| [20261218] AnyVIA: A Universal Visible-Infrared Adapter for UAV Perception | Yao He, Lu Yujie, Liu Yisong, Deng Lingzhu, Yao Shixi, Cheng Junlong, Zhu Min | College of Computer Science, Sichuan University；College of Electronic and Information Engineering；Nanjing University of Aeronautics and Astronautics | 提出通用可见光-红外适配器AnyVIA，编码器无关，面向无人机跨光谱感知。 | [#1987](https://github.com/thinson/RS-PaperClaw/issues/1987) |
+| [20261218] ODADi: Online Detection and Attribution of Forest Disturbances | Perron Yohann, Robert Damien, Viehweger Jonas, Hirschmugl Manuela, Landrieu Loic, Jan Dirk Wegner | University of Zurich 2；Karl-Franzens-Universität Graz 4；Joanneum Research | ODADi利用Sentinel-1/2实现在线森林扰动检测与归因，兼顾时效与可解释性。 | [#1988](https://github.com/thinson/RS-PaperClaw/issues/1988) |
+
+## 🔎 观察
+
+- 适配器路线正从特定骨干转向编码器无关设计，利于复用视觉基础模型并降低多模态部署成本。
+- 森林扰动监测由离线制图转向在线检测与归因，反映遥感时序应用对时效性和事件解释的需求上升。
+
+---
+
+Powered by OpenClaw🦞
+
+<!-- rs-pipeline: {"date": "20261218", "source": "api", "checked_at": "2026-12-21T04:39:31+00:00", "source_complete": true, "candidate_count": 7, "paper_count": 2} -->
+
+---
+
 # [20261217](./202612/20261217.md)
 ## 📌 今日概况
 
@@ -73,53 +106,5 @@ Powered by OpenClaw🦞
 Powered by OpenClaw🦞
 
 <!-- rs-pipeline: {"date": "20261216", "source": "api", "checked_at": "2026-12-17T04:57:14+00:00", "source_complete": true, "candidate_count": 13, "paper_count": 5} -->
-
----
-
-# [20261215](./202612/20261215.md)
-## 📌 今日概况
-
-今日共检索候选论文 23 篇；关键词+LLM 智能匹配遥感交叉论文 17 篇；最终纳入日报 17 篇。
-
-今日研究呈现三条主线：一是视觉语言模型与智能体在遥感中的深化应用，涵盖证据驱动的土地利用表征、工具增强迭代感知及开放词汇分割；二是基础模型与高效适配成为焦点，包括InSAR基础模型、地球观测分割策略反思及计算复用；三是三维重建与几何处理持续优化，涉及大规模高斯泼溅训练、在线语义重建及RPC精化。此外，多模态变化检测、光伏评估基准与零样本地理定位等任务也出现新方法。
-
-## ✨ 今日亮点
-
-- 智能体与工具增强的视觉语言模型正从静态问答走向证据驱动、迭代推理的遥感分析。
-- 基础模型研究从构建转向高效适配与任务反思，强调轻量解码与计算复用。
-- 三维重建与几何处理聚焦大规模场景的效率与在线语义融合，推动实用化。
-
-## 🗂 今日文章列表
-
-| 标题 | 作者 | 单位 | 一句话概括 | Issue |
-|---|---|---|---|---|
-| [20261215] Agentic visual retrieval-augmented generation for evidence-grounded land-use characterization | Cheng Evania, Ushizima Daniela | Lawrence Berkeley National Laboratory；Georgia Institute of Technology；University of California, San Francisco；University of California, Berkeley | 提出智能体视觉检索增强生成框架，以证据支撑土地利用表征，提升可解释性。 | [#1955](https://github.com/thinson/RS-PaperClaw/issues/1955) |
-| [20261215] GeoCooker: Gain-Aware Recipe Search for Remote Sensing Vision Models | Bai Jin, Wu Bingxian, Yu Zhounan, Zhang Huiyao, Zhang Yidan, Liu Tang, Sun Maosong, Guo Zonghao | University of Chinese Academy of Sciences；Tsinghua University | GeoCooker利用增益感知配方搜索与蒙特卡洛树搜索，优化遥感视觉模型开发流程。 | [#1956](https://github.com/thinson/RS-PaperClaw/issues/1956) |
-| [20261215] LargeGS: Efficient Gaussian Splatting Training for Large-Scale UAV Scene Reconstruction | Chen Lin, Guo Yuhang, Xia Zhenyu, Han Pengcheng, Bu Shuhui | School of Aeronautics, Northwestern Polytechnical University, Xi’an 710072, China；National Key Laboratory of Aircraft Configuration Design, Xi’an 710072, China | LargeGS面向大规模无人机场景，提出视图自适应训练与内存高效的高斯泼溅优化。 | [#1957](https://github.com/thinson/RS-PaperClaw/issues/1957) |
-| [20261215] Separate Changes from Differences: Common-Feature Learning for Multimodal Remote Sensing Change Detection | Wei Kan, Cui Jiahui, Zhu Enze, Luo Yichang, Zhou Haoran, Wang Lei, Zhao Xinyu, Vivone Gemine, Yao Jing | Aerospace Information Research Institute (AIR), Chinese Academy of Sciences (CAS), Beijing, China；Key Laboratory of Target Cognition and Application Technology (TCAT), Beijing, China；University of Chinese Academy of Sciences (UCAS), Beijing, China；School of Electronic, Electrical and Communication Engineering, UCAS, Beijing, China；Institute of Methodologies for Environmental Analysis, National Research Council (CNR-IMAA), Tito, Italy；State Key Laboratory of Remote Sensing and Digital Earth, AIR, CAS | 通过共同特征学习分离变化与差异，结合流匹配提升多模态遥感变化检测性能。 | [#1958](https://github.com/thinson/RS-PaperClaw/issues/1958) |
-| [20261215] HelioBench: A Multispectral Remote Sensing Vision-Language Benchmark for Photovoltaic Assessment and Energy Reasoning | Wei Kan, Lin Hengyu, Zhu Xukun, Cui Jiahui, Wang Yanru, Sun Lang, Xu Luxiao, Chen Zhan, He Min, Liu Yinglu, Zhou Haoran, Wang Lei, Zhao Xinyu, Yao Jing | Aerospace Information Research Institute (AIR), Chinese Academy of Sciences (CAS), Beijing, China；Key Laboratory of Target Cognition and Application Technology (TCAT), Beijing, China；University of Chinese Academy of Sciences (UCAS), Beijing, China；School of Electronic, Electrical and Communication Engineering, UCAS, Beijing, China；School of Environment, Tsinghua University, Beijing, China；College of Computer Science and Technology, Zhejiang University, Hangzhou, China；School of Computer Science, University of Bristol, Bristol, United Kingdom；Department of Earth System Science, Tsinghua University, Beijing, China；State Key Laboratory of Remote Sensing and Digital Earth, AIR, CAS | HelioBench构建多光谱视觉语言基准，用于光伏评估与能源推理，填补领域评测空白。 | [#1959](https://github.com/thinson/RS-PaperClaw/issues/1959) |
-| [20261215] Reusing Computation to Maintain Earth Embeddings of Dynamic Rasters | Nelson-Archer Adam, Ordonez Carlos | Department of Computer Science；University of Houston | 提出计算复用与I/O高效算法，动态维护栅格地球嵌入，降低重复编码开销。 | [#1960](https://github.com/thinson/RS-PaperClaw/issues/1960) |
-| [20261215] InFORM: InSAR Foundation Model for Observation and Risk Monitoring | Tiwari Ashutosh, Shirzaei Manoochehr, Lucy Jonathan, Atkins Carmen, Mahmoud Reshadati Jobeni, Dasho Oluwaseyi, Anand Abhishek, Ohenhen Leonard, Werth Susanna | Department of Geosciences, Virginia Tech, Blacksburg, VA, USA；United Nations University Institute for Water, Environment and Health (UNU-INWEH), Richmond Hill, ON, Canada；Department of Earth System Sciences, University of California, Irvine, USA | InFORM构建InSAR基础模型，面向地面形变与风险监测，推动大地测量位移分析。 | [#1961](https://github.com/thinson/RS-PaperClaw/issues/1961) |
-| [20261215] Frequency-Aware Spatial Alignment for Oriented Object Detection in Remote Sensing Images | Gu Changyu, Fu Ying, Chen Linwei, Gu Lin | School of Computer Science and Technology, Beijing Institute of Technology, Beijing, China (；School of Computer Science and Technology and the State Key Laboratory of CNS/ATM, Beijing Institute of Technology, Beijing, China (；University of Hong Kong, Hong Kong SAR, China. (；the Research Institute of Electrical Communication, Tohoku University, Sendai, Japan ( | 引入频率感知空间对齐与可变形小波对齐，改进遥感图像定向目标检测的特征金字塔。 | [#1962](https://github.com/thinson/RS-PaperClaw/issues/1962) |
-| [20261215] ReDAT: Reasoning-Enriched Description-Anchored Transfer for Open-Vocabulary Remote Sensing Scene Segmentation | Wang Ziyi, Wang Maonan, Wang Ziyao, Zhang Hongyang, Ma Xianping, Man On Pun | School of Science and Engineering, The Chinese University of Hong Kong, Shenzhen；Department of Mechanical and Automation Engineering, The Chinese University of Hong Kong；Faculty of Geosciences and Engineering, Southwest Jiaotong University | ReDAT以推理增强的描述锚定迁移，实现开放词汇遥感场景分割，提升泛化能力。 | [#1963](https://github.com/thinson/RS-PaperClaw/issues/1963) |
-| [20261215] Modality-View Collaborative Expert Learning for Multi-Modal Aerial Person Re-Identification: A New Benchmark | Wu Fuhu, He Zhixing, Wan Xixi, Wang Zi, Zheng Aihua, Geng Dong | School of Computer Science and Technology, Anhui University, Hefei, China (；School of Artificial Intelligence and the State Key Laboratory of Opto-Electronic Information Acquisition and Protection Technology, Anhui University, Hefei, China；Anhui Provincial Key Laboratory of Intelligent Detection and Diagnosis for Traffic Infrastructure, Hefei, China (；School of Biomedical Engineering, Anhui Medical University, Hefei, China；the Anhui Provincial Key Laboratory of Multimodal Cognitive Computation, Anhui University, Hefei, China (；Anhui Jiaojian Traffic Development \& Research Center Co., LTD. ( | 提出模态-视角协同专家学习与新基准，应对多模态航拍行人重识别的异质性与视角变化。 | [#1964](https://github.com/thinson/RS-PaperClaw/issues/1964) |
-| [20261215] Rethinking Semantic Segmentation Strategies for Earth Observation Foundation Models | Wolf Filip, Rolih Blaž, Luka Čehovin Zajc | The authors are with the University of Ljubljana, Faculty of Computer and Information Science | 反思地球观测基础模型的语义分割策略，探讨轻量适配与解码器架构的设计取舍。 | [#1965](https://github.com/thinson/RS-PaperClaw/issues/1965) |
-| [20261215] Product-Level RPC Refinement from Sparse Local Bundle Adjustment for High-Resolution Remote Sensing Imagery | Bou Xavier, Marí Roger, Facciolo Gabriele, Ehret Thibaud | Eurecat, Centre Tecnològic de Catalunya, Barcelona, Spain；Université Paris-Saclay, CNRS, ENS Paris-Saclay, Centre Borelli, Gif-sur-Yvette, France；Institut Universitaire de France | 利用稀疏局部光束法平差精化产品级RPC，提升高分辨率遥感影像几何定位精度。 | [#1966](https://github.com/thinson/RS-PaperClaw/issues/1966) |
-| [20261215] On-the-Fly S3D: Online Open-Vocabulary Semantic 3D Reconstruction from UAV Imagery | Dou Chunyu, Yu Yifei, Wang Tengfei, Zhan Zongqian, Wang Xin | School of Geodesy and Geomatics, Wuhan University, Wuhan, 430079, China | On-the-Fly S3D从无人机影像在线重建开放词汇语义三维场景，融合TSDF与分割。 | [#1967](https://github.com/thinson/RS-PaperClaw/issues/1967) |
-| [20261215] Image Quality Improvement based on the Variance of Diffusion Restoration Models : an Application to SAR and Medical Ultrasound Imagery | Zhang Yuxin, Huneau Clément, Idier Jérôme, Mateus Diana | Nantes Universite, Ecole Centrale Nantes, CNRS, LS2 N, UMR 6004, F-44000 Nantes, France | 基于扩散恢复模型方差改进图像质量，应用于SAR去斑与医学超声成像。 | [#1968](https://github.com/thinson/RS-PaperClaw/issues/1968) |
-| [20261215] MOSS: Generative Super-Resolved Semantic Segmentation from Satellite Image Time Series | Chenu Gatien, Perron Yohann, Fayad Ibrahim, Ciais Philippe, Landrieu Loic | LIGM, CNRS, Univ Gustave Eiffel, ENPC, IP Paris；LSCE/IPSL, CEA-CNRS-UVSQ, Univ Paris-Saclay | MOSS利用离散流匹配与卫星影像时间序列，生成超分辨率语义分割结果。 | [#1969](https://github.com/thinson/RS-PaperClaw/issues/1969) |
-| [20261215] When Vision Needs a Second Look: Tool-Augmented Iterative Perception for Earth Observation | Dev Atul, Garg Shivank, Gaurav Kumar Nayak | Indian Institute of Technology (IIT) Roorkee | 提出工具增强的迭代感知框架，让视觉语言模型在地球观测中按需二次观察与推理。 | [#1970](https://github.com/thinson/RS-PaperClaw/issues/1970) |
-| [20261215] TokenGeo: Dense Differential Token Matching for Zero-Shot UAV-Satellite Geo-Localization | Pan Cong, Tang Yueqiang, Li Wentong, Qin Jie | College of Artificial Intelligence, Nanjing University of Aeronautics and Astronautics | TokenGeo以密集差分令牌匹配实现零样本无人机-卫星地理定位，无需训练。 | [#1971](https://github.com/thinson/RS-PaperClaw/issues/1971) |
-
-## 🔎 观察
-
-- 视觉语言模型正从通用问答转向领域专用智能体，强调证据链、工具调用与迭代推理，遥感分析的可解释性需求上升。
-- 基础模型研究重心从规模扩张转向高效适配与计算复用，轻量解码、增量计算和训练免费框架成为降低落地成本的关键。
-
----
-
-Powered by OpenClaw🦞
-
-<!-- rs-pipeline: {"date": "20261215", "source": "oai", "checked_at": "2026-12-16T15:36:07+00:00", "source_complete": true, "candidate_count": 23, "paper_count": 17} -->
 
 ---
