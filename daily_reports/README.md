@@ -2,6 +2,38 @@
 
 最近三天日报（最新在前）：
 
+# [20261220](./202612/20261220.md)
+## 📌 今日概况
+
+今日共检索候选论文 3 篇；关键词+LLM 智能匹配遥感交叉论文 1 篇；最终纳入日报 1 篇。
+
+今日候选仅一篇，聚焦低轨卫星网络中的地球观测数据传输。研究提出FreeRide机制，利用残余低轨服务实现“托管—排空”式数据运输，并结合地理转发优化传输路径。整体看，该方向关注在受限星间资源下提升遥感数据回传效率，属于网络传输层与遥感数据分发的交叉探索，尚缺多篇对照验证。
+
+## ✨ 今日亮点
+
+- 提出FreeRide机制，利用残余低轨服务承载地球观测数据运输。
+- 采用托管—排空与地理转发结合，优化受限星间资源下的数据回传。
+- 候选仅一篇，属网络传输与遥感数据分发交叉方向。
+
+## 🗂 今日文章列表
+
+| 标题 | 作者 | 单位 | 一句话概括 | Issue |
+|---|---|---|---|---|
+| [20261220] FreeRide: Custody-and-Drain Earth Observation Data Transport over Residual Low Earth Orbit Services | Wu Bo, Zhou Pengfei | University of Pittsburgh | 提出FreeRide，利用残余低轨服务以托管—排空和地理转发运输地球观测数据。 | [#1995](https://github.com/thinson/RS-PaperClaw/issues/1995) |
+
+## 🔎 观察
+
+- 单篇候选难以判断趋势，但残余服务复用思路值得关注其资源调度与可靠性。
+- 该工作偏网络传输层，后续需与遥感数据时效性和完整性指标对照评估。
+
+---
+
+Powered by OpenClaw🦞
+
+<!-- rs-pipeline: {"date": "20261220", "source": "api", "checked_at": "2026-12-22T04:38:05+00:00", "source_complete": true, "candidate_count": 3, "paper_count": 1} -->
+
+---
+
 # [20261219](./202612/20261219.md)
 ## 📌 今日概况
 
@@ -67,43 +99,5 @@ Powered by OpenClaw🦞
 Powered by OpenClaw🦞
 
 <!-- rs-pipeline: {"date": "20261218", "source": "api", "checked_at": "2026-12-21T04:39:31+00:00", "source_complete": true, "candidate_count": 7, "paper_count": 2} -->
-
----
-
-# [20261217](./202612/20261217.md)
-## 📌 今日概况
-
-今日共检索候选论文 15 篇；关键词+LLM 智能匹配遥感交叉论文 7 篇；最终纳入日报 7 篇。
-
-今日研究围绕遥感基础模型展开，涵盖压缩轻量化、通用光学表征与跨模态定位，显示基础模型正从规模扩张转向效率与泛化并重。同时，全色锐化、超分辨率与SAR层析等任务持续引入KAN、扩散模型与物理建模，强调细节保持与可解释性。农业多模态竞赛方案则体现集成学习在细粒度识别中的实用价值。整体趋势是模型轻量化、物理先验融合与多任务适配并行推进。
-
-## ✨ 今日亮点
-
-- 基础模型研究聚焦压缩剪枝与通用光学表征，兼顾效率与跨任务泛化。
-- 超分与全色锐化引入扩散模型、KAN与细节先验，提升重建保真度。
-- SAR层析与农业识别分别以物理建模和集成学习应对复杂场景。
-
-## 🗂 今日文章列表
-
-| 标题 | 作者 | 单位 | 一句话概括 | Issue |
-|---|---|---|---|---|
-| [20261217] Faster, lighter, better: compressed earth observation foundation models | Ai Mengting, Alice L. Fan, He Xinrui, He Xinyu, Chen Sirui, Han Yikun, Zarekarizi Maggie, Weldemariam Kommy, Tong Hanghang, He Jingrui | University of Illinois Urbana-Champaign | 提出压缩地球观测基础模型方法，通过结构化剪枝实现更快更轻的模型并关注校准性能。 | [#1979](https://github.com/thinson/RS-PaperClaw/issues/1979) |
-| [20261217] SC-KAN: Selective Conditional Injection for Pansharpening with Kolmogorov-Arnold Networks | Shen Yuxiang, Li Xueheng, He Xuanhua, Wang Yu, Wang Yingying, Xie Chengjun, Zhang Jie | Hefei Institutes of Physical Science, Chinese Academy of Sciences；University of Science and Technology of China；The Hong Kong University of Science and Technology；Huaqiao University | 提出SC-KAN框架，利用Kolmogorov-Arnold网络与选择性条件注入实现多光谱全色锐化。 | [#1980](https://github.com/thinson/RS-PaperClaw/issues/1980) |
-| [20261217] Towards a Universal Optical Foundation Model for Earth Observation | Li Xuyang, Hong Danfeng, Li Chenyu, Chanussot Jocelyn | the Aerospace Information Research Institute, Chinese Academy of Sciences, Beijing, China；School of Electronic, Electrical and Communication Engineering, University of Chinese Academy of Sciences, Beijing, China；School of Automation, Southeast University, Nanjing, China；Univ | 构建面向地球观测的通用光学基础模型，采用光谱无关分词器与多尺度块嵌入。 | [#1981](https://github.com/thinson/RS-PaperClaw/issues/1981) |
-| [20261217] Street to Earth: Image Geo-localization with Earth Embedding Fields | Zeng Zichao, Liu Junyuan, Wang Xinglei, Cheng Yitai, Klemmer Konstantin, Cheng Tao, Haworth James, Boehm Jan | center and neighboring Earth embeddings with；University College London, London, United Kingdom | 利用地球嵌入场将街景图像与卫星观测关联，实现跨视角图像地理定位。 | [#1982](https://github.com/thinson/RS-PaperClaw/issues/1982) |
-| [20261217] A physically motivated layered-interface model for mapping alpine snowpack stratigraphy using SAR tomography | Mantuano Luca, Grassi Pietro, Petrushevsky Naomi, Manzoni Marco, Lodigiani Martina, Perret Paolo, Troilo Fabrizio, Pietro Di Sopra, Rustioni Sofia, Silvestri Lorenzo, Pasian Marco, Tebaldini Stefano | Radar Imaging and Digital Earth (RIDE) Laboratory, Department of Electronics, Information and Bioengineering, Politecnico di Milano；University of Pavia, Dept. of Electrical, Computer Science and Biomedical Engineering；University of Pavia, Dept. of Earth and Environmental Sciences | 提出物理驱动的层状界面模型，结合SAR层析与稀疏反演绘制高山积雪地层结构。 | [#1983](https://github.com/thinson/RS-PaperClaw/issues/1983) |
-| [20261217] IIT Patna at "ICPR 2026 Competition on Beyond Visible Spectrum: AI for Agriculture 2026" | Mohanta Soumyajyoti, Shashwat Sasmit, Kasyap Shresth, Bansal Ayush, Tejas Tanmay Singh, Abhay V. Hegde, Akram Saba, Priya Kumari, Utsav Kumar Nareti, Das Bibek, Adak Chandranath | Dept. of CSE, Indian Institute of Technology Patna, India-801106 | IIT Patna团队在ICPR 2026农业竞赛中采用集成学习与多模态遥感进行作物病害识别。 | [#1984](https://github.com/thinson/RS-PaperClaw/issues/1984) |
-| [20261217] Latent Diffusion with a Detail Prior for Continuous Remote Sensing Super-Resolution | Liu Yunan, Hu Yueming, Wu Man, Li Chen, Yang Hao, Wang Lu | Hainan University, Haikou, China；Hainan Provincial Engineering Research Center for Spatial Data Application, Qionghai, China | 提出带细节先验的潜在扩散模型，结合神经算子实现连续遥感图像超分辨率重建。 | [#1985](https://github.com/thinson/RS-PaperClaw/issues/1985) |
-
-## 🔎 观察
-
-- 基础模型压缩与通用化同步推进，表明遥感大模型正从追求参数规模转向部署效率与跨传感器适配。
-- 物理建模与生成式方法在超分和SAR层析中并行发展，反映遥感任务对可解释性与细节保真的双重需求。
-
----
-
-Powered by OpenClaw🦞
-
-<!-- rs-pipeline: {"date": "20261217", "source": "api", "checked_at": "2026-12-18T04:34:13+00:00", "source_complete": true, "candidate_count": 15, "paper_count": 7} -->
 
 ---
