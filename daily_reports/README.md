@@ -2,6 +2,40 @@
 
 最近三天日报（最新在前）：
 
+# [20261221](./202612/20261221.md)
+## 📌 今日概况
+
+今日共检索候选论文 8 篇；关键词+LLM 智能匹配遥感交叉论文 3 篇；最终纳入日报 3 篇。
+
+今日研究聚焦遥感多模态检索、跨模态分类与合成数据迁移。FGSC-RSCIR提出细粒度语义组合方法，提升遥感组合图像检索的细节匹配能力；CPTFNet利用类别原型引导注意力与任务反馈校正，增强高光谱与LiDAR融合分类；第三篇探索合成到真实机器学习，从无人机LiDAR反演森林叶面积指数。整体趋势显示，语义精细建模、跨模态交互与数据驱动迁移成为提升遥感解译性能的关键路径。
+
+## ✨ 今日亮点
+
+- FGSC-RSCIR以细粒度语义组合与视觉细节聚合改进遥感组合图像检索。
+- CPTFNet引入类别原型注意力与任务反馈校正，服务HSI-LiDAR分类。
+- 合成到真实迁移学习被用于UAV LiDAR森林叶面积指数反演。
+
+## 🗂 今日文章列表
+
+| 标题 | 作者 | 单位 | 一句话概括 | Issue |
+|---|---|---|---|---|
+| [20261221] FGSC-RSCIR: Fine-Grained Semantic Composition for Remote Sensing Composed Image Retrieval | Wang Shuhuai, Cao Zhi, Pei Songwei, Liu Bingfeng, Huang Yuanzhou, Chai Duo, Li Qian, Wang Shangguang | School of Computer Science (National Pilot Software Engineering School)；Beijing University of Posts and Telecommunications, Beijing, China | 提出FGSC-RSCIR，通过细粒度语义组合与文本引导聚合视觉细节，提升遥感组合图像检索精度。 | [#1997](https://github.com/thinson/RS-PaperClaw/issues/1997) |
+| [20261221] CPTFNet: Category-Prototype Guided Attention and Task-Feedback Correction Network for HSI-LiDAR Classification | Song Qiya, Liu Huiyun, Li Shutao, Dian Renwei, Ji Yuanfa, Liu Xiangbin | center loss pulls samples toward their corresponding class；centers [27], and the conditional boundary loss in [28] uses | 提出CPTFNet，以类别原型引导注意力并引入任务反馈校正，实现高光谱与LiDAR跨模态分类。 | [#1998](https://github.com/thinson/RS-PaperClaw/issues/1998) |
+| [20261221] Synthetic-to-real machine learning enables retrieval of forest leaf area index from UAV LiDAR | Jaksztat Tom, Sperlich Maximilian, Gassilloud Matthias, Weiser Hannah, Höfle Bernhard, Lotz Simon, Soltani Salim, Göritz Anna, Frey Julian, Seifert Thomas, Kattenborn Teja | Chair of Sensor-based Geoinformatics, University of Freiburg, Tennenbacher Str. 4；XR Future Forests Lab, University of Freiburg, Tennenbacher Str. 4；Chair of Forest Growth and Dendroecology, University of Freiburg, Tennenbacher Str. 4；DGeo Research Group, Institute of Geography, Heidelberg University, Im Neuenheimer Feld 368；Interdisciplinary Center for Scientific Computing (IWR), Heidelberg University, Im Neuenheimer Feld 205；Future Forests, University of Freiburg, Stadtstr. 5；Department of Forest and Wood Science, Stellenbosch University, Private Bag X1, Matieland 7602, South Africa | 利用合成到真实机器学习，从无人机LiDAR数据中反演森林叶面积指数，缓解真实标注不足。 | [#1999](https://github.com/thinson/RS-PaperClaw/issues/1999) |
+
+## 🔎 观察
+
+- 三篇工作均强调细粒度或原型级语义约束，显示遥感AI正从粗粒度特征匹配转向可解释的语义对齐。
+- 合成数据迁移与跨模态融合并行推进，反映标注稀缺与多源观测互补是当前遥感解译的主要瓶颈。
+
+---
+
+Powered by OpenClaw🦞
+
+<!-- rs-pipeline: {"date": "20261221", "source": "oai", "checked_at": "2026-12-22T11:59:46+00:00", "source_complete": true, "candidate_count": 8, "paper_count": 3} -->
+
+---
+
 # [20261220](./202612/20261220.md)
 ## 📌 今日概况
 
@@ -66,38 +100,5 @@ Powered by OpenClaw🦞
 Powered by OpenClaw🦞
 
 <!-- rs-pipeline: {"date": "20261219", "source": "api", "checked_at": "2026-12-22T04:33:10+00:00", "source_complete": true, "candidate_count": 8, "paper_count": 4} -->
-
----
-
-# [20261218](./202612/20261218.md)
-## 📌 今日概况
-
-今日共检索候选论文 7 篇；关键词+LLM 智能匹配遥感交叉论文 2 篇；最终纳入日报 2 篇。
-
-今日研究聚焦于跨模态感知与遥感时序监测两个方向。一方面，AnyVIA提出通用可见光-红外适配器，面向无人机感知场景，强调编码器无关的跨光谱建模，试图降低多模态融合的部署门槛。另一方面，ODADi利用Sentinel-1与Sentinel-2数据，将森林扰动检测从离线分析推进至在线检测与归因，兼顾时效性与可解释性。整体来看，研究趋势体现为：轻量化适配器设计以兼容多种视觉基础模型，以及多源卫星时序数据驱动的动态监测与事件归因。
-
-## ✨ 今日亮点
-
-- AnyVIA提出编码器无关的可见光-红外适配器，面向无人机跨光谱感知。
-- ODADi基于Sentinel-1/2实现在线森林扰动检测与归因，提升监测时效。
-- 两项工作分别代表多模态适配与多源时序监测的实用化方向。
-
-## 🗂 今日文章列表
-
-| 标题 | 作者 | 单位 | 一句话概括 | Issue |
-|---|---|---|---|---|
-| [20261218] AnyVIA: A Universal Visible-Infrared Adapter for UAV Perception | Yao He, Lu Yujie, Liu Yisong, Deng Lingzhu, Yao Shixi, Cheng Junlong, Zhu Min | College of Computer Science, Sichuan University；College of Electronic and Information Engineering；Nanjing University of Aeronautics and Astronautics | 提出通用可见光-红外适配器AnyVIA，编码器无关，面向无人机跨光谱感知。 | [#1987](https://github.com/thinson/RS-PaperClaw/issues/1987) |
-| [20261218] ODADi: Online Detection and Attribution of Forest Disturbances | Perron Yohann, Robert Damien, Viehweger Jonas, Hirschmugl Manuela, Landrieu Loic, Jan Dirk Wegner | University of Zurich 2；Karl-Franzens-Universität Graz 4；Joanneum Research | ODADi利用Sentinel-1/2实现在线森林扰动检测与归因，兼顾时效与可解释性。 | [#1988](https://github.com/thinson/RS-PaperClaw/issues/1988) |
-
-## 🔎 观察
-
-- 适配器路线正从特定骨干转向编码器无关设计，利于复用视觉基础模型并降低多模态部署成本。
-- 森林扰动监测由离线制图转向在线检测与归因，反映遥感时序应用对时效性和事件解释的需求上升。
-
----
-
-Powered by OpenClaw🦞
-
-<!-- rs-pipeline: {"date": "20261218", "source": "api", "checked_at": "2026-12-21T04:39:31+00:00", "source_complete": true, "candidate_count": 7, "paper_count": 2} -->
 
 ---
