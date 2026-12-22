@@ -2,6 +2,41 @@
 
 最近三天日报（最新在前）：
 
+# [20261219](./202612/20261219.md)
+## 📌 今日概况
+
+今日共检索候选论文 8 篇；关键词+LLM 智能匹配遥感交叉论文 4 篇；最终纳入日报 4 篇。
+
+今日研究聚焦遥感基础模型与高效适配。量子机器学习综述系统梳理其在遥感中的组件定位与证据边界；地理空间基础模型提出轻量图像引导分割头，强调像素信息对令牌解码的补充；变化检测工作以目标特定时序表示与仅训练期边界监督提升精度；无人机指代视频分割则发布基准并提出表示中心适配方法。整体趋势是面向实际部署的轻量化、任务特定化与证据导向评估。
+
+## ✨ 今日亮点
+
+- 量子机器学习遥感综述强调组件定位与证据边界，而非宣称优势。
+- 地理空间基础模型分割头以图像引导弥补令牌解码的空间信息不足。
+- 无人机指代视频分割发布新基准，并采用参数高效适配策略。
+
+## 🗂 今日文章列表
+
+| 标题 | 作者 | 单位 | 一句话概括 | Issue |
+|---|---|---|---|---|
+| [20261219] A Critical Review of Quantum Machine Learning for Remote Sensing: Where Quantum Components Fit and What the Evidence Shows | Md Aminur Hossain, Rajeev Ranjan Dwivedi, Vinod K. Kurmi, Sanjay K. Singh, Banerjee Biplab | Biplab Banerjeec；aSpace Applications Centre, Indian Space Research Organisation, Ahmedabad, India；bDepartment of Data Science and Engineering, Indian Institute of Science Education and Research Bhopal, Bhopal, India | 系统评述量子机器学习在遥感中的组件位置与证据强度，强调混合模型与可验证优势。 | [#1990](https://github.com/thinson/RS-PaperClaw/issues/1990) |
+| [20261219] What from Tokens, Where from Pixels: A Lightweight Image-Guided Segmentation Head for Geospatial Foundation Models | Guarino Giuseppe, Cássio F. Dantas, Interdonato Roberto, Gaetano Raffaele, Ciotola Matteo, Ienco Dino | Inria, EVERGREEN, Univ. of Montpellier, Montpellier, France；INRAE, UMR TETIS, Univ. of Montpellier, Montpellier, France | 提出轻量图像引导分割头，用像素信息增强地理空间基础模型的令牌解码分割。 | [#1991](https://github.com/thinson/RS-PaperClaw/issues/1991) |
+| [20261219] ORBIT-Mamba: Objective-Specific Temporal Representations and Training-Only Boundary Supervision for Remote Sensing Change Detection | Perera Dineth, Firdous Thaariq, Samarakoon Oshadha, Godaliyadda Roshan, Herath Vijitha, Ekanayake Parakrama | Department of Electrical and Electronic Engineering, University of Peradeniya, Peradeniya, Sri Lanka ( | ORBIT-Mamba以目标特定时序表示和仅训练期边界监督提升遥感变化检测。 | [#1992](https://github.com/thinson/RS-PaperClaw/issues/1992) |
+| [20261219] UAV-RVOS: A Benchmark and Representation-Centric Adaptation for Online Aerial Referring Video Object Segmentation | Ye Kai, Meng Guangyue, Lin Jianghang, Ji Jiayi, Dai Pingyang, Cao Liujuan | the Key Laboratory of Multimedia Trusted Perception and Efficient Computing, Ministry of Education of China, Xiamen University, Xiamen, China；the National University of Singapore, Singapore (；School of Informatics, Xiamen University, Xiamen, China ( | 发布UAV-RVOS基准，并提出表示中心的参数高效适配用于在线航拍指代视频分割。 | [#1993](https://github.com/thinson/RS-PaperClaw/issues/1993) |
+
+## 🔎 观察
+
+- 综述类工作开始强调证据边界，反映遥感量子机器学习从概念热度转向可验证评估。
+- 基础模型适配趋向轻量解码与参数高效，任务特定监督设计仍是精度提升关键。
+
+---
+
+Powered by OpenClaw🦞
+
+<!-- rs-pipeline: {"date": "20261219", "source": "api", "checked_at": "2026-12-22T04:33:10+00:00", "source_complete": true, "candidate_count": 8, "paper_count": 4} -->
+
+---
+
 # [20261218](./202612/20261218.md)
 ## 📌 今日概况
 
@@ -70,41 +105,5 @@ Powered by OpenClaw🦞
 Powered by OpenClaw🦞
 
 <!-- rs-pipeline: {"date": "20261217", "source": "api", "checked_at": "2026-12-18T04:34:13+00:00", "source_complete": true, "candidate_count": 15, "paper_count": 7} -->
-
----
-
-# [20261216](./202612/20261216.md)
-## 📌 今日概况
-
-今日共检索候选论文 13 篇；关键词+LLM 智能匹配遥感交叉论文 5 篇；最终纳入日报 5 篇。
-
-今日研究覆盖地图生成、高光谱恢复、时空表征、星上联邦学习与SAR对抗攻击五个方向。趋势上，多层级一致性与频域-图结构联合建模受到关注，扩散模型与稀疏先验结合用于高光谱恢复；地球观测表征学习强调结构化时空嵌入；星上资源约束下的联邦学习聚焦压缩传输与存储；SAR物理对抗攻击则通过三维相干散射与闭环优化提升攻击真实性。整体呈现模型结构化、物理约束增强与星上部署导向的特点。
-
-## ✨ 今日亮点
-
-- 多层级地图翻译引入层级感知融合，强调跨尺度一致性。
-- 高光谱恢复联合频域扩散与自适应图组稀疏，兼顾频域与结构先验。
-- SAR物理对抗攻击采用增量三维相干散射与闭环优化，提升物理可实现性。
-
-## 🗂 今日文章列表
-
-| 标题 | 作者 | 单位 | 一句话概括 | Issue |
-|---|---|---|---|---|
-| [20261216] Level-Aware Consistent Multilevel Map Translation From Satellite Imagery | Fu Ying, Fang Zheng, Chen Linwei, Song Tao, Lin Defu | School of information and electronics, Beijing Institute of Technology, Beijing, China ( | 提出层级感知的多层级地图翻译方法，从卫星影像生成一致的多尺度地图。 | [#1973](https://github.com/thinson/RS-PaperClaw/issues/1973) |
-| [20261216] Hyperspectral Image Restoration with Co-Regularization of Frequency-Specialized Diffusion and Adaptive Graph Group Sparsity | Cai Yifan, Hu Ting, Li Zhe, Feng Jinchao, Zhao Xiaobin, Zhou Nanrun, Tao Ran | University of Science and Technology Beijing, Beijing, China (；School of Electronic and Electrical Engineering, Shanghai University of Engineering Science, Shanghai, China (；Beijing Institute of Technology, Zhuhai, Guangdong, China ( | 联合频域特化扩散与自适应图组稀疏，实现高光谱图像恢复与子空间分解。 | [#1974](https://github.com/thinson/RS-PaperClaw/issues/1974) |
-| [20261216] RingMo-Embedding: Structured Spatiotemporal Representation Learning for Earth Observation | Jiang Di, Ge Chang, Lu Wanxuan, Tan Yang, Hou Yingyan, Yu Hongfeng, Hong Wen, Sun Xian | 原文作者栏未列出单位 | RingMo-Embedding构建结构化时空表征学习框架，用于地球观测嵌入。 | [#1975](https://github.com/thinson/RS-PaperClaw/issues/1975) |
-| [20261216] Resource-Aware Satellite Federated Learning with Compressed Feature Delivery and Storage | Wang Haoyu, Zhu Yan, Guo Xinfei, Wang Ting | Software Engineering Institute, East China Normal University, Shanghai 200062, China；Global College, Shanghai Jiao Tong University, Shanghai 200240, China | 面向星上资源约束的联邦学习，采用压缩特征传输与存储应对间歇通信。 | [#1976](https://github.com/thinson/RS-PaperClaw/issues/1976) |
-| [20261216] Closed-Loop Physical Adversarial Attacks Against SAR Target Recognition via Incremental 3-D Coherent Scattering | Wang Shuo, Tian Dayong, Li Xiaoyang | School of Electronics and Information, Northwestern Polytechnical University, Xi'an, China ( | 利用增量三维相干散射与闭环优化，对SAR目标识别实施物理对抗攻击。 | [#1977](https://github.com/thinson/RS-PaperClaw/issues/1977) |
-
-## 🔎 观察
-
-- 多篇工作将物理先验与深度模型结合，显示遥感AI正从纯数据驱动转向物理约束增强。
-- 星上部署与资源约束成为新焦点，联邦学习与压缩传输设计更贴近实际卫星场景。
-
----
-
-Powered by OpenClaw🦞
-
-<!-- rs-pipeline: {"date": "20261216", "source": "api", "checked_at": "2026-12-17T04:57:14+00:00", "source_complete": true, "candidate_count": 13, "paper_count": 5} -->
 
 ---
