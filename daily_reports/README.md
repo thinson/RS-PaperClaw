@@ -2,6 +2,44 @@
 
 最近三天日报（最新在前）：
 
+# [20261222](./202612/20261222.md)
+## 📌 今日概况
+
+今日共检索候选论文 11 篇；关键词+LLM 智能匹配遥感交叉论文 7 篇；最终纳入日报 7 篇。
+
+今日研究聚焦遥感与视觉基础模型融合：跨视角观测聚合与城市建模基准、UAV到地图前馈定位、地理先验偏差因果干预、多MLLM模型合并评测、零调优开放词汇变化检测、任意分辨率语义变化识别及可控卫星数据合成。趋势显示，基准构建与模型合并成为评估多模态地球观测能力的关键，同时因果分析与几何约束被用于提升定位与变化检测的鲁棒性，合成数据则支撑城市语义三维重建。
+
+## ✨ 今日亮点
+
+- 跨视角观测聚合基准与UAV前馈定位推动几何对齐与城市建模。
+- 因果干预揭示地理先验偏差，模型合并评测多MLLM地球观测能力。
+- 零调优开放词汇变化检测与任意分辨率语义变化识别提升泛化性。
+
+## 🗂 今日文章列表
+
+| 标题 | 作者 | 单位 | 一句话概括 | Issue |
+|---|---|---|---|---|
+| [20261222] What Lies Beyond Cross-View Correspondence? A Benchmark for Satellite-Ground Observation Aggregation and Urban Modeling | Xia Panwang, Wu Qiong, Huang Pufeng, Zhu Changjun, Liu Yi, Xiong Mingtao, Zheng Zhi, Zhang Yongjun, Wan Yi | Wuhan University；The Hong Kong Polytechnic University | 提出卫星-地面观测聚合基准，评估跨视角对应与城市建模能力。 | [#2001](https://github.com/thinson/RS-PaperClaw/issues/2001) |
+| [20261222] R2Loc: Raster-and-Ray Geometry for Feed-Forward UAV-to-Map Localization | Ye Yibin, Teng Xichao, Chen Shuo, Song Xiaokai, Yu Qifeng, Li Zhang | 原文作者栏未列出单位 | 利用栅格与射线几何实现UAV到地图的前馈视觉定位。 | [#2002](https://github.com/thinson/RS-PaperClaw/issues/2002) |
+| [20261222] When Geographic Priors Become Bias: Causal Steering in Remote-Sensing VLMs | Kazoom Roie, Leifman George, Beryozkin Genady | Google Research | 通过因果引导与激活修补缓解遥感视觉语言模型的地理偏差。 | [#2003](https://github.com/thinson/RS-PaperClaw/issues/2003) |
+| [20261222] Can We Merge Multiple MLLMs for Comprehensive Earth Observation? A Benchmark of Model Merging in Remote Sensing | Li Qingyu, Mou Lichao | School of Science and Engineering, The Chinese University of Hong Kong (Shenzhen), Shenzhen, China (；Data Science in Earth Observation, Technische Universität München (TUM), Munich, Germany ( | 基准评测多模态大模型合并用于综合地球观测的效果。 | [#2004](https://github.com/thinson/RS-PaperClaw/issues/2004) |
+| [20261222] TRACE: Adaptive Multi-Track Verification for Zero-Tuning Open-Vocabulary Remote Sensing Change Detection | Yang Zongyu, Li Haitao, Yan Li, Yang Yi, Kong Haozhu, Gu Haiyan | Chinese Academy of Surveying and Mapping；School of Geodesy and Geomatics, Wuhan University | 自适应多轨验证实现零调优开放词汇遥感变化检测。 | [#2005](https://github.com/thinson/RS-PaperClaw/issues/2005) |
+| [20261222] Identifying Semantic Changes Across Arbitrary Resolutions | Luo Yuan, Li Shutao, Sun Bin, Duan Puhong | School of Artificial Intelligence and Robotics；Hunan University, Changsha, China | 面向任意分辨率双时相影像的语义变化识别与融合方法。 | [#2006](https://github.com/thinson/RS-PaperClaw/issues/2006) |
+| [20261222] SynUrbanSAT: Controllable Satellite Data Synthesis for Urban Semantic 3D Reconstruction | Jiang Jun, Ma Yixuan, Zhang Weizhou, Liu Jiahui, Chang Chirui, Ye Fengyang, Yang Donglin, Qi Xiaojuan, Wang Xuguang | University of Hong Kong | 基于扩散模型可控合成卫星数据，支撑城市语义三维重建。 | [#2007](https://github.com/thinson/RS-PaperClaw/issues/2007) |
+
+## 🔎 观察
+
+- 基准与评测类工作增多，反映遥感多模态模型从单任务走向系统能力评估。
+- 因果分析与几何约束被用于定位和变化检测，强调可解释性与鲁棒性。
+
+---
+
+Powered by OpenClaw🦞
+
+<!-- rs-pipeline: {"date": "20261222", "source": "api", "checked_at": "2026-12-23T04:50:38+00:00", "source_complete": true, "candidate_count": 11, "paper_count": 7} -->
+
+---
+
 # [20261221](./202612/20261221.md)
 ## 📌 今日概况
 
@@ -65,40 +103,5 @@ Powered by OpenClaw🦞
 Powered by OpenClaw🦞
 
 <!-- rs-pipeline: {"date": "20261220", "source": "api", "checked_at": "2026-12-22T04:38:05+00:00", "source_complete": true, "candidate_count": 3, "paper_count": 1} -->
-
----
-
-# [20261219](./202612/20261219.md)
-## 📌 今日概况
-
-今日共检索候选论文 8 篇；关键词+LLM 智能匹配遥感交叉论文 4 篇；最终纳入日报 4 篇。
-
-今日研究聚焦遥感基础模型与高效适配。量子机器学习综述系统梳理其在遥感中的组件定位与证据边界；地理空间基础模型提出轻量图像引导分割头，强调像素信息对令牌解码的补充；变化检测工作以目标特定时序表示与仅训练期边界监督提升精度；无人机指代视频分割则发布基准并提出表示中心适配方法。整体趋势是面向实际部署的轻量化、任务特定化与证据导向评估。
-
-## ✨ 今日亮点
-
-- 量子机器学习遥感综述强调组件定位与证据边界，而非宣称优势。
-- 地理空间基础模型分割头以图像引导弥补令牌解码的空间信息不足。
-- 无人机指代视频分割发布新基准，并采用参数高效适配策略。
-
-## 🗂 今日文章列表
-
-| 标题 | 作者 | 单位 | 一句话概括 | Issue |
-|---|---|---|---|---|
-| [20261219] A Critical Review of Quantum Machine Learning for Remote Sensing: Where Quantum Components Fit and What the Evidence Shows | Md Aminur Hossain, Rajeev Ranjan Dwivedi, Vinod K. Kurmi, Sanjay K. Singh, Banerjee Biplab | Biplab Banerjeec；aSpace Applications Centre, Indian Space Research Organisation, Ahmedabad, India；bDepartment of Data Science and Engineering, Indian Institute of Science Education and Research Bhopal, Bhopal, India | 系统评述量子机器学习在遥感中的组件位置与证据强度，强调混合模型与可验证优势。 | [#1990](https://github.com/thinson/RS-PaperClaw/issues/1990) |
-| [20261219] What from Tokens, Where from Pixels: A Lightweight Image-Guided Segmentation Head for Geospatial Foundation Models | Guarino Giuseppe, Cássio F. Dantas, Interdonato Roberto, Gaetano Raffaele, Ciotola Matteo, Ienco Dino | Inria, EVERGREEN, Univ. of Montpellier, Montpellier, France；INRAE, UMR TETIS, Univ. of Montpellier, Montpellier, France | 提出轻量图像引导分割头，用像素信息增强地理空间基础模型的令牌解码分割。 | [#1991](https://github.com/thinson/RS-PaperClaw/issues/1991) |
-| [20261219] ORBIT-Mamba: Objective-Specific Temporal Representations and Training-Only Boundary Supervision for Remote Sensing Change Detection | Perera Dineth, Firdous Thaariq, Samarakoon Oshadha, Godaliyadda Roshan, Herath Vijitha, Ekanayake Parakrama | Department of Electrical and Electronic Engineering, University of Peradeniya, Peradeniya, Sri Lanka ( | ORBIT-Mamba以目标特定时序表示和仅训练期边界监督提升遥感变化检测。 | [#1992](https://github.com/thinson/RS-PaperClaw/issues/1992) |
-| [20261219] UAV-RVOS: A Benchmark and Representation-Centric Adaptation for Online Aerial Referring Video Object Segmentation | Ye Kai, Meng Guangyue, Lin Jianghang, Ji Jiayi, Dai Pingyang, Cao Liujuan | the Key Laboratory of Multimedia Trusted Perception and Efficient Computing, Ministry of Education of China, Xiamen University, Xiamen, China；the National University of Singapore, Singapore (；School of Informatics, Xiamen University, Xiamen, China ( | 发布UAV-RVOS基准，并提出表示中心的参数高效适配用于在线航拍指代视频分割。 | [#1993](https://github.com/thinson/RS-PaperClaw/issues/1993) |
-
-## 🔎 观察
-
-- 综述类工作开始强调证据边界，反映遥感量子机器学习从概念热度转向可验证评估。
-- 基础模型适配趋向轻量解码与参数高效，任务特定监督设计仍是精度提升关键。
-
----
-
-Powered by OpenClaw🦞
-
-<!-- rs-pipeline: {"date": "20261219", "source": "api", "checked_at": "2026-12-22T04:33:10+00:00", "source_complete": true, "candidate_count": 8, "paper_count": 4} -->
 
 ---
