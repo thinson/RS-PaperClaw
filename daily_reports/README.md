@@ -2,6 +2,42 @@
 
 最近三天日报（最新在前）：
 
+# [20261223](./202612/20261223.md)
+## 📌 今日概况
+
+今日共检索候选论文 8 篇；关键词+LLM 智能匹配遥感交叉论文 5 篇；最终纳入日报 5 篇。
+
+今日研究聚焦遥感智能解译的鲁棒性与泛化能力：GEOID-Land构建泛欧季节鲁棒土地覆盖基准，DCSTD以退化条件蒸馏提升去雾性能，UAV-MapVQA评估基础模型跨无人机影像与矢量地图的定位问答，SPAR-GS利用语义先验优化卫星高斯泼溅重建，STS-CD通过时空语义因果去混淆增强无人机跟踪。整体呈现从单一任务精度向跨域、跨模态与因果建模演进的趋势。
+
+## ✨ 今日亮点
+
+- GEOID-Land提供泛欧季节鲁棒土地覆盖数据集与基准，推动跨季节泛化评估。
+- DCSTD提出退化条件尺度过渡蒸馏，面向遥感图像去雾的教师学生框架。
+- UAV-MapVQA构建无人机影像与矢量地图的实例到实体定位问答评测。
+
+## 🗂 今日文章列表
+
+| 标题 | 作者 | 单位 | 一句话概括 | Issue |
+|---|---|---|---|---|
+| [20261223] GEOID-Land: a Pan-European Dataset and Benchmark for Season-Robust Land Cover Mapping | Barco Luca, Galatola Marco, Bragagnolo Andrea, Chiriaco Gaetano, Arnaudo Edoardo, Garza Paolo | Machine Intelligence and Data Science group (MINDS) of Department of Control and Computer Engineering (DAUIN), Politecnico di Torino, Corso Duca degli Abruzzi 24 | 发布泛欧GEOID-Land数据集与基准，面向季节鲁棒土地覆盖制图，基于Sentinel-2与语义分割。 | [#2009](https://github.com/thinson/RS-PaperClaw/issues/2009) |
+| [20261223] DCSTD: Degradation-Conditioned Scale-Transition Distillation for Remote Sensing Image Dehazing | Wang Zitong, Li Jiahui, Li Xiulai, Wang Chengchao | Hainan University, Haikou 570228, China；Hainan Vocational University of Science and Technology, Haikou 571126, China | 提出DCSTD退化条件尺度过渡蒸馏方法，以教师学生框架提升遥感图像去雾性能。 | [#2010](https://github.com/thinson/RS-PaperClaw/issues/2010) |
+| [20261223] UAV-MapVQA: Evaluating Foundation Models on Instance-to-Entity Grounding Question Answering across UAV Imagery and Vector Maps | Deng Zhiyun, Xing Shuo, Case Austin, Su Sichang, Liu Zeping, Cao Qian, Pang Yutian, Clarke John-Paul, Tu Zhengzhong, Mai Gengchen, Sentis Luis | University of Texas at Austin；Texas A\&M University；University of Georgia | 构建UAV-MapVQA基准，评估基础模型在无人机影像与矢量地图间的实例到实体定位问答。 | [#2011](https://github.com/thinson/RS-PaperClaw/issues/2011) |
+| [20261223] SPAR-GS: Semantic Prior-Guided Representation Allocation for Satellite Gaussian Splatting | Chakraborty Devjyoti, Rakandhiya D. Rachmanto, Sukma Zaki, In Kee Kim, Suchendra M. Bhandarkar, Ramaswamy Lakshmish, Deepak R. Mishra, Nancy K. O’Hare | School of Computing；Department of Geography 2；University of Georgia | 提出SPAR-GS语义先验引导表示分配，用于稀疏多时相卫星影像的高斯泼溅重建与DSM。 | [#2012](https://github.com/thinson/RS-PaperClaw/issues/2012) |
+| [20261223] STS-CD: Spatio-Temporal Semantic Causal Deconfounding for UAV Tracking | Yao Rui, Fan Qiuli, Zhu Hancheng, Sun Kunyang, Li Xixi, Zhao Jiaqi, Zhou Yong | School of Computer Science and Technology / School of Artificial Intelligence, China University of Mining and Technology；Mine Digitization Engineering Research Center of the Ministry of Education, Xuzhou 221116, China；Jiangsu Provincial Industrial Technology Engineering Center for Intelligent Sensing and Emergency IoT in | 提出STS-CD时空语义因果去混淆方法，用于无人机跟踪中的身份保持与语义校准。 | [#2013](https://github.com/thinson/RS-PaperClaw/issues/2013) |
+
+## 🔎 观察
+
+- 今日工作多强调鲁棒性与泛化：季节变化、退化条件、跨模态地图与稀疏多时相成为共同挑战。
+- 因果去混淆与语义先验被引入跟踪和重建，显示遥感AI正从数据驱动转向结构化先验约束。
+
+---
+
+Powered by OpenClaw🦞
+
+<!-- rs-pipeline: {"date": "20261223", "source": "api", "checked_at": "2026-12-24T04:47:22+00:00", "source_complete": true, "candidate_count": 8, "paper_count": 5} -->
+
+---
+
 # [20261222](./202612/20261222.md)
 ## 📌 今日概况
 
@@ -71,37 +107,5 @@ Powered by OpenClaw🦞
 Powered by OpenClaw🦞
 
 <!-- rs-pipeline: {"date": "20261221", "source": "oai", "checked_at": "2026-12-22T11:59:46+00:00", "source_complete": true, "candidate_count": 8, "paper_count": 3} -->
-
----
-
-# [20261220](./202612/20261220.md)
-## 📌 今日概况
-
-今日共检索候选论文 3 篇；关键词+LLM 智能匹配遥感交叉论文 1 篇；最终纳入日报 1 篇。
-
-今日候选仅一篇，聚焦低轨卫星网络中的地球观测数据传输。研究提出FreeRide机制，利用残余低轨服务实现“托管—排空”式数据运输，并结合地理转发优化传输路径。整体看，该方向关注在受限星间资源下提升遥感数据回传效率，属于网络传输层与遥感数据分发的交叉探索，尚缺多篇对照验证。
-
-## ✨ 今日亮点
-
-- 提出FreeRide机制，利用残余低轨服务承载地球观测数据运输。
-- 采用托管—排空与地理转发结合，优化受限星间资源下的数据回传。
-- 候选仅一篇，属网络传输与遥感数据分发交叉方向。
-
-## 🗂 今日文章列表
-
-| 标题 | 作者 | 单位 | 一句话概括 | Issue |
-|---|---|---|---|---|
-| [20261220] FreeRide: Custody-and-Drain Earth Observation Data Transport over Residual Low Earth Orbit Services | Wu Bo, Zhou Pengfei | University of Pittsburgh | 提出FreeRide，利用残余低轨服务以托管—排空和地理转发运输地球观测数据。 | [#1995](https://github.com/thinson/RS-PaperClaw/issues/1995) |
-
-## 🔎 观察
-
-- 单篇候选难以判断趋势，但残余服务复用思路值得关注其资源调度与可靠性。
-- 该工作偏网络传输层，后续需与遥感数据时效性和完整性指标对照评估。
-
----
-
-Powered by OpenClaw🦞
-
-<!-- rs-pipeline: {"date": "20261220", "source": "api", "checked_at": "2026-12-22T04:38:05+00:00", "source_complete": true, "candidate_count": 3, "paper_count": 1} -->
 
 ---
