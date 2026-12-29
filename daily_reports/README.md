@@ -2,6 +2,41 @@
 
 最近三天日报（最新在前）：
 
+# [20261226](./202612/20261226.md)
+## 📌 今日概况
+
+今日共检索候选论文 7 篇；关键词+LLM 智能匹配遥感交叉论文 4 篇；最终纳入日报 4 篇。
+
+今日研究聚焦于遥感数据生成与预测建模。一方面，利用地面激光雷达自动重建虚拟森林，服务于辐射传输模拟与合成数据生成；另一方面，提出月球神经高程模型，结合推扫式成像与严格传感器模型实现三维重建。此外，两篇工作围绕NDVI长期预测展开，分别采用时空Transformer与双尺度时序Transformer，强调自监督学习与季节动态建模，体现遥感时序预测向精细化、多尺度方向发展。
+
+## ✨ 今日亮点
+
+- 地面激光雷达自动重建虚拟森林，支撑辐射传输模拟与合成数据生成。
+- 月球神经高程模型融合推扫成像与严格传感器模型，实现月面三维重建。
+- 两篇NDVI预测工作分别采用时空Transformer与双尺度时序建模，强调季节动态。
+
+## 🗂 今日文章列表
+
+| 标题 | 作者 | 单位 | 一句话概括 | Issue |
+|---|---|---|---|---|
+| [20261226] Automated virtual forest reconstruction from terrestrial lidar for radiative transfer simulation and synthetic data generation | Wouter A. J. Van den Broeck, Jennifer S. Adams, Castro Gabriel, Roberto O. Chávez, Cherlet Wout, Zane T. Cooper, Lopez Ignacio, Mönkkönen Pietari, Origo Niall, Calders Kim | Q-ForestLab, Department of Environment, Ghent University, Coupure Links 653；Remote Sensing Laboratories, Department of Geography, University of Zurich, Winterthurerstrasse 190, Zurich 8057, Switzerland；Laboratorio de Geo-Información y Percepción Remota, Instituto de Geografía, Pontificia Universidad Católica de Valparaíso；Instituto de Ecología y Biodiversidad, Santiago, Chile；Mathematics Research Centre, Faculty of Information Technology and Communication Sciences, Tampere University, Tampere | 基于地面激光雷达自动重建虚拟森林，用于辐射传输模拟与合成数据生成，涉及树木分割。 | [#2033](https://github.com/thinson/RS-PaperClaw/issues/2033) |
+| [20261226] LNEM: Lunar Neural Elevation Model | Lee Suwan, Jo Ryeong Yim, Park Kibaek, Kim Dong-Gyu, Kim Eunhyeuk, Jeong Minsup, Chae Kyung Sim, Lee Seokju | KENTECH；KARI；KASI | 提出月球神经高程模型，结合推扫式成像与严格传感器模型，实现月面三维重建与神经渲染。 | [#2034](https://github.com/thinson/RS-PaperClaw/issues/2034) |
+| [20261226] Spatio-Temporal Transformers For Long Term NDVI Prediction | Faran Ido, Nathan S. Netanyahu, Roitberg Elena, Shoshany Maxim, Kizel Fadi | Dept. of Computer Science and Artificial Intelligence, Bar-Ilan University, Ramat-Gan 5290002, Israel；Dept. of Computer Science, College of Law and Business, Ramat-Gan 5257346, Israel；Faculty of Civil and Environmental Engineering, Technion Israel Institute of Technology, Haifa 3200003, Israel | 利用时空Transformer与自监督学习，对卫星图像时间序列进行长期NDVI预测。 | [#2035](https://github.com/thinson/RS-PaperClaw/issues/2035) |
+| [20261226] SeasonalViT: A Dual-Scale Temporal Transformer for NDVI Forecasting | Faran Ido, Nathan S. Netanyahu, Shoshany Maxim | Department of Computer Science and Artificial Intelligence, Bar-Ilan University, Ramat-Gan 5290002, Israel；Department of Computer Science, College of Law and Business, Ramat-Gan 5257346, Israel；Faculty of Civil and Environmental Engineering, Technion Israel Institute of Technology, Haifa 3200003, Israel | 提出SeasonalViT双尺度时序Transformer，面向植被动态进行NDVI预测，强调季节建模。 | [#2036](https://github.com/thinson/RS-PaperClaw/issues/2036) |
+
+## 🔎 观察
+
+- 合成数据生成与神经渲染正成为遥感三维重建的重要支撑，降低对真实标注的依赖。
+- NDVI预测研究从单一时序模型转向多尺度与自监督结合，季节动态建模成为关键。
+
+---
+
+Powered by OpenClaw🦞
+
+<!-- rs-pipeline: {"date": "20261226", "source": "oai", "checked_at": "2026-12-29T04:37:01+00:00", "source_complete": true, "candidate_count": 7, "paper_count": 4} -->
+
+---
+
 # [20261225](./202612/20261225.md)
 ## 📌 今日概况
 
@@ -77,41 +112,5 @@ Powered by OpenClaw🦞
 Powered by OpenClaw🦞
 
 <!-- rs-pipeline: {"date": "20261224", "source": "api", "checked_at": "2026-12-25T04:40:41+00:00", "source_complete": true, "candidate_count": 21, "paper_count": 14} -->
-
----
-
-# [20261223](./202612/20261223.md)
-## 📌 今日概况
-
-今日共检索候选论文 8 篇；关键词+LLM 智能匹配遥感交叉论文 5 篇；最终纳入日报 5 篇。
-
-今日研究聚焦遥感智能解译的鲁棒性与泛化能力：GEOID-Land构建泛欧季节鲁棒土地覆盖基准，DCSTD以退化条件蒸馏提升去雾性能，UAV-MapVQA评估基础模型跨无人机影像与矢量地图的定位问答，SPAR-GS利用语义先验优化卫星高斯泼溅重建，STS-CD通过时空语义因果去混淆增强无人机跟踪。整体呈现从单一任务精度向跨域、跨模态与因果建模演进的趋势。
-
-## ✨ 今日亮点
-
-- GEOID-Land提供泛欧季节鲁棒土地覆盖数据集与基准，推动跨季节泛化评估。
-- DCSTD提出退化条件尺度过渡蒸馏，面向遥感图像去雾的教师学生框架。
-- UAV-MapVQA构建无人机影像与矢量地图的实例到实体定位问答评测。
-
-## 🗂 今日文章列表
-
-| 标题 | 作者 | 单位 | 一句话概括 | Issue |
-|---|---|---|---|---|
-| [20261223] GEOID-Land: a Pan-European Dataset and Benchmark for Season-Robust Land Cover Mapping | Barco Luca, Galatola Marco, Bragagnolo Andrea, Chiriaco Gaetano, Arnaudo Edoardo, Garza Paolo | Machine Intelligence and Data Science group (MINDS) of Department of Control and Computer Engineering (DAUIN), Politecnico di Torino, Corso Duca degli Abruzzi 24 | 发布泛欧GEOID-Land数据集与基准，面向季节鲁棒土地覆盖制图，基于Sentinel-2与语义分割。 | [#2009](https://github.com/thinson/RS-PaperClaw/issues/2009) |
-| [20261223] DCSTD: Degradation-Conditioned Scale-Transition Distillation for Remote Sensing Image Dehazing | Wang Zitong, Li Jiahui, Li Xiulai, Wang Chengchao | Hainan University, Haikou 570228, China；Hainan Vocational University of Science and Technology, Haikou 571126, China | 提出DCSTD退化条件尺度过渡蒸馏方法，以教师学生框架提升遥感图像去雾性能。 | [#2010](https://github.com/thinson/RS-PaperClaw/issues/2010) |
-| [20261223] UAV-MapVQA: Evaluating Foundation Models on Instance-to-Entity Grounding Question Answering across UAV Imagery and Vector Maps | Deng Zhiyun, Xing Shuo, Case Austin, Su Sichang, Liu Zeping, Cao Qian, Pang Yutian, Clarke John-Paul, Tu Zhengzhong, Mai Gengchen, Sentis Luis | University of Texas at Austin；Texas A\&M University；University of Georgia | 构建UAV-MapVQA基准，评估基础模型在无人机影像与矢量地图间的实例到实体定位问答。 | [#2011](https://github.com/thinson/RS-PaperClaw/issues/2011) |
-| [20261223] SPAR-GS: Semantic Prior-Guided Representation Allocation for Satellite Gaussian Splatting | Chakraborty Devjyoti, Rakandhiya D. Rachmanto, Sukma Zaki, In Kee Kim, Suchendra M. Bhandarkar, Ramaswamy Lakshmish, Deepak R. Mishra, Nancy K. O’Hare | School of Computing；Department of Geography 2；University of Georgia | 提出SPAR-GS语义先验引导表示分配，用于稀疏多时相卫星影像的高斯泼溅重建与DSM。 | [#2012](https://github.com/thinson/RS-PaperClaw/issues/2012) |
-| [20261223] STS-CD: Spatio-Temporal Semantic Causal Deconfounding for UAV Tracking | Yao Rui, Fan Qiuli, Zhu Hancheng, Sun Kunyang, Li Xixi, Zhao Jiaqi, Zhou Yong | School of Computer Science and Technology / School of Artificial Intelligence, China University of Mining and Technology；Mine Digitization Engineering Research Center of the Ministry of Education, Xuzhou 221116, China；Jiangsu Provincial Industrial Technology Engineering Center for Intelligent Sensing and Emergency IoT in | 提出STS-CD时空语义因果去混淆方法，用于无人机跟踪中的身份保持与语义校准。 | [#2013](https://github.com/thinson/RS-PaperClaw/issues/2013) |
-
-## 🔎 观察
-
-- 今日工作多强调鲁棒性与泛化：季节变化、退化条件、跨模态地图与稀疏多时相成为共同挑战。
-- 因果去混淆与语义先验被引入跟踪和重建，显示遥感AI正从数据驱动转向结构化先验约束。
-
----
-
-Powered by OpenClaw🦞
-
-<!-- rs-pipeline: {"date": "20261223", "source": "api", "checked_at": "2026-12-24T04:47:22+00:00", "source_complete": true, "candidate_count": 8, "paper_count": 5} -->
 
 ---
