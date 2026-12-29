@@ -2,6 +2,39 @@
 
 最近三天日报（最新在前）：
 
+# [20261225](./202612/20261225.md)
+## 📌 今日概况
+
+今日共检索候选论文 12 篇；关键词+LLM 智能匹配遥感交叉论文 2 篇；最终纳入日报 2 篇。
+
+今日两篇论文分别聚焦少样本遥感目标检测与地球观测视觉语言模型的自进化。前者提出PHIDet，通过剖面引导的注意力头干预提升GroundingDINO在少样本场景下的检测性能；后者提出TerraEvo，利用技能引导的自进化与苏格拉底式对话增强地球观测视觉语言模型的推理能力。整体趋势显示，遥感AI正从通用模型适配转向结构化干预与自主进化，强调在数据稀缺条件下提升模型泛化与推理能力。
+
+## ✨ 今日亮点
+
+- PHIDet以剖面引导注意力头干预，提升少样本遥感检测性能。
+- TerraEvo引入技能引导自进化与苏格拉底对话，增强地球观测VLM推理。
+- 两篇工作均面向数据稀缺场景，强调结构化干预与自主进化。
+
+## 🗂 今日文章列表
+
+| 标题 | 作者 | 单位 | 一句话概括 | Issue |
+|---|---|---|---|---|
+| [20261225] PHIDet: Profile-Guided Head Intervention for Few-Shot Remote Sensing Object Detection | Tao Yimeng, Ding Yan, Mo Bo, Li Dawei | School of Aerospace Engineering, Beijing Institute of Technology；Southwest Institute of Technical Physics | PHIDet提出剖面引导的注意力头干预方法，用于少样本遥感目标检测，基于GroundingDINO提升检测性能。 | [#2030](https://github.com/thinson/RS-PaperClaw/issues/2030) |
+| [20261225] TerraEvo: Skill-Guided Self-Evolution of Earth Observation Vision-Language Models | Fiaz Mustansar, Debary Hiyam, Fraccaro Paolo, Danda Pani Paudel, Fahad Shahbaz Khan, Khan Salman | IBM Research；Mohamed bin Zayed University of Artificial Intelligence；Linköping University；Australian National University | TerraEvo提出技能引导的地球观测视觉语言模型自进化框架，结合苏格拉底式对话增强模型推理能力。 | [#2031](https://github.com/thinson/RS-PaperClaw/issues/2031) |
+
+## 🔎 观察
+
+- 两篇工作均针对遥感数据稀缺问题，分别从检测模型干预与VLM自进化两条路径探索泛化能力提升。
+- 注意力头干预与技能引导自进化均属结构化方法，显示遥感AI正从端到端微调转向可解释的模块化调控。
+
+---
+
+Powered by OpenClaw🦞
+
+<!-- rs-pipeline: {"date": "20261225", "source": "oai", "checked_at": "2026-12-29T04:34:20+00:00", "source_complete": true, "candidate_count": 12, "paper_count": 2} -->
+
+---
+
 # [20261224](./202612/20261224.md)
 ## 📌 今日概况
 
@@ -80,43 +113,5 @@ Powered by OpenClaw🦞
 Powered by OpenClaw🦞
 
 <!-- rs-pipeline: {"date": "20261223", "source": "api", "checked_at": "2026-12-24T04:47:22+00:00", "source_complete": true, "candidate_count": 8, "paper_count": 5} -->
-
----
-
-# [20261222](./202612/20261222.md)
-## 📌 今日概况
-
-今日共检索候选论文 11 篇；关键词+LLM 智能匹配遥感交叉论文 7 篇；最终纳入日报 7 篇。
-
-今日研究聚焦遥感与视觉基础模型融合：跨视角观测聚合与城市建模基准、UAV到地图前馈定位、地理先验偏差因果干预、多MLLM模型合并评测、零调优开放词汇变化检测、任意分辨率语义变化识别及可控卫星数据合成。趋势显示，基准构建与模型合并成为评估多模态地球观测能力的关键，同时因果分析与几何约束被用于提升定位与变化检测的鲁棒性，合成数据则支撑城市语义三维重建。
-
-## ✨ 今日亮点
-
-- 跨视角观测聚合基准与UAV前馈定位推动几何对齐与城市建模。
-- 因果干预揭示地理先验偏差，模型合并评测多MLLM地球观测能力。
-- 零调优开放词汇变化检测与任意分辨率语义变化识别提升泛化性。
-
-## 🗂 今日文章列表
-
-| 标题 | 作者 | 单位 | 一句话概括 | Issue |
-|---|---|---|---|---|
-| [20261222] What Lies Beyond Cross-View Correspondence? A Benchmark for Satellite-Ground Observation Aggregation and Urban Modeling | Xia Panwang, Wu Qiong, Huang Pufeng, Zhu Changjun, Liu Yi, Xiong Mingtao, Zheng Zhi, Zhang Yongjun, Wan Yi | Wuhan University；The Hong Kong Polytechnic University | 提出卫星-地面观测聚合基准，评估跨视角对应与城市建模能力。 | [#2001](https://github.com/thinson/RS-PaperClaw/issues/2001) |
-| [20261222] R2Loc: Raster-and-Ray Geometry for Feed-Forward UAV-to-Map Localization | Ye Yibin, Teng Xichao, Chen Shuo, Song Xiaokai, Yu Qifeng, Li Zhang | 原文作者栏未列出单位 | 利用栅格与射线几何实现UAV到地图的前馈视觉定位。 | [#2002](https://github.com/thinson/RS-PaperClaw/issues/2002) |
-| [20261222] When Geographic Priors Become Bias: Causal Steering in Remote-Sensing VLMs | Kazoom Roie, Leifman George, Beryozkin Genady | Google Research | 通过因果引导与激活修补缓解遥感视觉语言模型的地理偏差。 | [#2003](https://github.com/thinson/RS-PaperClaw/issues/2003) |
-| [20261222] Can We Merge Multiple MLLMs for Comprehensive Earth Observation? A Benchmark of Model Merging in Remote Sensing | Li Qingyu, Mou Lichao | School of Science and Engineering, The Chinese University of Hong Kong (Shenzhen), Shenzhen, China (；Data Science in Earth Observation, Technische Universität München (TUM), Munich, Germany ( | 基准评测多模态大模型合并用于综合地球观测的效果。 | [#2004](https://github.com/thinson/RS-PaperClaw/issues/2004) |
-| [20261222] TRACE: Adaptive Multi-Track Verification for Zero-Tuning Open-Vocabulary Remote Sensing Change Detection | Yang Zongyu, Li Haitao, Yan Li, Yang Yi, Kong Haozhu, Gu Haiyan | Chinese Academy of Surveying and Mapping；School of Geodesy and Geomatics, Wuhan University | 自适应多轨验证实现零调优开放词汇遥感变化检测。 | [#2005](https://github.com/thinson/RS-PaperClaw/issues/2005) |
-| [20261222] Identifying Semantic Changes Across Arbitrary Resolutions | Luo Yuan, Li Shutao, Sun Bin, Duan Puhong | School of Artificial Intelligence and Robotics；Hunan University, Changsha, China | 面向任意分辨率双时相影像的语义变化识别与融合方法。 | [#2006](https://github.com/thinson/RS-PaperClaw/issues/2006) |
-| [20261222] SynUrbanSAT: Controllable Satellite Data Synthesis for Urban Semantic 3D Reconstruction | Jiang Jun, Ma Yixuan, Zhang Weizhou, Liu Jiahui, Chang Chirui, Ye Fengyang, Yang Donglin, Qi Xiaojuan, Wang Xuguang | University of Hong Kong | 基于扩散模型可控合成卫星数据，支撑城市语义三维重建。 | [#2007](https://github.com/thinson/RS-PaperClaw/issues/2007) |
-
-## 🔎 观察
-
-- 基准与评测类工作增多，反映遥感多模态模型从单任务走向系统能力评估。
-- 因果分析与几何约束被用于定位和变化检测，强调可解释性与鲁棒性。
-
----
-
-Powered by OpenClaw🦞
-
-<!-- rs-pipeline: {"date": "20261222", "source": "api", "checked_at": "2026-12-23T04:50:38+00:00", "source_complete": true, "candidate_count": 11, "paper_count": 7} -->
 
 ---
