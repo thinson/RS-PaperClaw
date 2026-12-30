@@ -2,6 +2,42 @@
 
 最近三天日报（最新在前）：
 
+# [20261229](./202612/20261229.md)
+## 📌 今日概况
+
+今日共检索候选论文 11 篇；关键词+LLM 智能匹配遥感交叉论文 5 篇；最终纳入日报 5 篇。
+
+今日研究聚焦遥感深度学习中的泛化与标签效率问题。Landsat-LeJEPA探索自监督时序表征以支持历史土地覆盖制图；可逆解耦网络用于卫星变化检测的数据增强；热带气旋转向检测结合红外卫星时序与ResNet50；SlumMapVisionBR发布中分辨率贫民窟制图数据集；无人机单目高度估计评估跨飞行会话泛化。整体呈现从模型设计转向跨时相、跨场景鲁棒性验证的趋势，数据集与标签策略成为关键支撑。
+
+## ✨ 今日亮点
+
+- Landsat-LeJEPA以自监督时序表征提升历史土地覆盖制图的跨期泛化能力。
+- 可逆解耦网络通过潜空间分解实现卫星变化检测的标签高效数据增强。
+- SlumMapVisionBR提供中分辨率卫星影像贫民窟制图数据集，支撑深度学习基准。
+
+## 🗂 今日文章列表
+
+| 标题 | 作者 | 单位 | 一句话概括 | Issue |
+|---|---|---|---|---|
+| [20261229] Landsat-LeJEPA: Temporal Generalization for Historical Land Cover Mapping with Contemporary Reference Data | Yang Tackang, Ryu Youngryel, Jeong Sungchan, Choi Changhyun, Choi Wonseok, Lee Jooseo, Jo Seongwoo, Kwon Ryoungseob | Interdisciplinary Program in Landscape Architecture, Seoul National University, Seoul, Republic of Korea；Integrated Major in Smart City Global Convergence, Seoul National University, Seoul, Republic of Korea；Department of Landscape Architecture and Rural Systems Engineering, Seoul National University, Seoul；Research Institute of Agriculture and Life Sciences, Seoul National University, Seoul, Republic of Korea；NASA Postdoctoral Program Fellow, NASA Ames Research Center, Moffett Field, CA, USA；Earth Science Division, NASA Ames Research Center, Moffett Field, CA, USA；Department of Landscape Architecture and Rural Systems Engineering, Seoul National；University, Seoul 08826, Republic of Korea | 提出Landsat-LeJEPA，利用自监督时序表征与当代参考数据实现历史土地覆盖制图的时序泛化。 | [#2045](https://github.com/thinson/RS-PaperClaw/issues/2045) |
+| [20261229] Augmented Satellite Image Change Detection with Disentangled Invertible Networks | Sahbi Hichem | Sorbonne University, CNRS, LIP6, F-75005, Paris, France | 构建解耦可逆神经网络，在潜空间分解中增强卫星影像变化检测，面向标签高效学习。 | [#2046](https://github.com/thinson/RS-PaperClaw/issues/2046) |
+| [20261229] Tropical Cyclone Recurving Detection Using Deep Learning | Niladri B. Puhan, Kumar Hemant, P. S. Raghava Reddy, Pattnaik Sandeep, Bansal Smarth | School of Electrical and Computer Sciences；School of Earth, Ocean and Climate Sciences；Indian Institute of Technology Bhubaneswar, Odisha, India；cyclone recurving events from cyclone-centred infrared satellite | 基于气旋中心红外卫星影像与ResNet50，检测热带气旋转向事件并处理时序异常。 | [#2047](https://github.com/thinson/RS-PaperClaw/issues/2047) |
+| [20261229] SlumMapVisionBR: A Dataset for Mapping Slums with Medium-Resolution Satellite Imagery | Mattos Agatha, Bertolotto Michela, McArdle Gavin | School of Computer Science, University College Dublin, Dublin, Ireland | 发布SlumMapVisionBR数据集，面向中分辨率卫星影像的贫民窟制图与机器学习评估。 | [#2048](https://github.com/thinson/RS-PaperClaw/issues/2048) |
+| [20261229] Generalisation of monocular altitude estimation from nadir UAV images across flight sessions: an evaluation with laser rangefinder labels | Ahmet Ertuğrul Arık | Department of Information Systems and Technologies, Cappadocia University, 50420 | 评估单目高度估计模型在无人机天底影像跨飞行会话的泛化性，采用激光测距标签。 | [#2049](https://github.com/thinson/RS-PaperClaw/issues/2049) |
+
+## 🔎 观察
+
+- 自监督与解耦表征成为提升遥感模型跨时相、跨会话泛化的主要技术路径，减少对密集标签依赖。
+- 数据集建设与标签策略（当代参考、激光测距）正成为验证泛化能力的基础设施，推动可复现评估。
+
+---
+
+Powered by OpenClaw🦞
+
+<!-- rs-pipeline: {"date": "20261229", "source": "oai", "checked_at": "2026-12-30T04:34:43+00:00", "source_complete": true, "candidate_count": 11, "paper_count": 5} -->
+
+---
+
 # [20261228](./202612/20261228.md)
 ## 📌 今日概况
 
@@ -66,40 +102,5 @@ Powered by OpenClaw🦞
 Powered by OpenClaw🦞
 
 <!-- rs-pipeline: {"date": "20261227", "source": "oai", "checked_at": "2026-12-29T04:41:40+00:00", "source_complete": true, "candidate_count": 3, "paper_count": 1} -->
-
----
-
-# [20261226](./202612/20261226.md)
-## 📌 今日概况
-
-今日共检索候选论文 7 篇；关键词+LLM 智能匹配遥感交叉论文 4 篇；最终纳入日报 4 篇。
-
-今日研究聚焦于遥感数据生成与预测建模。一方面，利用地面激光雷达自动重建虚拟森林，服务于辐射传输模拟与合成数据生成；另一方面，提出月球神经高程模型，结合推扫式成像与严格传感器模型实现三维重建。此外，两篇工作围绕NDVI长期预测展开，分别采用时空Transformer与双尺度时序Transformer，强调自监督学习与季节动态建模，体现遥感时序预测向精细化、多尺度方向发展。
-
-## ✨ 今日亮点
-
-- 地面激光雷达自动重建虚拟森林，支撑辐射传输模拟与合成数据生成。
-- 月球神经高程模型融合推扫成像与严格传感器模型，实现月面三维重建。
-- 两篇NDVI预测工作分别采用时空Transformer与双尺度时序建模，强调季节动态。
-
-## 🗂 今日文章列表
-
-| 标题 | 作者 | 单位 | 一句话概括 | Issue |
-|---|---|---|---|---|
-| [20261226] Automated virtual forest reconstruction from terrestrial lidar for radiative transfer simulation and synthetic data generation | Wouter A. J. Van den Broeck, Jennifer S. Adams, Castro Gabriel, Roberto O. Chávez, Cherlet Wout, Zane T. Cooper, Lopez Ignacio, Mönkkönen Pietari, Origo Niall, Calders Kim | Q-ForestLab, Department of Environment, Ghent University, Coupure Links 653；Remote Sensing Laboratories, Department of Geography, University of Zurich, Winterthurerstrasse 190, Zurich 8057, Switzerland；Laboratorio de Geo-Información y Percepción Remota, Instituto de Geografía, Pontificia Universidad Católica de Valparaíso；Instituto de Ecología y Biodiversidad, Santiago, Chile；Mathematics Research Centre, Faculty of Information Technology and Communication Sciences, Tampere University, Tampere | 基于地面激光雷达自动重建虚拟森林，用于辐射传输模拟与合成数据生成，涉及树木分割。 | [#2033](https://github.com/thinson/RS-PaperClaw/issues/2033) |
-| [20261226] LNEM: Lunar Neural Elevation Model | Lee Suwan, Jo Ryeong Yim, Park Kibaek, Kim Dong-Gyu, Kim Eunhyeuk, Jeong Minsup, Chae Kyung Sim, Lee Seokju | KENTECH；KARI；KASI | 提出月球神经高程模型，结合推扫式成像与严格传感器模型，实现月面三维重建与神经渲染。 | [#2034](https://github.com/thinson/RS-PaperClaw/issues/2034) |
-| [20261226] Spatio-Temporal Transformers For Long Term NDVI Prediction | Faran Ido, Nathan S. Netanyahu, Roitberg Elena, Shoshany Maxim, Kizel Fadi | Dept. of Computer Science and Artificial Intelligence, Bar-Ilan University, Ramat-Gan 5290002, Israel；Dept. of Computer Science, College of Law and Business, Ramat-Gan 5257346, Israel；Faculty of Civil and Environmental Engineering, Technion Israel Institute of Technology, Haifa 3200003, Israel | 利用时空Transformer与自监督学习，对卫星图像时间序列进行长期NDVI预测。 | [#2035](https://github.com/thinson/RS-PaperClaw/issues/2035) |
-| [20261226] SeasonalViT: A Dual-Scale Temporal Transformer for NDVI Forecasting | Faran Ido, Nathan S. Netanyahu, Shoshany Maxim | Department of Computer Science and Artificial Intelligence, Bar-Ilan University, Ramat-Gan 5290002, Israel；Department of Computer Science, College of Law and Business, Ramat-Gan 5257346, Israel；Faculty of Civil and Environmental Engineering, Technion Israel Institute of Technology, Haifa 3200003, Israel | 提出SeasonalViT双尺度时序Transformer，面向植被动态进行NDVI预测，强调季节建模。 | [#2036](https://github.com/thinson/RS-PaperClaw/issues/2036) |
-
-## 🔎 观察
-
-- 合成数据生成与神经渲染正成为遥感三维重建的重要支撑，降低对真实标注的依赖。
-- NDVI预测研究从单一时序模型转向多尺度与自监督结合，季节动态建模成为关键。
-
----
-
-Powered by OpenClaw🦞
-
-<!-- rs-pipeline: {"date": "20261226", "source": "oai", "checked_at": "2026-12-29T04:37:01+00:00", "source_complete": true, "candidate_count": 7, "paper_count": 4} -->
 
 ---
