@@ -2,6 +2,41 @@
 
 最近三天日报（最新在前）：
 
+# [20261230](./202612/20261230.md)
+## 📌 今日概况
+
+今日共检索候选论文 12 篇；关键词+LLM 智能匹配遥感交叉论文 4 篇；最终纳入日报 4 篇。
+
+今日研究呈现三条主线：一是InSAR时序处理中的网络设计优化，通过图方法改进SBAS配对选择；二是遥感基础模型与知识蒸馏，探索无专家标签下的卫星影像分类及月球表面通用模型构建；三是高光谱图像恢复，结合自监督变分扩散与张量建模提升重建质量。整体趋势显示，遥感AI正从单一任务模型向基础模型、自监督学习和跨域泛化方向演进，同时注重物理约束与数据效率。
+
+## ✨ 今日亮点
+
+- 图方法优化SBAS InSAR配对选择，提升时序干涉网络设计效率。
+- 视觉语言模型蒸馏至卫星分类器，无需专家标签实现零样本迁移。
+- Moonward构建月球表面通用基础模型，融合多源数据与撞击坑识别。
+
+## 🗂 今日文章列表
+
+| 标题 | 作者 | 单位 | 一句话概括 | Issue |
+|---|---|---|---|---|
+| [20261230] Graph-Based Pair Selection for SBAS InSAR Time Series | Rouet-Leduc Bertrand, Hulbert Claudia | the Disaster Prevention Research Institute, Kyoto University, Kyoto, Japan | 提出基于图的配对选择方法，优化SBAS InSAR时序干涉网络设计，提升相干性与处理效率。 | [#2051](https://github.com/thinson/RS-PaperClaw/issues/2051) |
+| [20261230] Distilling vision-language models into satellite classifiers without expert labels as training targets | Rouet-Leduc Bertrand, Hulbert Claudia | Kyoto University | 将视觉语言模型知识蒸馏至卫星影像分类器，无需专家标注即可实现零样本遥感分类。 | [#2052](https://github.com/thinson/RS-PaperClaw/issues/2052) |
+| [20261230] Moonward: Toward a Versatile Foundation Model for Understanding the Moon's Surface | Xu Fang, Sun Ao, Xu Zhiang, Fu Huijin, Wang Ming, Xia Gui-Song | School of Artificial Intelligence, Wuhan University, Wuhan,, China ( | Moonward构建月球表面通用基础模型，整合多源遥感数据并支持撞击坑等任务理解。 | [#2053](https://github.com/thinson/RS-PaperClaw/issues/2053) |
+| [20261230] Self-Supervised Variational Diffusion with Temporal Tucker Modeling for Hyperspectral Image Restoration | Pang Li, Liu Suyuan, Meng Deyu, Cao Xiangyong | Xi'an Jiaotong University, China | 结合自监督变分扩散与时间Tucker建模，实现高光谱图像恢复的概率化建模与质量提升。 | [#2054](https://github.com/thinson/RS-PaperClaw/issues/2054) |
+
+## 🔎 观察
+
+- InSAR与高光谱恢复均强调物理建模与数据驱动结合，显示遥感AI对可解释性与概率建模的重视上升。
+- 基础模型与知识蒸馏并行推进，表明遥感领域正探索低标注成本下的跨任务泛化与领域适配路径。
+
+---
+
+Powered by OpenClaw🦞
+
+<!-- rs-pipeline: {"date": "20261230", "source": "oai", "checked_at": "2026-12-31T04:31:57+00:00", "source_complete": true, "candidate_count": 12, "paper_count": 4} -->
+
+---
+
 # [20261229](./202612/20261229.md)
 ## 📌 今日概况
 
@@ -70,37 +105,5 @@ Powered by OpenClaw🦞
 Powered by OpenClaw🦞
 
 <!-- rs-pipeline: {"date": "20261228", "source": "oai", "checked_at": "2026-12-29T12:58:04+00:00", "source_complete": true, "candidate_count": 12, "paper_count": 4} -->
-
----
-
-# [20261227](./202612/20261227.md)
-## 📌 今日概况
-
-今日共检索候选论文 3 篇；关键词+LLM 智能匹配遥感交叉论文 1 篇；最终纳入日报 1 篇。
-
-今日候选仅一篇论文，聚焦遥感视觉语言理解的参数高效微调。该工作提出频率引导的低秩适配方法FreqRoute，将频域信息引入LoRA路由机制，以提升细粒度遥感场景下的视觉问答等任务表现。整体看，研究趋势指向在有限算力下增强遥感多模态模型的细粒度感知能力，频域先验与参数高效微调的融合成为值得关注的方向。
-
-## ✨ 今日亮点
-
-- 提出FreqRoute，将频率引导路由引入低秩适配，面向遥感视觉语言理解。
-- 方法针对细粒度遥感场景，兼顾参数高效微调与频域先验利用。
-- 由中科院空天信息创新研究院与航天工程大学合作完成。
-
-## 🗂 今日文章列表
-
-| 标题 | 作者 | 单位 | 一句话概括 | Issue |
-|---|---|---|---|---|
-| [20261227] FreqRoute: Frequency-Guided Low-Rank Adaptation for Fine-Grained Remote Sensing Vision-Language Understanding | Li Jiahao, Li Xiaohe, Huang Jie, Zhang Kaixin, Fan Junhao, Wang Yiru, Fang Yuqiang, Wang Hong, Fan Zide | Aerospace Information Research Institute, Chinese Academy of Sciences, Beijing, China；Space Engineering University, Beijing, China | 提出频率引导的低秩适配FreqRoute，用于细粒度遥感视觉语言理解与视觉问答。 | [#2038](https://github.com/thinson/RS-PaperClaw/issues/2038) |
-
-## 🔎 观察
-
-- 频域先验与LoRA结合，或为遥感多模态微调提供轻量且细粒度的新路径。
-- 候选仅一篇，尚难判断该方向热度，需更多实验对比与开源复现验证。
-
----
-
-Powered by OpenClaw🦞
-
-<!-- rs-pipeline: {"date": "20261227", "source": "oai", "checked_at": "2026-12-29T04:41:40+00:00", "source_complete": true, "candidate_count": 3, "paper_count": 1} -->
 
 ---
