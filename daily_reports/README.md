@@ -2,6 +2,51 @@
 
 最近三天日报（最新在前）：
 
+# [20261231](./202612/20261231.md)
+## 📌 今日概况
+
+今日共检索候选论文 11 篇；关键词+LLM 智能匹配遥感交叉论文 6 篇；最终纳入日报 5 篇。
+
+今日研究聚焦遥感图像分割与定位的鲁棒性提升。单极化SAR土地覆盖分割关注长尾分布下的稀有类别识别；低空无人机指代分割引入全局-局部证据融合与关系感知校正；GNSS拒止场景下，卫星图像辅助边缘视觉定位与分类引导层次化视觉位置识别成为热点；目标检测方面，浅层特征注入被用于密集小目标检测。整体呈现多模态融合、层次化推理与边缘部署的趋势。
+
+## ✨ 今日亮点
+
+- 单极化SAR长尾分割关注稀有类别，提升土地覆盖识别均衡性。
+- 低空指代分割融合全局局部证据，关系感知残差校正增强定位。
+- GNSS拒止定位结合卫星图像与层次化识别，边缘部署受关注。
+
+## 🗂 今日文章列表
+
+| 标题 | 作者 | 单位 | 一句话概括 | Issue |
+|---|---|---|---|---|
+| [20261231] Long-Tailed Land-Cover Segmentation in Single-Polarization SAR Imagery | Caglayan Ali, Imamoglu Nevrez, Kataoka Hirokatsu, Kouyama Toru, Demir Begum | National Institute of Advanced Industrial Science and Technology (AIST), Tokyo, Japan；Technische Universität Berlin, Berlin, Germany；Visual Geometry Group (VGG), University of Oxford, Oxford, United Kingdom | 针对单极化SAR土地覆盖分割的长尾问题，提出稀有类别识别方法，提升类别均衡性。 | [#2056](https://github.com/thinson/RS-PaperClaw/issues/2056) |
+| [20261231] FRAC: Global-Local Evidence Fusion With Relation-Aware Signed Residual Correction for Low-Altitude Referring Remote Sensing Image Segmentation | Peng Huaiyuan, Wang Bimei, Zhao Jingwen, Ma Wenjun | School of Information Science and Engineering, Lanzhou University, Lanzhou, China | 面向低空无人机指代分割，融合全局局部证据并引入关系感知符号残差校正。 | [#2057](https://github.com/thinson/RS-PaperClaw/issues/2057) |
+| [20261231] EdgeVPS: A Satellite-Image-Aided Edge Visual Positioning System for GNSS-Denied Flight | Li Chunyu, Wang Haolong, Chen Chao, Liu Junhui, Jiang Jiaqi, Shan Jiayuan, Wang Jianan, Meng Ziyang | School of Aerospace Engineering, Beijing Institute of Technology, Beijing, China；State Key Laboratory of Precision Measurement Technology and Instruments, Department of Precision Instrument, Tsinghua University, Beijing, China | 构建卫星图像辅助的边缘视觉定位系统，用于GNSS拒止飞行，含鱼眼相机与蒸馏。 | [#2058](https://github.com/thinson/RS-PaperClaw/issues/2058) |
+| [20261231] SFI-YOLO: Shallow Feature Injection for Detecting Closely Spaced Objects in Remote Sensing Imagery | Li Muyang | School of Remote Sensing and Information Engineering, Wuhan University, Wuhan, China ( | 提出SFI-YOLO，通过浅层特征注入增强遥感图像中密集小目标的检测能力。 | [#2059](https://github.com/thinson/RS-PaperClaw/issues/2059) |
+| [20261231] Classification-Guided Hierarchical Visual Place Recognition for Large-Scale Aerial Localization | Shao Xingyu, Chen Chao, Sun Liangzheng, He Mengfan, Li Minglei, Li Chunyu, Meng Ziyang | 原文作者栏未列出单位 | 采用分类引导的层次化视觉位置识别，支持大规模航空定位与GNSS拒止环境。 | [#2060](https://github.com/thinson/RS-PaperClaw/issues/2060) |
+
+## ⚠️ 未纳入日报的匹配论文
+
+以下论文通过关键词/LLM 筛选，但在处理过程中失败未纳入日报。点击 arXiv 链接可查看原文。
+
+| 标题 | arXiv | 失败原因 |
+|------|-------|----------|
+| Keypoint Matching on Multispectral Images with Rotation Equivariant Feature Representation | [2612.49667v1](https://arxiv.org/abs/2612.49667v1) | 质检未通过: 单位为空或无效 |
+
+
+## 🔎 观察
+
+- 分割与定位研究普遍强调长尾、拒止等受限场景，鲁棒性成为核心诉求。
+- 多篇工作采用层次化索引与证据融合，反映遥感AI向结构化推理演进。
+
+---
+
+Powered by OpenClaw🦞
+
+<!-- rs-pipeline: {"date": "20261231", "source": "api", "checked_at": "2027-01-01T04:35:17+00:00", "source_complete": true, "candidate_count": 11, "paper_count": 5, "partial": true, "skipped_arxiv_ids": ["2612.49667v1"]} -->
+
+---
+
 # [20261230](./202612/20261230.md)
 ## 📌 今日概况
 
@@ -70,40 +115,5 @@ Powered by OpenClaw🦞
 Powered by OpenClaw🦞
 
 <!-- rs-pipeline: {"date": "20261229", "source": "oai", "checked_at": "2026-12-30T04:34:43+00:00", "source_complete": true, "candidate_count": 11, "paper_count": 5} -->
-
----
-
-# [20261228](./202612/20261228.md)
-## 📌 今日概况
-
-今日共检索候选论文 12 篇；关键词+LLM 智能匹配遥感交叉论文 4 篇；最终纳入日报 4 篇。
-
-今日研究呈现三条主线：面向低轨卫星网络的遥感基础模型任务驱动协同推理，通过令牌合并降低星上计算与传输开销；跨域类增量分割中的双向知识巩固，强调无回放框架下的语义迁移；以及低轨观测的地表太阳辐照度估计与边缘端NDVI推理平台。整体看，研究从星上协同、持续学习到地面边缘部署，关注遥感智能在资源受限与跨域场景下的落地。
-
-## ✨ 今日亮点
-
-- 低轨卫星网络中的遥感基础模型协同推理，引入任务驱动与令牌合并。
-- 跨域类增量分割提出双时间尺度知识巩固，采用无回放框架。
-- GreenEdge构建模块化环境数据采集与NDVI边缘推理平台。
-
-## 🗂 今日文章列表
-
-| 标题 | 作者 | 单位 | 一句话概括 | Issue |
-|---|---|---|---|---|
-| [20261228] Task-Driven Collaborative Inference for Remote Sensing Foundation Models in LEO Satellite Networks | Liang Wenyu, Fei Zesong, Wang Xinyi, Liu Peng, Zheng Zhong | School of Information and Electronics, Beijing Institute of Technology, Beijing, China ( | 面向低轨卫星网络，提出任务驱动的遥感基础模型协同推理框架，并以令牌合并降低开销。 | [#2040](https://github.com/thinson/RS-PaperClaw/issues/2040) |
-| [20261228] Semantics Without Borders: Dual-Timescale Knowledge Consolidation for Bidirectional Cross-Domain Class-Incremental Segmentation | Shi Lulu, Shang Yaqi, Li Chunchao, Kang Xudong, Duan Puhong | Hunan University, China；Beijing Institute of Control Engineering, China | 针对双向跨域类增量分割，提出双时间尺度知识巩固的无回放框架。 | [#2041](https://github.com/thinson/RS-PaperClaw/issues/2041) |
-| [20261228] HeLEOsat: Estimating Surface Solar Irradiance from Low-Earth Orbit Satellite Observations | Lot E. van Neerbos, Aragon Max, Gomez Jose, Paletta Quentin, Naylor Peter, Happich Johannes, Meyer Angela, Martin van Gijzen | Delft Institute of Applied Mathematics, Delft University of Technology, Delft, the Netherlands；Mines Paris, Université PSL, Centre Observation Impacts Energie (O.I.E.)；lab, ESRIN, European Space Agency, Frascati, Italy；Institute for Tropospheric Research, Leipzig, Germany；Department of Geoscience and Remote Sensing, Delft University of Technology, Delft, the Netherlands；School of Engineering and Computer Science, Bern University of Applied Sciences | 利用低轨卫星观测与Sentinel-2云检测，估计地表太阳辐照度并实现十米级制图。 | [#2042](https://github.com/thinson/RS-PaperClaw/issues/2042) |
-| [20261228] GreenEdge: A Modular Platform for Environmental Data Collection and NDVI Edge Inferencing | Parikshit Singh Rathore, Mora Simone, Rathore Punit | Robert Bosch Centre for Cyber-Physical Systems (RBCCPS) \&；Centre for Infrastructure, Sustainable Transportation and Urban Planning (CiSTUP)；Indian Institute of Science, Bengaluru, India；Senseable City Lab, Massachusetts Institute of Technology, Cambridge, MA, USA；Dept. of Computer Science, Norwegian University of Science and Technology, Trondheim, Norway | GreenEdge是模块化平台，支持环境数据采集与NDVI边缘推理，面向物联网监测。 | [#2043](https://github.com/thinson/RS-PaperClaw/issues/2043) |
-
-## 🔎 观察
-
-- 星上协同推理与边缘NDVI平台并进，显示遥感智能正从云端向资源受限端侧迁移。
-- 跨域增量分割强调无回放知识巩固，反映持续学习在遥感多源场景中的实用化需求。
-
----
-
-Powered by OpenClaw🦞
-
-<!-- rs-pipeline: {"date": "20261228", "source": "oai", "checked_at": "2026-12-29T12:58:04+00:00", "source_complete": true, "candidate_count": 12, "paper_count": 4} -->
 
 ---
